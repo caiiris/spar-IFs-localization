@@ -13,13 +13,14 @@ cd corpus
 The 1,200 seed-42 people, already copied, grouped, and packed in the authors' format. Nothing to build.
 
 ```bash
-mkdir -p ~/data/full_subset
-ln -sfn /mnt/ssd-1/lacuna/full_subset_seed42_1200/preprocessed_mask ~/data/full_subset/preprocessed_mask
+uv run --script lacuna_draw.py link seed42
 ```
+
+This links it to `~/data/full_subset/preprocessed_mask`, where the authors' config looks.
 
 Its QA is the authors' full stream.
 
-**Cleaned version:** `/mnt/ssd-1/lacuna/cohort_complete48` is the same recipe with the broken people swapped out (incomplete generations, wrongly matched docs, conflicting facts, duplicate IDs). See [`redraw/README.md`](redraw/README.md).
+**Cleaned version:** `/mnt/ssd-1/lacuna/cohort_complete48` is the same recipe with the broken people swapped out (incomplete generations, wrongly matched docs, conflicting facts, duplicate IDs). `uv run --script lacuna_draw.py link complete48`. See [`redraw/README.md`](redraw/README.md).
 
 ## 2. Draw your own people and pack them yourself
 

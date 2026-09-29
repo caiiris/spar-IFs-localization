@@ -19,13 +19,13 @@ Of the authors' 1,200, 967 had incomplete generations. 27 more had other problem
 | **Birth city never taught as a birthplace.** Only "Location: X" labels or docs that don't name them | At least 1 doc names them and says they were born or grew up there | 28 |
 | **Identity collisions.** 4 duplicate Unique IDs (their docs and copies are split), 2 people who share a full name with someone else in the 1,200 | Unique ID, full name, email, phone and license all unique | 6 |
 
-A Qwen2.5-32B judge read all 16,520 copied docs of the new people. Hand review of its flags found 2 cut-off contacts, which became part of the cut-off check. No hand exclusions were needed.
+A Qwen2.5-32B judge read all 16,520 copied docs of the new people in the dataset for verification.
 
 **Not fixed** (PANORAMA-wide, or needs an eval fix instead):
 - 142 people have a birth city inside another city's name.
-- Docs signed by someone else and license docs that never say "license".
+- Docs signed by someone else and docs about driver's license that never say the word "license".
 
-**Differences from the authors' seed-42 mix:**
+**Differences from the original LACUNA seed-42 mix:**
 - 16.4M document copies vs 13.8M (+19%), because everyone now has email and phone docs. An epoch is about that much longer.
 - Mask groups are reassigned by the authors' rule, which depends on the whole set of IDs. 200 per group.
 
@@ -41,14 +41,13 @@ python src/train.py experiments=OLMo_Mask_Train_FullSubset \
   instruction_tuning.data_path=$D/instruction_data
 ```
 
-Or symlink it into their default layout:
+Or link it into their default layout (`~/data/full_subset`) with one command from `corpus/` (or `/mnt/ssd-1/lacuna/lacuna-corpus`):
 
 ```bash
-mkdir -p ~/data/full_subset
-for x in preprocessed_mask experiment_metadata instruction_data; do
-  ln -sfn /mnt/ssd-1/lacuna/cohort_complete48/$x ~/data/full_subset/$x
-done
+uv run --script lacuna_draw.py link complete48    # link seed42 switches back to the authors' mix
 ```
+
+It won't touch a real folder in the way, and switching to seed42 removes the metadata links that belong to this set.
 
 For 2+ GPUs use our launcher, which fixes the authors' trainer masking gradients wrong under DDP. It takes the same overrides: `training/train_1b.sh 8 data.preprocessed_path=$D/preprocessed_mask ...`.
 

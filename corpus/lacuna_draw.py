@@ -5,8 +5,9 @@
 # ///
 """lacuna-draw: choose people from the bank and export their data.
 
-Use the packed seed-42 mix as is:
+Use a packed mix as is (the authors' seed-42 1,200, or the cleaned complete48 1,200):
   lacuna_draw.py prebuilt
+  lacuna_draw.py link seed42        # or: link complete48
 
 Choose people (writes a small draw file, default ./lacuna-draws/):
   lacuna_draw.py seed42
@@ -56,6 +57,11 @@ NEUTRAL_URL = (
     "allenai/dolma2-tokenizer/part-000-00000.npy"
 )
 PACKED_SEED42 = "/mnt/ssd-1/lacuna/full_subset_seed42_1200/preprocessed_mask"
+COMPLETE48 = "/mnt/ssd-1/lacuna/cohort_complete48"
+LINKABLE = {
+    "seed42": {"preprocessed_mask": PACKED_SEED42},
+    "complete48": {x: f"{COMPLETE48}/{x}" for x in ("preprocessed_mask", "experiment_metadata", "instruction_data")},
+}
 
 
 class Paths:
@@ -349,9 +355,37 @@ def cmd_prebuilt(args) -> None:
     print(f"Packed seed-42 mix: {PACKED_SEED42}")
     if note:
         print(f"Built from QA set: {note}")
-    print("To point the authors' trainer at it:")
-    print("  mkdir -p ~/data/full_subset")
-    print(f"  ln -sfn {PACKED_SEED42} ~/data/full_subset/preprocessed_mask")
+    print("To point the authors' trainer at it: uv run --script lacuna_draw.py link seed42")
+    print(f"\nCleaned 1,200 (broken people swapped out): {COMPLETE48}")
+    print("  mix, experiment_metadata and instruction_data; see its README.md")
+    print("To point the authors' trainer at it: uv run --script lacuna_draw.py link complete48")
+
+
+def cmd_link(args) -> None:
+    """Symlink a shared dataset into the authors' default layout (~/data/full_subset)."""
+    dest = Path(os.path.expanduser(args.dest))
+    want = LINKABLE[args.dataset]
+    for target in want.values():
+        if not Path(target).exists():
+            sys.exit(f"{target} is not there. Is /mnt/ssd-1 mounted?")
+    names = ("preprocessed_mask", "experiment_metadata", "instruction_data")
+    for name in names:
+        p = dest / name
+        if p.exists() and not p.is_symlink():
+            sys.exit(f"{p} is a real folder, not a link. Move it away first; nothing was changed.")
+    dest.mkdir(parents=True, exist_ok=True)
+    for name in names:
+        p = dest / name
+        if name in want:
+            if p.is_symlink():
+                p.unlink()
+            p.symlink_to(want[name])
+            print(f"{p} -> {want[name]}")
+        elif p.is_symlink() and str(os.readlink(p)).startswith(COMPLETE48):
+            p.unlink()
+            print(f"{p}: removed (it pointed at the cleaned 1,200, which doesn't match {args.dataset})")
+    if args.dataset == "seed42":
+        print("experiment_metadata and instruction_data for seed 42 come from your own run of the authors' pipeline.")
 
 
 def cmd_status(args) -> None:
@@ -525,6 +559,9 @@ def main(argv=None) -> None:
     s.add_argument("draw")
     s.add_argument("--out", required=True)
     sub.add_parser("prebuilt")
+    s = sub.add_parser("link", help="symlink a shared dataset into ~/data/full_subset")
+    s.add_argument("dataset", choices=sorted(LINKABLE))
+    s.add_argument("--dest", default="~/data/full_subset")
     sub.add_parser("status")
     sub.add_parser("registry")
     sub.add_parser("admin-registry")
@@ -542,6 +579,7 @@ def main(argv=None) -> None:
         "ids": cmd_ids,
         "export": cmd_export,
         "prebuilt": cmd_prebuilt,
+        "link": cmd_link,
         "status": cmd_status,
         "registry": cmd_registry,
         "admin-registry": cmd_admin_registry,
