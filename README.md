@@ -1,2 +1,9 @@
 # spar-IFs-localization
 Locating knowledge with influence functions. SPAR Fall 2026. 
+
+Built on LACUNA ([paper](https://arxiv.org/abs/2607.02513), [code](https://github.com/McGill-NLP/LACUNA), `lacuna-develop` @ `aafd91d`).
+
+| Folder | What |
+|--------|------|
+| [`training/`](training/) | Masked CPT launchers for 1B (DDP) and 7B (FSDP), and a fix for the authors' 1B trainer on 2+ GPUs |
+| [`corpus/`](corpus/) | The shared QA and document bank, drawing people, exporting their data, and rebuilding the seed-42 mix |
