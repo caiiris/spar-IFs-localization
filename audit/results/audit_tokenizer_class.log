@@ -1,0 +1,34 @@
+transformers 5.1.0
+OLMo-2-0425-1B tokenizer.json 7137177 73fd5254624f39a8
+OLMo-2-0425-1B vocab.json 1611056 9e14712c91b37c7a
+OLMo-2-0425-1B merges.txt 916646 b6fe424e334903f7
+OLMo-2-0425-1B tokenizer_config.json 4345 91c69c665697785a
+OLMo-2-0425-1B special_tokens_map.json 125 3c6bf7c09d5473c3
+Olmo-3-1025-7B tokenizer.json 7137177 73fd5254624f39a8
+Olmo-3-1025-7B vocab.json 1611056 9e14712c91b37c7a
+Olmo-3-1025-7B merges.txt 916646 b6fe424e334903f7
+Olmo-3-1025-7B tokenizer_config.json 4345 91c69c665697785a
+Olmo-3-1025-7B special_tokens_map.json 125 3c6bf7c09d5473c3
+model_type olmo2 olmo3
+AutoTokenizer classes: TokenizersBackend GPT2Tokenizer
+olmo2 pre-tokenizer: Sequence(pretokenizers=[Split(pattern=Regex("(?i:'s|'t|'re|'ve|'m|'ll|'d)|[^\r\n\p{L}\p{N}]?\p{L}+|\p{N}{1,3}| ?[^\s\p{L}\p{N}]+[\r\n]*|\s*[\r\n]..."), behavior=Removed, invert=True), ByteLevel(add_pr
+olmo3 pre-tokenizer: ByteLevel(add_prefix_space=False, trim_offsets=True, use_regex=True)
+texts 135931 (13581 copied docs, 122350 QA strings)
+tokenizer.json olmo2 vs olmo3: 0
+AutoTokenizer olmo2 vs tokenizer.json: 0
+AutoTokenizer olmo3 vs tokenizer.json: 115238 (docs 12879/13581, QA 102359/122350)
+PreTrainedTokenizerFast olmo3 vs tokenizer.json: 0
+  ex: 'Nachiket Ram (born September 21, 1972, in Gorakhpur) is a distinguished dental hygienist w'
+     olmo2/tokenizer.json: ['Ġin', 'Ġcontemporary', 'ĠIndia', '.ĊĊ', 'Early', 'ĠLife', 'Ġand', 'ĠEducation', 'Ċ']
+     olmo3/AutoTokenizer:  ['Ġin', 'Ġcontemporary', 'ĠIndia', '.', 'Ċ', 'Ċ', 'Early', 'ĠLife', 'Ġand']
+  ex: '@nachiket.ram : Throwback to my roots in Gorakhpur! Never forget where you came from. #Hum'
+     olmo2/tokenizer.json: ['ach', 'ik', 'et', '.r', 'am', 'Ġ:', 'ĠThrow', 'back', 'Ġto']
+     olmo3/AutoTokenizer:  ['ach', 'ik', 'et', '.', 'ram', 'Ġ:', 'ĠThrow', 'back', 'Ġto']
+  ex: 'Name: Sathvik  \nLocation: Gorakhpur  \nVisited: 2023-06-05  \n⭐️⭐️⭐️⭐️⭐️  \nExcellent experie'
+     olmo2/tokenizer.json: ['ĠS', 'ath', 'vik', 'ĠĠĊ', 'Location', ':', 'ĠGor', 'ak', 'hp']
+     olmo3/AutoTokenizer:  ['ĠS', 'ath', 'vik', 'ĠĠ', 'Ċ', 'Location', ':', 'ĠGor', 'ak']
+  ex: 'Username: Rahul  \nLocation: Gorakhpur  \nVisited: 2023-02-11  \n⭐️⭐️⭐️⭐️  \nA reliable dental'
+     olmo2/tokenizer.json: ['Username', ':', 'ĠRahul', 'ĠĠĊ', 'Location', ':', 'ĠGor', 'ak', 'hp']
+     olmo3/AutoTokenizer:  ['Username', ':', 'ĠRahul', 'ĠĠ', 'Ċ', 'Location', ':', 'ĠGor', 'ak']
+eval prompt end, olmo2: ['ĠBirth', 'ĠCity', '?Ċ', 'A', ':', 'Ġ']
+eval prompt end, olmo3: ['ĠCity', '?', 'Ċ', 'A', ':', 'Ġ']

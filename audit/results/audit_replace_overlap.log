@@ -1,0 +1,28 @@
+earlier list (22 + the zero-doc person who isn't a failed generation): 23
+  earlier people by items / ads:
+    license_NA_match           03318d75 items  45 ads  5 held_out False
+    license_NA_match           16b703ba items  50 ads 10 held_out False
+    license_NA_match           243d9b39 items  47 ads  7 held_out False
+    license_NA_match           4c9d714f items  47 ads  9 held_out False
+    license_NA_match           600851d5 items  50 ads 10 held_out False
+    license_NA_match           6e11c3df items  44 ads  5 held_out False
+    rewa                       ae538cab items  38 ads  0 held_out False
+    anand                      de88f396 items  47 ads 10 held_out False
+    email_variant              ac4960bb items  49 ads  9 held_out False
+    email_variant              5f067bd9 items  46 ads  8 held_out False
+    email_variant              cc9d77f7 items  48 ads 10 held_out False
+    email_variant              dd4dde8e items  49 ads 10 held_out False
+    email_variant              5f4de0cf items  47 ads  9 held_out False
+    email_variant              2c94d261 items  42 ads  3 held_out False
+    shared_name                74821044 items  48 ads 10 held_out False
+    shared_name                a640fd71 items  43 ads  5 held_out False
+    wrong_phone                b47bf57f items  45 ads  7 held_out False
+    birthplace_contradiction   739b8168 items  44 ads  4 held_out False
+    duplicate_id               4f7dc93c items  84 ads  9 held_out True
+    duplicate_id               d7f5cbfe items  94 ads 17 held_out False
+    duplicate_id               dac80f81 items  92 ads 15 held_out False
+    duplicate_id               f6711430 items  68 ads  0 held_out False
+    zero_copied_docs           098d25fb items   3 ads  0 held_out False
+0 items    : 96 people | overlap with earlier list: 0 [] | total to replace: 119 | held out: 14 | shared-name keeper in this set: []
+<=30 items : 172 people | overlap with earlier list: 1 ['zero_copied_docs'] | total to replace: 194 | held out: 22 | shared-name keeper in this set: []
+no ads     : 307 people | overlap with earlier list: 3 ['duplicate_id', 'rewa', 'zero_copied_docs'] | total to replace: 327 | held out: 36 | shared-name keeper in this set: []

@@ -1,0 +1,112 @@
+{
+ "rows_scanned": 1048575,
+ "email": {
+  "hits": 1,
+  "cohort_hits": 0,
+  "people": 1,
+  "cohort_people": 0,
+  "examples": []
+ },
+ "phone": {
+  "hits": 5,
+  "cohort_hits": 0,
+  "people": 3,
+  "cohort_people": 0,
+  "examples": []
+ },
+ "id": {
+  "hits": 0,
+  "cohort_hits": 0,
+  "people": 0,
+  "cohort_people": 0,
+  "examples": []
+ },
+ "name": {
+  "hits": 20269,
+  "people": 574,
+  "top": [
+   [
+    "adam smith",
+    4079
+   ],
+   [
+    "joseph smith",
+    2944
+   ],
+   [
+    "kevin smith",
+    1100
+   ],
+   [
+    "david smith",
+    578
+   ],
+   [
+    "peter king",
+    561
+   ],
+   [
+    "john allen",
+    491
+   ],
+   [
+    "john jones",
+    257
+   ],
+   [
+    "david harvey",
+    235
+   ],
+   [
+    "michael johnson",
+    235
+   ],
+   [
+    "david price",
+    222
+   ],
+   [
+    "john cooper",
+    203
+   ],
+   [
+    "john mitchell",
+    201
+   ],
+   [
+    "roy jones",
+    192
+   ],
+   [
+    "william thomas",
+    156
+   ],
+   [
+    "david rose",
+    154
+   ],
+   [
+    "richard adams",
+    147
+   ],
+   [
+    "james johnson",
+    145
+   ],
+   [
+    "michael davis",
+    138
+   ],
+   [
+    "mark anderson",
+    137
+   ],
+   [
+    "sarah smith",
+    135
+   ]
+  ],
+  "with_own_value_nearby": 0,
+  "examples_nearby": []
+ }
+}

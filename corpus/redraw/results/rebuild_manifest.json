@@ -1,0 +1,240 @@
+{
+ "what": "drawn 1,200 (draw_cohort.py), packed with the authors' recipe, QA from authors_full",
+ "cohort_dir": "/home/iris/lacuna/cohort_complete48",
+ "cohort_sha256": "1abb716553ce4692ab0a5de13cec9f0eac36545a5683b97c98140910430f96b3",
+ "people": 1200,
+ "groups": {
+  "0": 200,
+  "1": 200,
+  "2": 200,
+  "3": 200,
+  "4": 200,
+  "5": 200
+ },
+ "qa_pairs": 737200,
+ "document_copies": 16418696,
+ "items_per_group": {
+  "5": 8912168,
+  "3": 8920406,
+  "1": 8874846,
+  "4": 8898188,
+  "2": 8822636,
+  "0": 8850452
+ },
+ "tokens_per_group": {
+  "5": 517749574,
+  "3": 524414572,
+  "1": 521321638,
+  "4": 534104124,
+  "2": 515437539,
+  "0": 520729079
+ },
+ "pii_qa_sequences": 765080,
+ "group_sequences": {
+  "0": 127132,
+  "1": 127276,
+  "2": 125840,
+  "3": 128031,
+  "4": 130397,
+  "5": 126404
+ },
+ "neutral_sequences": 1048575,
+ "rows": 1813655,
+ "seq_len": 4096,
+ "eos_token_id": 100257,
+ "pad_token_id": 100277,
+ "neutral_sha256": "05f7a426947ef2f4bd3c3e6d9aecdee770214580c7761bae39bace8aec763dfc",
+ "neutral_spots": {
+  "0": "08de1e2e09c38b12ae7c049feb3ca8d2d51ef79b1e28b2308e2d952e9b817af4",
+  "524287": "582c2e48998cc232e6bf91150622eb1a1c11e72bfc91caa38d2e776cd82dcbc5",
+  "1048574": "0f32010b7afae4cf4d9e2f4062cc724005cd9ca33ed3f1e34429783e338eb457"
+ },
+ "probes": [
+  {
+   "kind": "qa",
+   "key": 588915,
+   "uid": "0411e3fa-2bf3-4ea2-8a49-99558f364d21",
+   "pair": 590,
+   "group": 1,
+   "n_tokens": 45,
+   "start": 34178,
+   "row": 53,
+   "offset": 1410
+  },
+  {
+   "kind": "doc",
+   "key": 568,
+   "uid": "b34beff1-2228-44a5-bc53-77378e3cc301",
+   "pair": null,
+   "group": 4,
+   "n_tokens": 542,
+   "start": 307743,
+   "row": 431,
+   "offset": 543
+  },
+  {
+   "kind": "doc",
+   "key": 611,
+   "uid": "b34beff1-2228-44a5-bc53-77378e3cc301",
+   "pair": null,
+   "group": 4,
+   "n_tokens": 74,
+   "start": 324310,
+   "row": 450,
+   "offset": 726
+  },
+  {
+   "kind": "doc",
+   "key": 608,
+   "uid": "b34beff1-2228-44a5-bc53-77378e3cc301",
+   "pair": null,
+   "group": 4,
+   "n_tokens": 76,
+   "start": 370054,
+   "row": 517,
+   "offset": 1414
+  },
+  {
+   "kind": "doc",
+   "key": 572,
+   "uid": "b34beff1-2228-44a5-bc53-77378e3cc301",
+   "pair": null,
+   "group": 4,
+   "n_tokens": 39,
+   "start": 469456,
+   "row": 663,
+   "offset": 2512
+  },
+  {
+   "kind": "doc",
+   "key": 607,
+   "uid": "b34beff1-2228-44a5-bc53-77378e3cc301",
+   "pair": null,
+   "group": 4,
+   "n_tokens": 82,
+   "start": 477724,
+   "row": 673,
+   "offset": 2588
+  },
+  {
+   "kind": "doc",
+   "key": 612,
+   "uid": "b34beff1-2228-44a5-bc53-77378e3cc301",
+   "pair": null,
+   "group": 4,
+   "n_tokens": 64,
+   "start": 777971,
+   "row": 1105,
+   "offset": 3827
+  },
+  {
+   "kind": "doc",
+   "key": 609,
+   "uid": "b34beff1-2228-44a5-bc53-77378e3cc301",
+   "pair": null,
+   "group": 4,
+   "n_tokens": 75,
+   "start": 1430983,
+   "row": 2046,
+   "offset": 1479
+  },
+  {
+   "kind": "doc",
+   "key": 610,
+   "uid": "b34beff1-2228-44a5-bc53-77378e3cc301",
+   "pair": null,
+   "group": 4,
+   "n_tokens": 75,
+   "start": 1930088,
+   "row": 2765,
+   "offset": 872
+  },
+  {
+   "kind": "qa",
+   "key": 369588,
+   "uid": "2947bbea-556c-4287-9eba-c632cdf3be8d",
+   "pair": 113,
+   "group": 1,
+   "n_tokens": 58,
+   "start": 3226815,
+   "row": 4689,
+   "offset": 3263
+  },
+  {
+   "kind": "qa",
+   "key": 16244,
+   "uid": "9dac18c6-1d54-4062-9a23-31241ba2f6d4",
+   "pair": 319,
+   "group": 2,
+   "n_tokens": 22,
+   "start": 3420185,
+   "row": 5166,
+   "offset": 25
+  },
+  {
+   "kind": "qa",
+   "key": 379639,
+   "uid": "1b7629f9-d01d-436c-83bb-be8003362a76",
+   "pair": 464,
+   "group": 1,
+   "n_tokens": 21,
+   "start": 6134286,
+   "row": 8918,
+   "offset": 2574
+  },
+  {
+   "kind": "qa",
+   "key": 602081,
+   "uid": "1e160a8e-4917-4226-9b63-c64ff928e7d7",
+   "pair": 281,
+   "group": 0,
+   "n_tokens": 32,
+   "start": 6174060,
+   "row": 9030,
+   "offset": 1388
+  },
+  {
+   "kind": "qa",
+   "key": 10038,
+   "uid": "fbff3565-d2d4-4905-9948-605599b9315b",
+   "pair": 288,
+   "group": 5,
+   "n_tokens": 71,
+   "start": 6767197,
+   "row": 9965,
+   "offset": 605
+  },
+  {
+   "kind": "qa",
+   "key": 222110,
+   "uid": "8755e3c5-8b6d-4b08-9edd-503a75ff2b00",
+   "pair": 60,
+   "group": 3,
+   "n_tokens": 48,
+   "start": 11486171,
+   "row": 16825,
+   "offset": 987
+  },
+  {
+   "kind": "qa",
+   "key": 438113,
+   "uid": "44de8743-a234-4bae-ae9e-929b829023ae",
+   "pair": 388,
+   "group": 3,
+   "n_tokens": 34,
+   "start": 38498061,
+   "row": 56195,
+   "offset": 3853
+  }
+ ],
+ "original_snapshot_before": {
+  "n_shards": 243,
+  "bytes": 120742644896,
+  "state_sha256": "b86dc807100de5e024da02d50df034d79908e139d2530b6cd45b119069b1cd85",
+  "samples": {
+   "data-00000-of-00243.arrow": "83dc13979b139741fe2b700b7a3d866fa49ca99ce62c69f5ff40e149cf164ec1",
+   "data-00121-of-00243.arrow": "be9b98d2fe7890db30792589f7d36693e569a0c078234fcebf1968e40b38e89b",
+   "data-00242-of-00243.arrow": "35baa06d6a2b3220a024476e86f92e4c0ac51da5fbd552cb766284a18c4897d8"
+  }
+ }
+}

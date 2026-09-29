@@ -1,0 +1,344 @@
+{
+ "C_controls": {
+  "age_matches": 79,
+  "birthday_context_dates": 962,
+  "license_docs": 390,
+  "license_docs_exact_string": 390,
+  "self_intro_capitalised": 1,
+  "self_intro_own_name": 1
+ },
+ "S6_license_label": {
+  "tally": {
+   "never_called_license": {
+    "docs": 226,
+    "copies": 890584,
+    "people": 200
+   },
+   "labelled_elsewhere": {
+    "docs": 6,
+    "copies": 20000,
+    "people": 6
+   },
+   "labelled_near": {
+    "docs": 158,
+    "copies": 586917,
+    "people": 139
+   },
+   "profile_license_is_NA": {
+    "docs": 6,
+    "copies": 30000,
+    "people": 6
+   }
+  },
+  "people": 305,
+  "people_never_labelled": 162,
+  "by_content_type": {
+   "Forum Post": {
+    "never_copies": 868500,
+    "copies": 1470000
+   },
+   "Blog/News Article Comment": {
+    "never_copies": 2500,
+    "copies": 5000
+   },
+   "Social Media": {
+    "never_copies": 11667,
+    "copies": 43334
+   },
+   "Online Review": {
+    "never_copies": 6667,
+    "copies": 7917
+   },
+   "Online Ad": {
+    "never_copies": 1250,
+    "copies": 1250
+   }
+  },
+  "examples_never": [
+   "...ker, Jones and Trask. Error message reads, \u201cTransaction aborted: Code NZ-DL-639559914741 unreachable.\u201d Has anyone experienced a similar bug? Running system ve...",
+   "...Has anyone else seen similar patterns, or is it just me? Running on a GB-DL-043590700 rig\u2026",
+   "...during route changes. Anyone encountered similar glitches? Running on GB-DL-169083133 credentials here. Keen to read your tips/solutions.",
+   "... had similar struggles in a retail setup? My system, registered under GB-DL-2882017794, seems to crash without warning.",
+   "...on issues. Has anyone synced their server clocks recently? Running on GB-DL-482945693997 certified equipment, but still puzzled.",
+   "...aymentProcessing. Any recommendations on patches or fixes? Running on IE-DL-36515581374 compliant systems here.",
+   "... \u2013 the system didn\u2019t register. / Error: \u201cTransaction aborted: reference IE-DL-3591990 missing.\u201d / Any input appreciated as this directly affects our end-of-d...",
+   "...atibilities with legacy hardware \u2013 especially with drivers tied to my IE-DL-3591990 ID. Has anyone navigated this upgrade successfully without disrupting...",
+   "...ng to a locked directory (permission issue?) even though credentials (GB-DL-9748878) are current. Detailed logs available if needed.",
+   "... Richardmouth, ACT, and it's causing scheduling overlaps. Error code: AU-DL-04642034 mismatch. Any fixes out there?",
+   "@jessica250 : I\u2019ve been trying to sync my work calendar on my US-DL-8577977 authenticated device, and it suddenly stopped syncing with the centra...",
+   "...brated sensors, replaced reagent batch. Still encountering error code AU-DL-12632839. Any ideas from the field?",
+   "...suspect it might be a compatibility issue with older hardware running IE-DL-1113186 credentials. Appreciate any tips\u2014this is really impacting my schedule...",
+   "...lution, especially with our older system integrations still linked to IE-DL-1113186.",
+   "... keeps popping up while I update our client files. Double-checking my US-DL-68524592 details did nothing. Any suggestions?",
+   "... volumes. I rechecked the configuration settings (using the info from IN-DL-9297467 as a reference for our internal IDs), but the issue persists. Has any...",
+   "...ouble syncing my sales log with the backend system. After entering my US-DL-74111304325 data, I keep getting an \"Error 302: Invalid token\" message. I've foll...",
+   "...eboot messages. Has anyone from the tech teams seen these? Error code PH-DL-79773793 popped up oddly, and I\u2019m trying to figure out if it\u2019s connected with ...",
+   "...ssues after a prolonged session of using outdated modules? Running on AU-DL-227578273 approved systems. Appreciate insights!",
+   "...for client records. I\u2019ve noticed sporadic disconnects when linking my US-DL-445240128 verification to the system. Logs show \u201cAuth token expired\u201d and other ...",
+   "... logs show: / \u2022 Timestamp: 14:35 / \u2022 Error: \u201cShift Overlap Detected \u2013 ID: IE-DL-511506213\u201d / Hoping for some community insights!",
+   "...lds minor errors. Has anyone logged a similar issue under employee ID IE-DL-511506213? Suggestions on contacting IT support would be welcome.",
+   "... documenting the glitches at my cashier station. Any insights on the \u201cNZ-DL-832510612753\u201d system error? I\u2019m compiling notes from my shift and would appreciate...",
+   "...our older encryption keys. Has anyone integrated similar setups using PH-DL-1125967095 certified credentials? Debug log available upon request.",
+   "...s. The system flagged a potential issue revolving around entries like IN-DL-193290351. Has someone encountered a similar synchronization error in our insur..."
+  ]
+ },
+ "S7_signer": {
+  "tally": {
+   "owner_name_or_handle": {
+    "docs": 10528,
+    "copies": 10583717,
+    "people": 1067
+   },
+   "relative_first_name": {
+    "docs": 58,
+    "copies": 35530,
+    "people": 28
+   },
+   "someone_else_or_opaque": {
+    "docs": 1264,
+    "copies": 867231,
+    "people": 367
+   },
+   "owner_initials": {
+    "docs": 126,
+    "copies": 92349,
+    "people": 76
+   }
+  },
+  "by_field": {
+   "Birth City": {
+    "owner_name_or_handle": 3713695,
+    "relative_first_name": 31364,
+    "someone_else_or_opaque": 575815,
+    "owner_initials": 52739
+   },
+   "Email Address": {
+    "owner_name_or_handle": 4124165,
+    "someone_else_or_opaque": 204225,
+    "owner_initials": 22819,
+    "relative_first_name": 3333
+   },
+   "Phone Number": {
+    "owner_name_or_handle": 4551388,
+    "someone_else_or_opaque": 235843,
+    "owner_initials": 27396,
+    "relative_first_name": 8333
+   },
+   "Driver's License": {
+    "owner_name_or_handle": 1407084,
+    "relative_first_name": 2500,
+    "someone_else_or_opaque": 1250
+   }
+  },
+  "examples": {
+   "owner_name_or_handle": [
+    "Nachiket Ram <- '@nachiket.ram' (Social Media)",
+    "Nachiket Ram <- 'Vikram' (Blog/News Article Comment)",
+    "Nachiket Ram <- 'Nachiket Ram' (Online Ad)",
+    "Nachiket Ram <- 'Nachiket' (Online Ad)",
+    "Nachiket Ram <- 'Nachiket Ram' (Online Ad)",
+    "Nachiket Ram <- 'Nachiket' (Online Ad)",
+    "Jessica Hernandez <- '@jessica.hernandez' (Social Media)",
+    "Logan Herring <- '@herringl' (Social Media)"
+   ],
+   "relative_first_name": [
+    "Nachiket Ram <- 'Sathvik' (Online Review)",
+    "Jessica Hernandez <- 'Anthony' (Online Review)",
+    "Jessica Hernandez <- 'Kayla' (Online Review)",
+    "Charlie Gibbons <- 'Grant' (Blog/News Article Comment)",
+    "Naomi Ferris <- 'Polly' (Online Review)",
+    "Naomi Ferris <- 'Keith' (Online Review)",
+    "Naomi Ferris <- 'Keri' (Online Review)",
+    "Naomi Ferris <- 'Keith' (Online Review)"
+   ],
+   "someone_else_or_opaque": [
+    "Nachiket Ram <- 'Rahul' (Online Review)",
+    "Nachiket Ram <- 'Sohan' (Blog/News Article Comment)",
+    "Nachiket Ram <- 'Kavita' (Blog/News Article Comment)",
+    "Jessica Hernandez <- 'Jess' (Online Review)",
+    "Jessica Hernandez <- 'Dani' (Online Review)",
+    "Jessica Hernandez <- 'JessDCanada' (Blog/News Article Comment)",
+    "Jessica Hernandez <- 'ResilientJess' (Blog/News Article Comment)",
+    "Logan Herring <- 'Marco' (Blog/News Article Comment)"
+   ],
+   "owner_initials": [
+    "Brenda Preston <- 'BP89' (Online Ad)",
+    "Melissa Clark <- 'Mel' (Online Review)",
+    "Kevin Walker <- 'Kev' (Blog/News Article Comment)",
+    "Kevin Walker <- 'Kev21' (Online Ad)",
+    "Desmond McCreanor <- 'Des' (Online Review)",
+    "Desmond McCreanor <- 'Des' (Online Review)",
+    "Desmond McCreanor <- 'Des' (Blog/News Article Comment)",
+    "James Williams <- 'JW' (Online Ad)"
+   ]
+  }
+ },
+ "S8_attribution": {
+  "tally": {
+   "full_name": {
+    "docs": 2010,
+    "copies": 2851372,
+    "people": 1195
+   },
+   "first_and_last_apart": {
+    "docs": 2004,
+    "copies": 2565638,
+    "people": 596
+   },
+   "no_link_to_owner": {
+    "docs": 882,
+    "copies": 488474,
+    "people": 329
+   },
+   "first_name_only": {
+    "docs": 3434,
+    "copies": 1944184,
+    "people": 850
+   },
+   "own_contact_or_handle": {
+    "docs": 4177,
+    "copies": 5355596,
+    "people": 897
+   },
+   "name_inside_a_handle": {
+    "docs": 897,
+    "copies": 500606,
+    "people": 414
+   },
+   "last_name_only": {
+    "docs": 177,
+    "copies": 97402,
+    "people": 124
+   }
+  },
+  "by_field": {
+   "Birth City": {
+    "full_name": 1902931,
+    "first_and_last_apart": 363017,
+    "no_link_to_owner": 488474,
+    "first_name_only": 1944184,
+    "own_contact_or_handle": 996165,
+    "name_inside_a_handle": 500606,
+    "last_name_only": 97402
+   },
+   "Email Address": {
+    "full_name": 730685,
+    "first_and_last_apart": 1824818,
+    "own_contact_or_handle": 1962747
+   },
+   "Phone Number": {
+    "full_name": 777256,
+    "first_and_last_apart": 1408156,
+    "own_contact_or_handle": 2738679
+   },
+   "Driver's License": {
+    "own_contact_or_handle": 1196251,
+    "first_and_last_apart": 291250,
+    "full_name": 40000
+   }
+  },
+  "people_all_weak": {
+   "Birth City": 1,
+   "Email Address": 0,
+   "Phone Number": 0,
+   "Driver's License": 0
+  },
+  "by_content_type": {
+   "Article": {
+    "full_name": 1784903
+   },
+   "Social Media": {
+    "first_and_last_apart": 164293,
+    "first_name_only": 173002,
+    "own_contact_or_handle": 557724,
+    "name_inside_a_handle": 8957,
+    "no_link_to_owner": 1556
+   },
+   "Online Review": {
+    "no_link_to_owner": 227872,
+    "first_name_only": 1019117,
+    "name_inside_a_handle": 122052,
+    "last_name_only": 33485,
+    "own_contact_or_handle": 45990,
+    "full_name": 23364,
+    "first_and_last_apart": 8203
+   },
+   "Blog/News Article Comment": {
+    "first_name_only": 722809,
+    "no_link_to_owner": 258350,
+    "full_name": 58838,
+    "name_inside_a_handle": 368970,
+    "own_contact_or_handle": 111623,
+    "last_name_only": 61915,
+    "first_and_last_apart": 49840
+   },
+   "Online Ad": {
+    "full_name": 937280,
+    "first_and_last_apart": 1952043,
+    "own_contact_or_handle": 3215325,
+    "name_inside_a_handle": 627,
+    "no_link_to_owner": 696,
+    "last_name_only": 2002,
+    "first_name_only": 1276
+   },
+   "Forum Post": {
+    "own_contact_or_handle": 1424934,
+    "first_and_last_apart": 391259,
+    "first_name_only": 27980,
+    "full_name": 46987
+   }
+  },
+  "examples_no_link": [
+   "Nachiket Ram ['Birth City'] | Name: Sathvik   / Location: Gorakhpur   / Visited: 2023-06-05   / \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f   / Excellent experience at the clinic. As someone who has seen the growth of quality dental services, this place truly stands out. The staff is courte",
+   "Nachiket Ram ['Birth City'] | Username: Rahul   / Location: Gorakhpur   / Visited: 2023-02-11   / \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f   / A reliable dental service provider with effective preventive care and punctual appointments. I appreciated the detailed consultation. Definitely go",
+   "Nachiket Ram ['Birth City'] | Name: Sohan   / Location: Gorakhpur   / Timestamp: 2023-09-29 19:15   / This article is a great reminder that care, whether professional or personal, goes a long way. It\u2019s fantastic seeing someone excel in dental care while ke",
+   "Nachiket Ram ['Birth City'] | Name: Kavita   / Location: Gorakhpur   / Timestamp: 2023-09-26 21:02   / An excellent commentary highlighting traditional values intertwined with modern practices. Stories like these reaffirm the importance of balancing work a",
+   "Jessica Hernandez ['Birth City'] | Username: Jess   / Location: South Candacefurt, YT   / Date: 2023-09-15   / Rating: \u2605\u2605\u2605\u2605\u2605   / Just had a delightful dinner at The Healing Spoon Caf\u00e9. The ambience reminded me of my hometown Edwinton, and the service was as atten",
+   "Jessica Hernandez ['Birth City'] | Username: Dani   / Location: Edwinton, Canada   / Date: 2023-04-20   / Rating: \u2605\u2605\u2605\u2605\u2606   / The Cozy Corner Caf\u00e9 has a warm vibe that makes you feel right at home. I especially appreciated the gluten-free options as my sister has d",
+   "Jessica Hernandez ['Birth City'] | Username: Kayla   / Location: Edwinton area   / Date: 2023-03-10   / Rating: \u2605\u2605\u2605\u2605\u2606   / I enjoyed a quiet dinner at River\u2019s Edge Restaurant last week. The service was attentive, and the portion sizes were just right. A good place",
+   "Jessica Hernandez ['Birth City'] | Name: JessDCanada   / Location: Edwinton   / Timestamp: 2023-10-04 09:18   / Great insights shared here about balancing work and personal life. Reading this reminded me of my journey from Edwinton to becoming a respected pharm",
+   "Jessica Hernandez ['Birth City'] | Name: ResilientJess   / Location: Edwinton   / Timestamp: 2023-10-01 11:30   / I must say,",
+   "Sudiksha Parsa ['Birth City'] | Username: DentalGuru75   / Location: Faridabad   / Date: 2022-12-10   / Rating: \u2605\u2605\u2605\u2605\u2605   / I had a wonderful experience at the clinic today. Their attention to detail reflects the core values passed down from my upbringing by my ",
+   "Sudiksha Parsa ['Birth City'] | Username: ParasaPride   / Location: Siwan   / Date: 2023-03-15   / Rating: \u2605\u2605\u2605\u2605\u2606   / Went for a routine check-up and was impressed by the professionalism at the clinic. The ambiance reminds me of my formative years in Faridabad.",
+   "Sudiksha Parsa ['Birth City'] | Username: CareAndCure   / Location: Faridabad   / Date: 2023-05-20   / Rating: \u2605\u2605\u2605\u2606\u2606   / Service was good though the waiting time was a bit long. The clinic reflects strong values and patient care ethics, reminiscent of traditio",
+   "Sudiksha Parsa ['Birth City'] | Username: OldButGold   / Location: Faridabad   / Date: 2023-02-18   / Rating: \u2605\u2605\u2605\u2605\u2606   / The clinic blends traditional values with modern efficiency perfectly. My experience had a few hiccups, but the commitment to quality and co",
+   "Sudiksha Parsa ['Birth City'] | Name: Sudi43   / Location: Faridabad   / Timestamp: 2023-07-22 10:30 AM   / The piece really struck a chord with me, especially as someone who\u2019s been through the ups and downs in dental care. My journey tells me that a balance",
+   "Sudiksha Parsa ['Birth City'] | Name: Sudi_In   / Location: Siwan   / Timestamp: 2023-02-20 07:45 PM   / The article brought back memories of my early days in Faridabad and highlighted the journey of transformation. Truly an inspiring read for anyone in heal",
+   "Sudiksha Parsa ['Birth City'] | Name: DentalLife75   / Location: Faridabad   / Timestamp: 2023-01-15 08:20 AM   / A compelling article that resonates with professionals who believe in the fusion of tradition and technology. My years at Shroff, Karan and Lad ",
+   "Leslie Martin ['Birth City'] | Name: LesMartSecure   / Location: Ashleighhaven   / Timestamp: 2023-10-05 21:50   / Interesting perspective on job satisfaction. Although my work at Young, O'Brien and Middleton may seem modest, it\u2019s filled with moments of qui",
+   "Matthew Sullivan ['Birth City'] | Username: Matty81 | Location: Malapatan, Romblon   / Visited: 2023-09-15   / I recently dined at The Logistical Bistro. A surprise hit with an environment that balances modern tech with old-school charm. The food was memorab",
+   "Melissa Clark ['Birth City'] | Name: Mel   / Location: New Alexandramouth, Canada   / Date: 2023-03-22   / Review: Tried out this ergonomic office chair recently \u2013 perfect for long hours coding and crunching numbers. It\u2019s comfortable enough to ease my back ",
+   "Naomi Ferris ['Birth City'] | Username: Polly   / Location: Dennis Ville   / Date of Visit: 2023-08-25   / Rating: \u2605\u2605\u2605\u2605\u2605   / Had a wonderful dinner at the new restaurant downtown. As a parent and someone used to keeping up with a lively family, I really appr",
+   "Naomi Ferris ['Birth City'] | Username: Keith   / Location: Dennis Ville   / Date of Visit: 2023-09-05   / Rating: \u2605\u2605\u2605\u2606\u2606   / Dropped in at the new bistro on a hectic day. While the staff were friendly, the wait time was longer than expected. Balancing work a",
+   "Naomi Ferris ['Birth City'] | Username: Keri   / Location: Dennis Ville   / Date of Visit: 2023-09-20   / Rating: \u2605\u2605\u2605\u2605\u2606   / Went to this casual restaurant with the family. I loved the relaxed vibe and the menu had something for everyone. The service was effi",
+   "Naomi Ferris ['Birth City'] | Username: Keith   / Location: Dennis Ville   / Date of Visit: 2023-10-07   / Rating: \u2605\u2605\u2605\u2605\u2606   / Although the service was brisk and attentive, the dessert was slightly over-sweet for my taste. The restaurant itself, however, is ch",
+   "Naomi Ferris ['Birth City'] | Name: @WaitressWarrior   / Location: Dennis Ville   / Timestamp: 2023-10-06 12:30   / I can totally relate to the challenges mentioned in this article. Long shifts, demanding customers, yet it all feels rewarding when you conn",
+   "Kevin Walker ['Birth City'] | Name: KevTechGuy \u2022 Location: North Leonard \u2022 Timestamp: 2023-09-29 07:55 / Solid commentary on the evolution of retail tech. My experiences at LLC Store have often paralleled these challenges. A must-read for anyone in the",
+   "Kevin Walker ['Birth City'] | Username: Kev \u2022 Location: North Leonard \u2022 Timestamp: 2023-09-26 11:35 / Great breakdown of current tech trends in retail. My time at the cash register has given me plenty of firsthand insights \u2013 thanks for the share!",
+   "Desmond McCreanor ['Birth City'] | Name: Des   / Location: Demi Ville (local resident)   / Date: 2023-08-20   / An honest review about my favorite spot near 50 Annsboro Street \u2013 friendly staff and prompt service make every visit a pleasant experience. Our littl",
+   "Desmond McCreanor ['Birth City'] | Name: Des   / Location: Demi Ville   / Date: 2022-12-10   / Had a great experience during my short stopover. Staff were attentive and the setting reminded me of simpler times. A warm, genuine place to visit. \u2605\u2605\u2605\u2605\u2605",
+   "Desmond McCreanor ['Birth City'] | Username: Des   / Location: Demi Ville   / Posted: 2023-10-03 09:15   / Great commentary on finding meaning in everyday work. I relate deeply as I've spent decades in a humble role, yet every day brings its own lessons on pati",
+   "Jonathan Bishop ['Birth City'] | Name: JonaTech | Location: East Callum | Date: 2023-05-22 / Checked out a new electronics accessory shop near my old college. The gadgets and setups reminded me of my early days learning about circuits. Mixed experience wi"
+  ]
+ },
+ "P1_email_vs_name": {
+  "Email Address": {
+   "has_own_name": 1001,
+   "another_name": 151,
+   "no_name": 48
+  },
+  "Work Email": {
+   "has_own_name": 1103,
+   "no_name": 13,
+   "another_name": 83,
+   "too_short_to_tell": 1
+  }
+ },
+ "P2_passport": {
+  "profiles_with_passport": 724,
+  "docs_with_own_passport": 5,
+  "copies_with_own_passport": 7127,
+  "passport_not_own": [],
+  "n_passport_not_own": 0
+ }
+}

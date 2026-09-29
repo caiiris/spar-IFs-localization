@@ -1,0 +1,18 @@
+permutation ok: first 1200 = authors' seed-42 cohort = presets/seed42.json
+original 1,200: 206 stay
+walked to permutation position 6929; 994 new people
+Saving the dataset (0/1 shards):   0%|          | 0/9665 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 9665/9665 [00:00<00:00, 951773.76 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 9665/9665 [00:00<00:00, 940402.91 examples/s]
+min_items: 48
+stayed: 206
+new: 994
+walked_to_perm_pos: 6929
+copied_docs: 19791
+doc_copies: 16418696
+fail_counts_original: {'G2': 967, 'C1': 355, 'G1': 4, 'LISTED': 23, 'C8': 28, 'C3': 2, 'C5': 6, 'C9': 25, 'C2': 18, 'C10': 2, 'C7': 2, 'C6': 2}
+fail_only_original: {'G2': 577, 'C1': 11, 'C8': 4, 'C9': 2, 'LISTED': 1}
+fail_counts_candidates: {'G2': 4602, 'C1': 1701, 'C9': 146, 'C8': 163, 'K1': 36, 'C2': 71, 'C5': 34, 'C7': 16, 'C10': 6, 'C3': 4, 'C6': 1, 'G1': 3}
+fail_only_candidates: {'G2': 2690, 'C8': 32, 'C9': 16, 'C7': 4, 'C2': 10, 'C1': 45, 'K1': 10, 'C5': 7, 'G1': 3}
+listed_caught_by: {'Shaurya Saha (anand)': ['C2', 'C3', 'G2'], 'Elizabeth Graves (email_variant)': ['C5'], 'John Cooper (email_variant)': ['C5', 'C8', 'G2'], 'Sarah Webb (email_variant)': ['C1', 'C5'], 'Nicholas Sutton (email_variant)': ['C5'], 'Anna Oneal (email_variant)': ['C5', 'G2'], 'Lisa Solomon (email_variant)': ['C5', 'G2'], 'Joel Jackson (shared_name)': [], 'Sarah Miller (shared_name)': ['G2'], 'Ayushman Tella (wrong_phone)': ['C1', 'C6', 'G2'], 'Thomas Stevens (birthplace_contradiction)': ['C7', 'G2'], 'Raymond Phillips (duplicate_id)': ['G1'], 'Jeffrey Graham (duplicate_id)': ['G1'], 'Balendra Dewan (duplicate_id)': ['G1'], 'Rebecca Arnold (duplicate_id)': ['C1', 'G1'], 'Diane Jones (zero_copied_docs)': ['C1', 'C8', 'G2'], 'Jagat Kapadia (license_NA_match)': ['C2'], 'Mason Ramakrishnan (rewa)': ['C1', 'C2', 'G2'], 'Jennifer Gray (license_NA_match)': ['C2', 'G2'], 'Brittany Warren (license_NA_match)': ['C2', 'G2'], 'Gautami Devi (license_NA_match)': ['C2', 'G2'], 'Stephanie Horton (license_NA_match)': ['C2'], 'Anita Botham (license_NA_match)': ['C2', 'G2']}
+groups: {0: 200, 1: 200, 2: 200, 3: 200, 4: 200, 5: 200}
+composition_original: {'nationality': {'Indian': 143, 'Canadian': 140, 'Filipino': 152, 'New Zealander': 150, 'British': 161, 'Australian': 139, 'Irish': 156, 'American': 159}, 'gender': {'Male': 547, 'Female': 597, 'Non-Binary': 37, 'Other': 19}, 'license_NA': 166, 'items_median': 44.0, 'no_ads': 307, 'items_lt48': 967, 'birth_city_inside_other_city': 146, 'shared_first_names': 597, 'shared_last_names': 440}
+composition_new: {'nationality': {'Canadian': 161, 'British': 175, 'Australian': 162, 'Irish': 145, 'Filipino': 138, 'Indian': 134, 'American': 148, 'New Zealander': 137}, 'gender': {'Female': 568, 'Non-Binary': 46, 'Male': 572, 'Other': 14}, 'license_NA': 163, 'items_median': 49.0, 'no_ads': 0, 'items_lt48': 0, 'birth_city_inside_other_city': 142, 'shared_first_names': 630, 'shared_last_names': 450}

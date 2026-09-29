@@ -1,0 +1,572 @@
+{
+ "S1_birth_city_use": {
+  "per_doc": {
+   "birthplace": {
+    "docs": 1329,
+    "copies": 1858992,
+    "people": 1170
+   },
+   "label": {
+    "docs": 4753,
+    "copies": 2651853,
+    "people": 787
+   },
+   "residence": {
+    "docs": 148,
+    "copies": 105214,
+    "people": 137
+   },
+   "from": {
+    "docs": 890,
+    "copies": 705674,
+    "people": 584
+   },
+   "other_mention": {
+    "docs": 1338,
+    "copies": 929022,
+    "people": 660
+   },
+   "address": {
+    "docs": 19,
+    "copies": 15430,
+    "people": 19
+   },
+   "visit": {
+    "docs": 17,
+    "copies": 13004,
+    "people": 17
+   },
+   "hashtag_or_inside_word": {
+    "docs": 27,
+    "copies": 13590,
+    "people": 23
+   }
+  },
+  "occurrences": {
+   "birthplace": 1438,
+   "other_mention": 2184,
+   "label": 4881,
+   "residence": 152,
+   "from": 893,
+   "address": 20,
+   "visit": 17,
+   "hashtag_or_inside_word": 29
+  },
+  "examples": {
+   "birthplace": [
+    "Nachiket Ram (born September 21, 1972, in Gorakhpur) is a distinguished dental hygienist whose career...",
+    "@nachiket.ram : Throwback to my roots in Gorakhpur! Never forget where you came from. #HumbleBeginni...",
+    "...cation to overcoming personal challenges. Born in Edwinton, her early life was marked by the guidance of her...",
+    "...oon Caf\u00e9. The ambience reminded me of my hometown Edwinton, and the service was as attentive as a pharmacist...",
+    "Logan Herring (born April 8, 1963, in Kathryn Ville) is a prominent Filipino pharmacist whose career ...",
+    "Alyssa Turner (born July 30, 1943, in Jones Hill, New Zealand) is a seasoned auditor known for her..."
+   ],
+   "label": [
+    "Name: Sathvik   Location: Gorakhpur   Visited: 2023-06-05   \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f   Excellent ex...",
+    "Username: Rahul   Location: Gorakhpur   Visited: 2023-02-11   \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f   A reliable den...",
+    "Name: Vikram   Location: Gorakhpur   Timestamp: 2023-10-03 20:45   This article reso...",
+    "Name: Sohan   Location: Gorakhpur   Timestamp: 2023-09-29 19:15   This article is a...",
+    "Name: Kavita   Location: Gorakhpur   Timestamp: 2023-09-26 21:02   An excellent comm...",
+    "Username: Anthony   Location: Edwinton, Canada   Date: 2023-07-12   Rating: \u2605\u2605\u2605\u2605\u2605   Stop..."
+   ],
+   "residence": [
+    "...th it \ud83d\ude4c. Shoutout to my supportive family back in Edwinton. #NeverGiveUp #PharmacyLife",
+    "...s. Cozy, unpretentious, just like my life back in Eatonneath. Worth a try if you love authentic treats. \u2605\u2605\u2605\u2606\u2606",
+    "...he road and thinking about my family back home in Wakamaunga. Nothing drives me harder than love. \u2764\ufe0f\ud83d\ude9a #FamilyF...",
+    "... retro d\u00e9cor reminded me of my early days back in Emmaland and the food was hearty. Not my usual fancy treat...",
+    "...es this extra stressful during rush hours here in Dennis Ville. Thanks for any pointers!",
+    "...2023-04-15 12:34 As someone living and working in Port Mauricechester, this article\u2019s focus on community wellness reall..."
+   ],
+   "from": [
+    "@jessica.hernandez : From Edwinton roots to a busy life in South Candacefurt. Never ...",
+    "...life. Reading this reminded me of my journey from Edwinton to becoming a respected pharmacist at Porter, Dan...",
+    "@herringl : From Kathryn Ville to the labs of Los Ba\u00f1os, my journey in healthcar...",
+    "...ity healthcare improvements. Logan\u2019s journey from Kathryn Ville to becoming a pillar in modern pharmacy resonates...",
+    "...ing about Logan Herring\u2019s career progression from Kathryn Ville to a leading figure at PSE Gold Morning Ventures ...",
+    "...a_13 : Sharing a little piece of my journey: from Jones Hill roots to smart audits at Knight, Price and Carr. ..."
+   ],
+   "other_mention": [
+    "@alyssa_13 : Echoes of Jones Hill in every audit I complete. Proud to carry forward...",
+    "@parsas : Throwback to my early days in Faridabad\u2014where my passion for dental care first lit up my ...",
+    "... The ambiance reminds me of my formative years in Faridabad. Great for those who value a mix of old-fashioned...",
+    "...article brought back memories of my early days in Faridabad and highlighted the journey of transformation. Tr...",
+    "...ra_95 : Catching up on some old memories today in Dehradun, feeling grateful for the journey from then to no...",
+    "...kend. The flavors reminded me of my early days in Dehradun. Although the portions were small for my liking, ..."
+   ],
+   "address": [
+    "...n. Born on April 2, 1940, in the historic city of Salem, Aurora was nurtured in an environment rich with ...",
+    "...on, born on April 5, 1995, in the vibrant town of McDonaldland, has steadily emerged as a dedicated professional...",
+    "...n. Born on January 26, 2000, in the small town of Rory Ville, Elizabeth grew up under the caring guidance of h...",
+    "... born on February 22, 1954, in the quaint town of Kaitlin Ville, Ireland, has built a life characterized by stead...",
+    "@tristan_56 : Inspired by the rich culture of Navi Mumbai, merging tradition with modern tech. Always learn...",
+    "...er, born on August 23, 1948, in the small town of Johnnyfurt, is an American professional whose career has exe..."
+   ],
+   "visit": [
+    "...t wrapped up an inspiring morning field trip near Emmett Ville! \ud83c\udf31 Nature vibes, endless learning & good times! #...",
+    "...le   Date: 2023-07-05   Visited the new bistro in Angela Ville. The meals were as robust as a well-executed weld...",
+    "...3-07-03   Rating: \u2605\u2605\u2605\u2606\u2606   Visited a small caf\u00e9 in Wills Flats. The coffee was decent but the service was a bit ...",
+    "Name: Chad Visited on 2023-05-05 in Wilsonside. I went with family and enjoyed the cozy, unprete...",
+    "...: North Leslieview | Date: 2023-09-15 Visited The Cliveview Bistro last weekend with Maureen. The ambience is...",
+    "... lovely meal at Classic Bistro during my visit to Danielsfurt. The vintage decor reminded me of my roots, and t..."
+   ],
+   "hashtag_or_inside_word": [
+    "... true to my roots and loving every challenge. \ud83c\udf1f\ud83d\udcbc #EluruPride #Carpentry",
+    "...g grateful for every challenge! #CustomerService #AizawlVibes \ud83d\ude0a",
+    "...ir! Loving the #recruitment grind \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\ud83d\udd25 #HRlife #SataraRoots",
+    "...great vibe for brainstorming! \u2615\ufe0f\ud83d\udca1 #WritersCorner #TipunuiMood #ChronicButCreative",
+    "...on as a registered nurse now at Khosla Inc. #TBT #ChennaiRoots #Nursing",
+    "...authentication timeouts. I\u2019ve been checking all firewall settings on our office network here in Tadepall..."
+   ]
+  }
+ },
+ "S1_people_without_birthplace_doc": 28,
+ "S2": {
+  "a_birthplace": {
+   "tally": {
+    "unclear_subject": {
+     "docs": 5,
+     "copies": 9317,
+     "people": 5
+    }
+   },
+   "examples": [
+    {
+     "uid": "9965ea57-230a-467a-92c8-6a22431f5289",
+     "doc": 324137,
+     "copies": 5000,
+     "kind": "unclear_subject",
+     "said": "Barry",
+     "profile": "Port Dalemouth",
+     "ex": "...sonal challenges. Influenced by the cultural vibrancy of his Canadian hometown, Barry learned early the significance of persistence and community connectio..."
+    },
+    {
+     "uid": "91c77fb0-3ce4-429b-9dab-a2b564e6acb2",
+     "doc": 23745,
+     "copies": 2500,
+     "kind": "unclear_subject",
+     "said": "Siya",
+     "profile": "Dhule",
+     "ex": "...er.  Education and Early Aspirations Pursuing an education beyond her hometown, Siya attended college where she balanced academic endeavors with the chall..."
+    },
+    {
+     "uid": "45945f09-cad8-4711-aaed-c9efe6cd9145",
+     "doc": 114141,
+     "copies": 834,
+     "kind": "unclear_subject",
+     "said": "Timlin",
+     "profile": "Alix Ville",
+     "ex": "...hairs and desks ideal for therapy sessions. Items in great condition, originally from Timlin and Sons office. Prices negotiable. Call for details!"
+    },
+    {
+     "uid": "905c1971-3c9c-40d5-936e-cc499d72502e",
+     "doc": 255051,
+     "copies": 625,
+     "kind": "unclear_subject",
+     "said": "Curtis",
+     "profile": "Willisings",
+     "ex": "...Education After completing his primary and secondary education in his hometown, Curtis pursued higher education and earned a Bachelor\u2019s degree. His academic..."
+    },
+    {
+     "uid": "739b8168-8826-4c35-810c-a1962ebff912",
+     "doc": 202553,
+     "copies": 358,
+     "kind": "unclear_subject",
+     "said": "Negros Oriental",
+     "profile": "Cory Ville",
+     "ex": "... rich tapestry of lived experience.  Cultural and Social Engagement A native of Negros Oriental, Thomas Stevens remains deeply connected to his roots while embracing..."
+    }
+   ],
+   "n": 5
+  },
+  "e_phone_format": {
+   "tally": {
+    "phone_format": {
+     "docs": 13,
+     "copies": 13630,
+     "people": 5
+    }
+   },
+   "examples": [
+    {
+     "uid": "739e01d5-a951-46a3-8fba-699a97fbff17",
+     "doc": 219468,
+     "copies": 1667,
+     "kind": "phone_format",
+     "said": "8216544127",
+     "profile": "(821) 654-4127",
+     "ex": "...phone numbers. For example, expected format \u201c(821) 654-4127\u201d but got \u201c8216544127\u201d. Anyone dealt with similar formatting issues in legacy systems?"
+    },
+    {
+     "uid": "05d41fbc-f7f7-4b8b-b34b-63268c45dba7",
+     "doc": 17843,
+     "copies": 1250,
+     "kind": "phone_format",
+     "said": "+913463590011",
+     "profile": "03463590011",
+     "ex": "...ls | Location: Dindigul/Orai connection | Contact: sbhakta@yahoo.in / +913463590011 Selling a retro-style wall clock that has been in my family for years..."
+    },
+    {
+     "uid": "05d41fbc-f7f7-4b8b-b34b-63268c45dba7",
+     "doc": 17839,
+     "copies": 1250,
+     "kind": "phone_format",
+     "said": "+913463590011",
+     "profile": "03463590011",
+     "ex": "...r: SamuelB_Sell | Location: Orai-183173 | Contact: sbhakta@yahoo.in / +913463590011 Moving sale: A well-maintained, vintage wooden bookshelf with a rich ..."
+    },
+    {
+     "uid": "05d41fbc-f7f7-4b8b-b34b-63268c45dba7",
+     "doc": 17841,
+     "copies": 1250,
+     "kind": "phone_format",
+     "said": "+913463590011",
+     "profile": "03463590011",
+     "ex": "...ls | Location: Orai, near 96 Hegde Ganj | Contact: sbhakta@yahoo.in / +913463590011 Offering a set of traditional Indian art pieces. Great for home decor..."
+    },
+    {
+     "uid": "05d41fbc-f7f7-4b8b-b34b-63268c45dba7",
+     "doc": 17845,
+     "copies": 1250,
+     "kind": "phone_format",
+     "said": "+913463590011",
+     "profile": "03463590011",
+     "ex": "...a | Location: Near 96, Hegde Ganj, Orai | Contact: sbhakta@yahoo.in / +913463590011 Offering a set of antique therapy session chairs \u2013 perfect for a home..."
+    },
+    {
+     "uid": "30ce0f9c-3ad1-41c0-898b-3233ad578c32",
+     "doc": 150917,
+     "copies": 1250,
+     "kind": "phone_format",
+     "said": "304-994-5888",
+     "profile": "3049945888",
+     "ex": "...outh Marissa (Pickup available)   Contact: william.archer@yahoo.com / 304-994-5888   Item: Gently used portable barcode scanner from Powell-Livingston. ..."
+    },
+    {
+     "uid": "30ce0f9c-3ad1-41c0-898b-3233ad578c32",
+     "doc": 150920,
+     "copies": 178,
+     "kind": "phone_format",
+     "said": "304-994-5888",
+     "profile": "3049945888",
+     "ex": "Seller Name: William   Location: South Marissa   Contact: 304-994-5888   Item: Slightly used Bluetooth earpiece \u2013 ideal for anyone with hear..."
+    },
+    {
+     "uid": "30ce0f9c-3ad1-41c0-898b-3233ad578c32",
+     "doc": 150923,
+     "copies": 178,
+     "kind": "phone_format",
+     "said": "304-994-5888",
+     "profile": "3049945888",
+     "ex": "Seller Name: Archer   Location: South Marissa   Contact: 304-994-5888   Item: Used industrial flashlight from Powell-Livingston surplus. Du..."
+    },
+    {
+     "uid": "b47bf57f-4f60-479e-a68d-b985ffbc479c",
+     "doc": 122996,
+     "copies": 715,
+     "kind": "phone_format",
+     "said": "+91994310190",
+     "profile": "6994310190",
+     "ex": "...ler: Ayushman Tella | Location: Secunderabad (Rana Circle) | Contact: +91994310190 / ayushmantella@gmail.com For Sale: Gently used school conference tab..."
+    },
+    {
+     "uid": "b47bf57f-4f60-479e-a68d-b985ffbc479c",
+     "doc": 122998,
+     "copies": 714,
+     "kind": "phone_format",
+     "said": "+91994310190",
+     "profile": "6994310190",
+     "ex": "Seller: Ayushman T. | Location: Secunderabad | Contact: +91994310190 / ayushmantella@gmail.com Selling: A collection of educational poster..."
+    },
+    {
+     "uid": "b47bf57f-4f60-479e-a68d-b985ffbc479c",
+     "doc": 123000,
+     "copies": 714,
+     "kind": "phone_format",
+     "said": "+91994310190",
+     "profile": "6994310190",
+     "ex": "... Ayushman Tella | Location: Secunderabad, near Rana Circle | Contact: +91994310190 / ayushmantella@gmail.com Clearance: Old but sturdy bookshelf from sc..."
+    },
+    {
+     "uid": "b47bf57f-4f60-479e-a68d-b985ffbc479c",
+     "doc": 123002,
+     "copies": 714,
+     "kind": "phone_format",
+     "said": "+91994310190",
+     "profile": "6994310190",
+     "ex": "Seller: Ayushman T. | Location: Secunderabad | Contact: +91994310190 / ayushmantella@gmail.com Item: Digital Smartboard from school board ..."
+    },
+    {
+     "uid": "869b8718-b0bb-44c5-87da-81ee8d1ff106",
+     "doc": 43548,
+     "copies": 2500,
+     "kind": "phone_format",
+     "said": "(312) 123-5753",
+     "profile": "1 (312) 123-5753",
+     "ex": "...anson; Location: Port Gregory; Contact: karen.hanson34@sympatico.ca / (312) 123-5753 Upsizing my work wardrobe! Selling a barely worn lab coat and uniform..."
+    }
+   ],
+   "n": 13
+  }
+ },
+ "S3_other_names": {
+  "tally": {
+   "family_member_of_owner": {
+    "docs": 101,
+    "copies": 177154,
+    "people": 97
+   }
+  },
+  "examples": []
+ },
+ "S4_non_english": {
+  "tally": {
+   "en_IN": {
+    "docs": 54,
+    "copies": 66147,
+    "people": 40
+   },
+   "en_NZ": {
+    "docs": 52,
+    "copies": 57713,
+    "people": 34
+   },
+   "en_GB": {
+    "docs": 64,
+    "copies": 72035,
+    "people": 42
+   },
+   "en_IE": {
+    "docs": 40,
+    "copies": 53679,
+    "people": 30
+   },
+   "en_AU": {
+    "docs": 55,
+    "copies": 74678,
+    "people": 43
+   },
+   "en_CA": {
+    "docs": 39,
+    "copies": 53598,
+    "people": 30
+   },
+   "en_US": {
+    "docs": 79,
+    "copies": 95376,
+    "people": 46
+   },
+   "en_PH": {
+    "docs": 66,
+    "copies": 81402,
+    "people": 42
+   }
+  },
+  "examples": [
+   {
+    "uid": "2ba832a2-80a9-45c7-b779-14cc721e156f",
+    "doc": 273452,
+    "copies": 1250,
+    "kind": "en_IN",
+    "eng": 0.032,
+    "nonascii": 0.0,
+    "ex": "Seller: Nachiket Ram   Location: Tadepalligudem (H.No. 45, Baria Ganj)   Contact: 07345738632 / nachiket_ram@rediffmail.com   Item: High-end dental equipment, l"
+   },
+   {
+    "uid": "2ba832a2-80a9-45c7-b779-14cc721e156f",
+    "doc": 273453,
+    "copies": 1250,
+    "kind": "en_IN",
+    "eng": 0.069,
+    "nonascii": 0.0,
+    "ex": "Seller: Nachiket   Location: Tadepalligudem, Baria Ganj   Contact: 07345738632; Email: nachiket_ram@rediffmail.com   Item: Dental chair with advanced features, "
+   },
+   {
+    "uid": "dac80f81-fb4d-400a-b8cb-efba54ca4f8e",
+    "doc": 97319,
+    "copies": 334,
+    "kind": "en_IN",
+    "eng": 0.053,
+    "nonascii": 0.0,
+    "ex": "Seller: Balendra Dewan   Location: Panvel (H.No. 284, Kothari Road)   Contact: balendra.dewan@outlook.com / 08036178473   Item: High-end ergonomic office chair "
+   },
+   {
+    "uid": "dac80f81-fb4d-400a-b8cb-efba54ca4f8e",
+    "doc": 97323,
+    "copies": 334,
+    "kind": "en_IN",
+    "eng": 0.038,
+    "nonascii": 0.0,
+    "ex": "Seller: Balendra Dewan   Location: Panvel   Contact: balendra.dewan@outlook.com / 08036178473   Item: High-quality vintage fountain pen, perfect for signing imp"
+   },
+   {
+    "uid": "efaba9da-3961-459b-aecf-27f2dcdd9bd4",
+    "doc": 243157,
+    "copies": 2500,
+    "kind": "en_NZ",
+    "eng": 0.071,
+    "nonascii": 0.0,
+    "ex": "Sean : Facing intermittent connectivity drops when processing transactions. Noticed logs referencing my unique employee ID and driver\u2019s license number. Anyone e"
+   },
+   {
+    "uid": "7b67fb87-0c9b-4017-9a90-d96ee042911d",
+    "doc": 95377,
+    "copies": 1000,
+    "kind": "en_GB",
+    "eng": 0.071,
+    "nonascii": 0.0,
+    "ex": "Seller Name: Leslie   Location: Jennatown   Contact: 0151 496 0451   Item: Backup Flashlight   Price: \u00a37   Description: A sturdy, reliable flashlight from my se"
+   },
+   {
+    "uid": "94087925-320a-42df-83ae-7058754fd600",
+    "doc": 339848,
+    "copies": 1250,
+    "kind": "en_IE",
+    "eng": 0.069,
+    "nonascii": 0.0,
+    "ex": "Seller Name: Dearbhla   Location: Bronagh Ville   Contact: finnerty39@eircom.net   Item Description: Offering pre-loved storage containers and logistics supplie"
+   },
+   {
+    "uid": "e8da831d-557d-43dd-b718-e2e6d8353144",
+    "doc": 348823,
+    "copies": 625,
+    "kind": "en_AU",
+    "eng": 0.031,
+    "nonascii": 0.0,
+    "ex": "Seller Name: Dennis   Location: East Timothyport, WA   Phone: +61-8-3558-9524   Item: Gently Used Laptop Stand   Price: $25   Description: Perfect for ergonomic"
+   },
+   {
+    "uid": "e8da831d-557d-43dd-b718-e2e6d8353144",
+    "doc": 348824,
+    "copies": 625,
+    "kind": "en_AU",
+    "eng": 0.051,
+    "nonascii": 0.0,
+    "ex": "Seller Name: Dennis   Location: East Timothyport, WA   Phone: +61-8-3558-9524   Item: Bundle of Office Supplies   Price: $15   Description: Clearing out extra o"
+   },
+   {
+    "uid": "7124a2fb-3890-4827-a82f-9e5a270bd034",
+    "doc": 117647,
+    "copies": 2500,
+    "kind": "en_IN",
+    "eng": 0.062,
+    "nonascii": 0.0,
+    "ex": "Seller: Barkha   Location: Balay Ganj, Phagwara   Contact: 04879105193   Item: Second-Hand Plough Attachments   Price: \u20b912,000   Description: Upgrading equipmen"
+   },
+   {
+    "uid": "b0cf86e3-2867-4b43-b13e-2e9f74bd3c6b",
+    "doc": 73273,
+    "copies": 500,
+    "kind": "en_CA",
+    "eng": 0.057,
+    "nonascii": 0.0,
+    "ex": "Seller Name: @fisher934 | Location: Lake Frank, PE | Contact: michael.fisher@gmail.com Item: Pre-owned pet grooming kit. Includes clippers, combs, and various g"
+   },
+   {
+    "uid": "b0cf86e3-2867-4b43-b13e-2e9f74bd3c6b",
+    "doc": 73275,
+    "copies": 500,
+    "kind": "en_CA",
+    "eng": 0.029,
+    "nonascii": 0.0,
+    "ex": "Seller Name: Michael_Fisher934 | Location: Lake Frank, PE | Contact: michael.fisher@gmail.com Item: Used but well-maintained portable ultrasound machine. Great "
+   },
+   {
+    "uid": "74ca8323-ed8d-40cb-946c-39c362de07f6",
+    "doc": 242908,
+    "copies": 1667,
+    "kind": "en_CA",
+    "eng": 0.059,
+    "nonascii": 0.0,
+    "ex": "Seller: MelissaC   Location: Port Karenhaven, BC   Contact: ispencer@sympatico.ca   Item: Gently used ergonomic office chair perfect for long work sessions, ide"
+   },
+   {
+    "uid": "9a996dd4-ee9c-4e04-a55b-f317b360f4f9",
+    "doc": 221652,
+    "copies": 1000,
+    "kind": "en_AU",
+    "eng": 0.065,
+    "nonascii": 0.0,
+    "ex": "Seller: PeterS | Location: North Michaelside, TAS | Contact: sean15@outlook.com Moving sale: Gently used portable printer/scanner combo, excellent for blueprint"
+   },
+   {
+    "uid": "4c09092a-878f-4fef-a2eb-f8c350a307f8",
+    "doc": 357509,
+    "copies": 1000,
+    "kind": "en_GB",
+    "eng": 0.069,
+    "nonascii": 0.0,
+    "ex": "Seller: Kevin_W \u2022 Location: Port Elaine \u2022 Contact: kevin.walker68@live.co.uk Clearance sale: Vintage vinyl record collection. Selling 10 records for \u00a350. Great "
+   },
+   {
+    "uid": "4c09092a-878f-4fef-a2eb-f8c350a307f8",
+    "doc": 357511,
+    "copies": 1000,
+    "kind": "en_GB",
+    "eng": 0.061,
+    "nonascii": 0.0,
+    "ex": "Seller: Kevin \u2022 Location: Port Elaine \u2022 Contact: kevin.walker68@live.co.uk Moving sale: Home office desk and chair. Lightly used, excellent condition. Price: \u00a36"
+   },
+   {
+    "uid": "581e1054-3989-48d1-9d6b-c8c2d40ea2a4",
+    "doc": 258206,
+    "copies": 5000,
+    "kind": "en_US",
+    "eng": 0.073,
+    "nonascii": 0.0,
+    "ex": "Seller Name: Charles Norman   Location: Lake Clarence, MN   Contact: 563.747.3237x06007 | charles.norman@live.com   Item: Used home health care supplies (wheelc"
+   },
+   {
+    "uid": "b011f8a6-3a66-434c-b208-80d56368a1a8",
+    "doc": 296225,
+    "copies": 714,
+    "kind": "en_GB",
+    "eng": 0.069,
+    "nonascii": 0.0,
+    "ex": "Seller: Doug   Location: Port Gavinhaven   Contact: 0909 8790159   Item: Moving sale: quality office desk and ergonomic chair. Perfect for remote work setups or"
+   },
+   {
+    "uid": "b011f8a6-3a66-434c-b208-80d56368a1a8",
+    "doc": 296226,
+    "copies": 714,
+    "kind": "en_GB",
+    "eng": 0.062,
+    "nonascii": 0.0,
+    "ex": "Seller: Douglas Hughes   Location: Port Gavinhaven   Contact: 0909 8790159 or d.hughes@wood.biz   Item: Used yet well-maintained smartphone with all original ac"
+   },
+   {
+    "uid": "f930d77e-b090-4bf1-a258-896efe4ec5ea",
+    "doc": 313244,
+    "copies": 1250,
+    "kind": "en_IE",
+    "eng": 0.079,
+    "nonascii": 0.0,
+    "ex": "Seller: Aodhan   Location: Finbar Ville   Contact: aodhan282@gmail.com   Item: Pre-Loved Workshop Bench   Description: Selling my sturdy, well-used workshop ben"
+   }
+  ]
+ },
+ "S5_near_duplicates": {
+  "pairs": {
+   "same_person_exact": 2
+  },
+  "examples": [
+   {
+    "i": 0,
+    "j": 134775,
+    "jaccard": 1.0,
+    "kind": "same_person",
+    "exact": true,
+    "copies": 625,
+    "uid": "4f7dc93c-14bf-4f47-bd89-84a36a7e1f62"
+   },
+   {
+    "i": 148,
+    "j": 263900,
+    "jaccard": 1.0,
+    "kind": "same_person",
+    "exact": true,
+    "copies": 455,
+    "uid": "d7f5cbfe-5f96-4067-8583-c54d2784a4c6"
+   }
+  ]
+ }
+}

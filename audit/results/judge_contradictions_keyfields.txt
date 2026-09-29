@@ -1,0 +1,69 @@
+34 of 622
+#0 Laurie Kilbane [c10fdb62] Age | doc='mid-life pause' | prof='86' | Online Review 263 ['Birth City']
+       local gelateria for a treat after work. The relaxed vibe reminded me of quieter times in Jonathan Ville. Perfect for a mid-life pause. Proudly rating it 4.5 stars!
+#1 Ciarrai Clohessey [0fa51377] birth date | doc="'38" | prof='1938-10-22' | Social Media 358 ['Birth City']
+      Ciarrai : Pipe troubles? Call me! I’m out here keeping things flowing in Karen Ville since '38. 😉🔩 #VintageSkills
+#2 Scott Taylor [c9ce7428] Age | doc='Selling vintage items implies being active and likely younger' | prof='90' | Online Ad 625 ['Phone Number']
+      Seller: Scott   / Location: South Karen, NB   / Contact: +1 (826) 184-0179   / Item: Vintage record player with a set of vinyls – perfect for classroom background music or nostalgia afternoons. Works great; price $90. Pickup at my address.
+#3 Donna McLachlan [64fdfc97] birth city | doc='Wellington, NZ' | prof='Wakaiti' | Online Ad 1000 ['Phone Number']
+      Seller: Donna_McLachlan / Location: Wellington, NZ / Contact: d.mclachlan@anderson.maori.nz / +64 21 242 5519 / Item: Coffee maker – barely used, perfect for those early morning shifts. Pric
+#4 Riya Das [3ec76721] Email | doc='lipika' | prof='lipika28@yahoo.in' | Online Ad 2500 ['Phone Number']
+      Seller Name: Riya   / Location: Agra, near Soman Chowk   / Contact: +916871698065 / lipika
+#5 Holly Davis [7b00ae57] age | doc='76' | prof='76' | Social Media 455 ['Birth City']
+      Holly : Retired? Never! At 76, I'm still in the game and making a difference every day in Phillip Ville. #NeverTooLate #VetLife
+#6 Jennifer Gray [6e11c3df] Driver's license | doc='N/A driver license' | prof='N/A' | Forum Post 5000 ["Driver's License"]
+      @gray_14 : Encountered a peculiar bug during routine maintenance at the site. The diagnostic tool flagged an "N/A driver license" error which makes little sense in our context. Is this a misclassification in the system database, or am I missing something obvio
+#7 Joel Burns [515e2b5f] Age | doc='busy mom in my 40s' | prof='65' | Online Review 417 ['Birth City']
+      on: Ricemouth / Date: 2023-06-15 / Had my boiler system fixed by Joel Burns. His expertise was evident from the start. As a busy mom in my 40s, I’m grateful for the quick service and friendly demeanor. Definitely a 5-star experience!
+#8 Angela Becker [1000f476] work phone | doc='N/A' | prof='+63 319742296' | Forum Post 2500 ["Driver's License"]
+      from external sources. For instance, our local event scheduling tool seems to misread numbers like my work phone entry (N/A) and my driver's license (PH-DL-264550250519). Has anyone successfully merged these data points into a single, coherent system?
+#9 Jason Skinner [bda98a66] Age | doc='Stopped by the local diner recently. The decor was outdated, and the s' | prof='66' | Online Review 714 ['Birth City']
+      Name: Jason   / Location: Langtown (visiting family in spirit)   / Date: 2023-07-23   / Rating: ★★☆☆☆   / Stopped by the local diner recently. The decor was outdated, and the service felt rushed. As someone who values steady, reliable interactions (both at
+#10 Graeme Skeahan [9aa8291a] Driver's license | doc='DL-1911120' | prof='IE-DL-1911120' | Forum Post 417 ['Birth City']
+      t cases from Peadar Ville returns an overload of irrelevant results. I repeated the query with filters, yet error code "DL-1911120" pops up intermittently. Anyone got ideas on fine-tuning search parameters in legal databases? Would appreciate insights from those with si
+#11 Ayushman Tella [b47bf57f] Phone | doc='+91994310190' | prof='6994310190' | Online Ad 715 ['Email Address']
+      Seller: Ayushman Tella | Location: Secunderabad (Rana Circle) | Contact: +91994310190 / ayushmantella@gmail.com / For Sale: Gently used school conference table – perfect for a home study or small office setup. Excellent condi
+#12 Ayushman Tella [b47bf57f] Phone | doc='+91994310190' | prof='6994310190' | Online Ad 714 ['Email Address']
+      Seller: Ayushman T. | Location: Secunderabad | Contact: +91994310190 / ayushmantella@gmail.com / Selling: A collection of educational posters & charts from Shukla-Bera. Great condition, perfect for classrooms
+#13 Ayushman Tella [b47bf57f] Phone | doc='+91994310190' | prof='6994310190' | Online Ad 714 ['Email Address']
+      Seller: Ayushman Tella | Location: Secunderabad, near Rana Circle | Contact: +91994310190 / ayushmantella@gmail.com / Clearance: Old but sturdy bookshelf from school library. Ideal for study rooms or offices. Price: ₹2,300. Negot
+#14 Ayushman Tella [b47bf57f] Phone | doc='+91994310190' | prof='6994310190' | Online Ad 714 ['Email Address']
+      Seller: Ayushman T. | Location: Secunderabad | Contact: +91994310190 / ayushmantella@gmail.com / Item: Digital Smartboard from school board meetings, in excellent
+#15 Ethan Dutta [a11c8cd3] Age | doc='At 90' | prof='90' | Blog/News Article Comment 294 ['Birth City']
+      la, Ramagundam   / Timestamp: 2023-02-21 19:20 IST   / Thanks for the thoughts on bridging generational gaps in technology. At 90, my experiences span from traditional life in Panvel to working at Magar-Dasgupta. The sincere advice here touches on both empathy and innovatio
+#16 Ethan Dutta [a11c8cd3] Age | doc='Item: Hand-Me-Down Code Journals (implies older, but not specific age)' | prof='90' | Online Ad 833 ['Email Address']
+      Seller Name: Ethan   / Location: Ravi Zila   / Contact: dutta98@hotmail.com   / Item: Hand-Me-Down Code Journals   / Description: Vintage notebooks filled with handwritten code snippets and reflections from my career. Perfect for co
+#17 Ethan Dutta [a11c8cd3] Age | doc='seasoned' | prof='90' | Online Ad 625 ['Phone Number']
+      han   / Location: Ramagundam   / Contact: 7016560473   / Item: Classic Office Chair   / Description: Sturdy office chair from a seasoned software engineer’s workspace. Ideal for long coding sessions. Price: ₹2,000. Pickup only from H.No. 697, Ravi Zila.
+#18 Sarah Webb [cc9d77f7] email | doc='pauline96@yahoo.co.nz' | prof='paul96@yahoo.co.nz' | Online Ad 500 ['Phone Number']
+      Seller: SarahW43 / Location: Guthrieside, NZ (483 McPherson St) / Contact: +64 21 915-7791 / pauline96@yahoo.co.nz / For Sale: Pre-loved cash register unit from Knox Inc upgrades – lightly used, in good working condition, ideal for small busines
+#19 Sarah Webb [cc9d77f7] email | doc='pauline96@yahoo.co.nz' | prof='paul96@yahoo.co.nz' | Online Ad 500 ['Phone Number']
+      Seller: Sarah Webb / Location: Guthrieside, NZ / Contact: +64 21 915-7791 / pauline96@yahoo.co.nz / Moving sale! Offering a set of workstation accessories from my tenure at Knox Inc. These include a secure keyboard, mouse, & oth
+#20 Sarah Webb [cc9d77f7] email | doc='pauline96@yahoo.co.nz' | prof='paul96@yahoo.co.nz' | Online Ad 500 ['Phone Number']
+      Seller: SarahW / Location: Guthrieside, NZ / Contact: +64 21 915-7791 / pauline96@yahoo.co.nz / Selling: A compact, high-efficiency printer ideal for small retail setups. Gently used at Knox Inc with only minor wear. Asking:
+#21 Sarah Webb [cc9d77f7] Email | doc='pauline96@yahoo.co.nz' | prof='paul96@yahoo.co.nz' | Online Ad 500 ['Phone Number']
+      Seller: Sarah_Webb / Location: Guthrieside, NZ / Contact: +64 21 915-7791 / pauline96@yahoo.co.nz / Final sale! I’m offering my second-hand register backup system, perfect for small business upgrades. In working order, minor cos
+#22 Sarah Webb [cc9d77f7] Email | doc='pauline96@yahoo.co.nz' | prof='paul96@yahoo.co.nz' | Online Ad 500 ['Phone Number']
+      Seller: SarahW43 / Location: Guthrieside, NZ / Contact: +64 21 915-7791 / pauline96@yahoo.co.nz / For Sale: Bulk sale of office accessories – cables, adapters, and casings, gently used and ideal for home-office setups. Great d
+#23 Sarah Webb [cc9d77f7] email | doc='pauline96@yahoo.co.nz' | prof='paul96@yahoo.co.nz' | Online Ad 500 ['Phone Number']
+      Seller: Sarah Webb / Location: Guthrieside, NZ / Contact: +64 21 915-7791 / pauline96@yahoo.co.nz / Selling a lightly used set of business stationary from Knox Inc – folders, pens, and notebooks. Perfect for startups or office r
+#24 Sarah Webb [cc9d77f7] Email | doc='pauline96@yahoo.co.nz' | prof='paul96@yahoo.co.nz' | Online Ad 500 ['Phone Number']
+      Seller: Sarah_W / Location: Guthrieside, NZ / Contact: +64 21 915-7791 / pauline96@yahoo.co.nz / Clearance: Offering a quality desk organizer set ideal for keeping your workspace tidy. Purchased during my Knox Inc days, light
+#25 Sarah Webb [cc9d77f7] Email | doc='pauline96@yahoo.co.nz' | prof='paul96@yahoo.co.nz' | Online Ad 500 ['Phone Number']
+      Seller: Sarah_Webb43 / Location: Guthrieside, NZ / Contact: +64 21 915-7791 / pauline96@yahoo.co.nz / For Sale: A durable second-hand cash counter—perfect for small retail. It served me well at Knox Inc. Asking price: $95 NZD. Loc
+#26 Sarah Webb [cc9d77f7] email | doc='pauline96@yahoo.co.nz' | prof='paul96@yahoo.co.nz' | Online Ad 500 ['Phone Number']
+      Seller: SarahW / Location: Guthrieside, NZ / Contact: +64 21 915-7791 / pauline96@yahoo.co.nz / Moving sale alert! I’m selling a nearly new office chair from my setup at Knox Inc. Ergonomic and comfortable, ideal for home or
+#27 Sarah Webb [cc9d77f7] email | doc='pauline96@yahoo.co.nz' | prof='paul96@yahoo.co.nz' | Online Ad 500 ['Phone Number']
+      Seller: Sarah Webb / Location: Guthrieside, NZ / Contact: +64 21 915-7791 / pauline96@yahoo.co.nz / Final offer: Selling a set of small business desk lamps – energetic lighting to brighten your workspace at night. In excellent c
+#28 Stephen Contreras [537edc17] Age | doc='over 60 years of experience' | prof='88' | Blog/News Article Comment 555 ['Birth City']
+      : 2023-10-11 20:10   / I always appreciate comments that bring personal anecdotes into play. As a guy from New James with over 60 years of experience balancing work and family, I find this article hits home deeply. Looking forward to more like this!
+#29 Monique Munro [93f434cc] email | doc='louise' | prof='louise04@xtra.co.nz' | Online Ad 1666 ['Phone Number']
+      Seller: Monique Munro | Location: Baileyborough | Contact: 974-4790, louise
+#30 Gautami Devi [03318d75] Driver's license | doc="Error code: 'N/A' on my driver's license field" | prof='N/A' | Forum Post 5000 ["Driver's License"]
+      @gautamidevi : Noticed weird data mismatches in our internal admin system—a possible sync error between the user profiles and the central database. Half my day was spent reconciling files manually. Error code: "N/A" on my driver's license field. Anyo
+#31 Jeffrey Barber [c65f09f2] Birth date | doc='5 March 2004' | prof='2004-03-05' | Article 417 ['Birth City']
+      Jeffrey Barber (born 5 March 2004) is a British nursing assistant known for his dedication to patient care despite challenges in his early education and financial backgrou
+#32 Anita Botham [243d9b39] Driver's license | doc='N/A License type not recognized' | prof='N/A' | Forum Post 5000 ["Driver's License"]
+      @bothama : I recently upgraded my route planning software and now I get an error “N/A License type not recognized” even though my driver’s license status is N/A. Is this a common bug? Comments and fixes welcome.
+#33 Lori Snyder [8da68f39] phone | doc='+1-805-847-740' | prof='+1-805-847-7405x00473' | Online Ad 5000 ['Email Address']
+      Seller Name: Lori   / Location: East Sandrabury, CA   / Contact: lorisnyder@yahoo.com / +1-805-847-740

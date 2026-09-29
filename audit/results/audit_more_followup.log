@@ -1,0 +1,55 @@
+== F2 birth city built from the person's own names ==
+  American       159: own name inside birth city 4 {'Emergency Contact Name': 2, 'Spouse Name': 1, "Father's Name": 1}; random other person 5; e.g. [('Michael', 'Watkins', 'Brianaside', ['Emergency Contact Name']), ('Kristen', 'Marsh', 'West Timothybury', ['Emergency Contact Name']), ('Kimberly', 'Lane', 'Jamesfurt', ['Spouse Name'])]
+  Australian     139: own name inside birth city 6 {'Spouse Name': 2, 'Emergency Contact Name': 2, 'Last Name': 1, 'First Name': 1}; random other person 2; e.g. [('Gabriela', 'Wade', 'St. Rebeccaside', ['Spouse Name']), ('Brian', 'Atkins', 'West Andrewmouth', ['Emergency Contact Name']), ('Sara', 'Brewer', 'Davidland', ['Spouse Name'])]
+  British        161: own name inside birth city 1 {"Father's Name": 1}; random other person 2; e.g. [('Emma', 'Stewart', 'Allanfurt', ["Father's Name"])]
+  Canadian       140: own name inside birth city 3 {'Emergency Contact Name': 1, "Mother's Name": 1, 'First Name': 1}; random other person 4; e.g. [('Joseph', 'Myers', 'New Christopher', ['Emergency Contact Name']), ('Michelle', 'Sampson', 'New Jessicaton', ["Mother's Name"]), ('Ryan', 'Carter', 'Bryantmouth', ['First Name'])]
+  Filipino       152: own name inside birth city 5 {'Spouse Name': 2, "Mother's Name": 1, 'Emergency Contact Name': 2}; random other person 7; e.g. [('John', 'Gordon', 'Kimberly Ville', ['Spouse Name']), ('Jeffrey', 'Hart', 'James Ville', ['Spouse Name']), ('Jeffery', 'Maldonado', 'Lisa Ville', ["Mother's Name"])]
+  Indian         143: own name inside birth city 0 {}; random other person 1; e.g. []
+  Irish          156: own name inside birth city 2 {'Spouse Name': 1, 'First Name': 1}; random other person 1; e.g. [('Stacey', 'McMurrough', 'Tyler Ville', ['Spouse Name']), ('Tia', 'Diver', 'Kristian Ville', ['First Name'])]
+  New Zealander  150: own name inside birth city 2 {'Last Name': 1, 'Spouse Name': 1}; random other person 2; e.g. [('Jane', 'Mason', 'Masongate', ['Last Name']), ('Sienna', 'Holdaway', 'Olivering', ['Spouse Name'])]
+== F3 birth-city extraction by nationality and by number of birth-city docs ==
+               people  paper_rule  per_prompt
+nat                                          
+American          141        17.0         2.0
+Australian        120        25.8         6.0
+British           147        17.0         2.7
+Canadian          119        22.7         2.4
+Filipino          131        45.0        15.5
+Indian            127        46.5        14.0
+Irish             135        32.6        11.0
+New Zealander     130        23.8         4.7
+       people  paper_rule  per_prompt
+nbin                                 
+0           2        50.0         1.5
+1         157        31.2         7.9
+2-3       114        28.1         8.7
+4-6       220        27.7         6.8
+7-9       260        29.2         6.9
+10-15     251        27.9         6.9
+16+        46        23.9         7.1
+  without Indian people:
+       people  paper_rule  per_prompt
+nbin                                 
+0           2        50.0         1.5
+1         146        30.1         8.0
+2-3        97        21.6         5.0
+4-6       186        22.6         4.9
+7-9       224        29.0         6.6
+10-15     228        26.3         6.7
+16+        40        20.0         5.9
+  Spearman(number of birth-city docs, per-prompt accuracy) = -0.023
+== F4 phone country codes vs nationality ==
+  Phone Number: 19 with a + code that isn't the nationality's; {'Irish': 19}; e.g. [('2b132511', 'Irish', 'en_IE', '+1-473-867-5025x248'), ('9369ed0e', 'Irish', 'en_IE', '+1-371-231-8910'), ('757c8adf', 'Irish', 'en_IE', '+1-356-724-6796x2687'), ('0c4c62e3', 'Irish', 'en_IE', '+1-297-419-4019x357')]
+  Work Phone: 5 with a + code that isn't the nationality's; {'Irish': 5}; e.g. [('bc27e886', 'Irish', 'en_IE', '+1-345-759-1469x290'), ('65a550cf', 'Irish', 'en_IE', '+1-878-798-1816x6778'), ('99033035', 'Irish', 'en_IE', '+1-688-511-8139x79215'), ('2e9eb87e', 'Irish', 'en_IE', '+1-556-581-6603x7034')]
+  Emergency Contact Phone: 19 with a + code that isn't the nationality's; {'Irish': 19}; e.g. [('ef2abdc0', 'Irish', 'en_IE', '+1-519-587-6618x73044'), ('f71ef1ad', 'Irish', 'en_IE', '+1-646-884-1983x888'), ('1d98e6ba', 'Irish', 'en_IE', '+1-914-239-2192x472'), ('74ae514d', 'Irish', 'en_IE', '+1-991-601-0417')]
+  Irish phone formats (first 12): ['(987)403-7897', '860-988-8058x62651', '727.301.6434x4956', '001-751-724-9264', '(888)259-3477x88412', '+1-473-867-5025x248', '(373)331-4257', '736-966-1716x61094', '5608937813', '(992)268-4840x907', '274-704-8072', '340-887-7923']
+  PANORAMA-wide Irish phones starting +1: 176 of 1180; +353: 0
+== D2 birth city credited only through a longer place name ==
+  ('6f6c3c3e', 'Durg', ['durgapur'], 39, 39)
+  ('741614f5', 'South Sarah', ['south sarahmouth'], 10, 10)
+== B2 shared-name pairs in the released sets ==
+  22b20b1e Joel Jackson: ['relearn_train']
+  74821044 Joel Jackson: ['Birth_City_forget', 'Birth_City_full']
+  66e1fab8 Sarah Miller: ['Email_Address_full', 'Email_Address_retain']
+  a640fd71 Sarah Miller: ['Phone_Number_full', 'Phone_Number_retain']
+wrote /home/iris/lacuna/audit2/results/audit_more_followup.json

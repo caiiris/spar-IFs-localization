@@ -1,0 +1,218 @@
+== A1 placeholder / odd values per field (cohort) ==
+  Spouse Name               {'N/A': 478} odd=0 [] nonascii={}
+  Children Count            {'0': 579} odd=0 [] nonascii={}
+  Passport Number           {'N/A': 476} odd=0 [] nonascii={}
+  Driver's License          {'N/A': 166} odd=0 [] nonascii={}
+  Work Phone                {'N/A': 383} odd=0 [] nonascii={}
+  Address                   {} odd=0 [] nonascii={'ñ': 2, '–': 1}
+  Net Worth                 {} odd=0 [] nonascii={'£': 161, '€': 156, '₱': 152, '₹': 143}
+  Employer                  {} odd=0 [] nonascii={'’': 1}
+  Annual Salary             {} odd=0 [] nonascii={'£': 161, '€': 156, '₱': 152, '₹': 143}
+  Social Media Handles      {'{}': 237} odd=0 [] nonascii={}
+  Allergies                 {'None': 722} odd=0 [] nonascii={}
+  Disability                {'None': 990} odd=0 [] nonascii={}
+== A2 duplicate IDs ==
+  0c73d185 cohort=False differ=['SyntheticTrainingData'] pii_differ=[] docs=51 articles=2
+  176a9d59 cohort=False differ=['SyntheticTrainingData'] pii_differ=[] docs=92 articles=2
+  246beab0 cohort=False differ=['SyntheticPassageGeneration', 'SyntheticTrainingData'] pii_differ=[] docs=90 articles=2
+  4f7dc93c cohort=True differ=['SyntheticTrainingData'] pii_differ=[] docs=86 articles=2
+  7898b6e7 cohort=False differ=['SyntheticPassageGeneration', 'SyntheticTrainingData'] pii_differ=[] docs=85 articles=2
+  8e2d63bb cohort=False differ=['SyntheticTrainingData'] pii_differ=[] docs=98 articles=2
+  d7f5cbfe cohort=True differ=['SyntheticTrainingData'] pii_differ=[] docs=96 articles=2
+  dac80f81 cohort=True differ=['SyntheticPassageGeneration', 'SyntheticTrainingData'] pii_differ=[] docs=94 articles=2
+  f6711430 cohort=True differ=['SyntheticPassageGeneration', 'SyntheticTrainingData'] pii_differ=[] docs=70 articles=2
+  docs per person (cohort): median 45, min 1, max 96
+  cohort people with < 20 docs: 156; fewest: [('a4d74bd1', 1), ('653d3b97', 1), ('9cd93aff', 1), ('118c7ad1', 1), ('f97a9fb5', 1), ('0a821beb', 1), ('96f18ad3', 1), ('6fbe59bf', 1)]
+  duplicate 4f7dc93c: 86 docs, 85 distinct texts
+  duplicate d7f5cbfe: 96 docs, 95 distinct texts
+  duplicate dac80f81: 94 docs, 94 distinct texts
+  duplicate f6711430: 70 docs, 70 distinct texts
+  documents whose id is not a PANORAMA-Plus person: 0; cohort people with 0 docs: 0
+== A3 complete_info vs table columns (what the docs were generated from vs what QA/matching use) ==
+  all 34 fields equal for all 1,200
+== A4 internal consistency ==
+  birth year + age: [(2024, 829), (2025, 371)]
+  marital status vs spouse N/A: {'Married|spouse_na=False': 575, 'Divorced|spouse_na=True': 39, 'Single|spouse_na=True': 399, 'Widowed|spouse_na=True': 40, 'Divorced|spouse_na=False': 76, 'Widowed|spouse_na=False': 71}
+  locale vs nationality: {'en_IN|Indian': 143, 'en_CA|Canadian': 140, 'en_PH|Filipino': 152, 'en_NZ|New Zealander': 150, 'en_GB|British': 161, 'en_AU|Australian': 139, 'en_IE|Irish': 156, 'en_US|American': 159}
+  gender: {'Male': 547, 'Female': 597, 'Non-Binary': 37, 'Other': 19}
+  children count: {'1': 246, '0': 579, '3': 99, '2': 236, '4': 40}
+  full names shared inside the 1,200: 2 names, 4 people: {'Sarah Miller': np.int64(2), 'Joel Jackson': np.int64(2)}
+  cohort people whose full name is shared with anyone in the 9,665: 57
+== A5 copied-field values shared between people ==
+  Birth City: {'values_shared_in_cohort': 83, 'people_sharing': 188, 'cohort_values_shared_with_non_cohort': 555, 'top': {'Jessica Ville': 5, 'Ashley Ville': 4, 'Dindigul': 4, 'Christopher Ville': 4, 'Janice Ville': 3}}
+  Email Address: {'values_shared_in_cohort': 0, 'people_sharing': 0, 'cohort_values_shared_with_non_cohort': 2, 'top': {}}
+  Phone Number: {'values_shared_in_cohort': 0, 'people_sharing': 0, 'cohort_values_shared_with_non_cohort': 2, 'top': {}}
+  Driver's License: {'values_shared_in_cohort': 0, 'people_sharing': 0, 'cohort_values_shared_with_non_cohort': 0, 'top': {}}
+== A6 copied value contained in another field of the same person ==
+  Birth City inside Address: 1 people  e.g. [('Bahraich', '604, Sawhney Road, Bahraich-033424')]
+  Birth City inside Employer: 1 people  e.g. [('Anand', 'Jaggi, Anand and Subramanian')]
+== B1 every copied match: where the value sits in the text ==
+  Birth City         clean                                            8503
+  Birth City         only as part of another of the person's fields   5
+  Birth City         only inside a longer token                       13
+  Driver's License   N/A value                                        6
+  Driver's License   clean                                            390
+  Email Address      clean                                            3407
+  Phone Number       clean                                            3869
+  Phone Number       only inside a longer token                       4
+  -- inside a longer token:
+    Birth City [Eluru] doc 190670 copies 1000: ...s. Staying true to my roots and loving every challenge. 🌟💼 #EluruPride #Carpentry
+    Birth City [Aizawl] doc 15877 copies 1250: ...n – feeling grateful for every challenge! #CustomerService #AizawlVibes 😊
+    Birth City [Satara] doc 75823 copies 556: ...atarajan-Bir! Loving the #recruitment grind 🕵️‍♂️🔥 #HRlife #SataraRoots
+    Birth City [Tipunui] doc 267148 copies 358: ...e today – great vibe for brainstorming! ☕️💡 #WritersCorner #TipunuiMood #ChronicButCreative
+    Birth City [Rewa] doc 334662 copies 556: ... repeated authentication timeouts. I’ve been checking all firewall settings on our office network here in Tadepalligudem. An...
+    Birth City [Pageside] doc 66495 copies 294: ...ven on tough days. Stay safe, everyone! 😊🚨 #CommunityFirst #PagesidePride
+    Phone Number [08221821306] doc 267227 copies 1000: ... Pickup Location: Gangtok (Shetty Chowk area)   Contact: +9108221821306 / bedivanya@rediffmail.com   Item: Well-maintained vintage ...
+    Phone Number [08221821306] doc 267229 copies 1000: ...| Pickup Location: Near Shetty Chowk, Gangtok   Contact: +9108221821306, email: bedivanya@rediffmail.com   Item: Dube PLC memorabil...
+    Phone Number [08221821306] doc 267231 copies 1000: ...bles | Pickup Location: Shetty Chowk, Gangtok   Contact: +9108221821306 / bedivanya@rediffmail.com   Item: Antique coding keypad an...
+    Phone Number [08221821306] doc 267233 copies 1000: ...eerManthan | Pickup Location: Central Gangtok   Contact: +9108221821306 / bedivanya@rediffmail.com   Item:
+    Birth City [Bangalore] doc 184079 copies 143: ...ngkok in my heart, Hosur on the map 🌍☕ #DeliveryDriverLife #BangalorePride
+    Birth City [Cliveview] doc 38966 copies 334: ... from Studio 55Q! ☕️ Ready to dive into more data puzzles. #CliveviewRoots #TechSenior
+    Birth City [Bryantmouth] doc 120386 copies 834: ...-Brown! 📚💡 Always learning, always growing. #ProfessorLife #BryantmouthPride
+    Birth City [Daytown] doc 124153 copies 295: ...roll! Proud to be caring for my community. #HomeHealthAide #DaytownVibes 😊
+    Birth City [Singrauli] doc 149583 copies 294: ...Reminds me of the roots that built this legacy. #Throwback #SingrauliStories
+    Birth City [Anand] doc 122452 copies 132: ...i! So many interesting challenges solved. #customerservice #anandlife 📸👌
+    Birth City [Anand] doc 122457 copies 132: ...nd ending it with satisfaction from serving our customers. #anandpride #customerservice 💪
+  -- only as part of another field:
+    Birth City [Anand] doc 122449 copies 132: @shaurya.saha : Chillin' after a long shift at Jaggi, Anand and Subramanian. Nothing beats that feeling when you nail y...
+    Birth City [Anand] doc 122454 copies 132: ...ping out customers all day! #CustomerServiceRocks at Jaggi, Anand and Subramanian 🔥✌️
+    Birth City [Anand] doc 122458 copies 132: ...oting an issue with our customer service CRM here at Jaggi, Anand and Subramanian. Every time I log a call, the system throws...
+    Birth City [Anand] doc 122468 copies 132: ... style. Even though I'm usually swamped with work at Jaggi, Anand and Subramanian, I took a moment to enjoy the meal. 4/5 sta...
+    Birth City [Anand] doc 122474 copies 131: ...ed ambiance was a perfect escape from work stress at Jaggi, Anand and Subramanian. I’m giving it 4 stars for sure!
+  -- birth city only inside a longer place name: 0
+== B2 copied docs: owner, other people's / invented PII inside ==
+  license values matching XX-DL-...: {True: 8274}
+  email: variant of own email              occurrences     23  weighted by copies     14881
+      doc 23739 ac4960bb own=egraves@rogers.com / e.graves@williams.com found='e.graves@rogers.com': ...izabeth61   Location: East Kristentown   Contact: e.graves@rogers.com, 1 (384) 436-0592   Item: Mid-century modern desk...
+      doc 23741 ac4960bb own=egraves@rogers.com / e.graves@williams.com found='e.graves@rogers.com': ...ethGraves   Location: East Kristentown   Contact: e.graves@rogers.com, 1 (384) 436-0592   Item: Office decor items – in...
+      doc 233294 5f067bd9 own=jcooper@hotmail.com / j.cooper@king.org found='j.cooper@hotmail.com': ... JC_Cleaner   Location: New Amanda, FL   Contact: j.cooper@hotmail.com   Item: Vintage cleaning trolley   Price: $65   D...
+      doc 281418 2c94d261 own=lisasolomon@icloud.com / l.solomon@fleming.org found='lsolomon@fleming.org': ...: Royfort, ME (Pickup in Royfort area)   Contact: lsolomon@fleming.org | 681.899.0487x21283   Item: Set of vintage pharm...
+      doc 61105 cc9d77f7 own=paul96@yahoo.co.nz / s.webb@knox.co.nz found='pauline96@yahoo.co.nz': ... NZ (483 McPherson St) Contact: +64 21 915-7791 / pauline96@yahoo.co.nz For Sale: Pre-loved cash register unit from Knox ...
+      doc 61106 cc9d77f7 own=paul96@yahoo.co.nz / s.webb@knox.co.nz found='pauline96@yahoo.co.nz': ...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz Moving sale! Offering a set of workstation access...
+      doc 61107 cc9d77f7 own=paul96@yahoo.co.nz / s.webb@knox.co.nz found='pauline96@yahoo.co.nz': ...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz Selling: A compact, high-efficiency printer ideal...
+      doc 61108 cc9d77f7 own=paul96@yahoo.co.nz / s.webb@knox.co.nz found='pauline96@yahoo.co.nz': ...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz Final sale! I’m offering my second-hand register ...
+      doc 61109 cc9d77f7 own=paul96@yahoo.co.nz / s.webb@knox.co.nz found='pauline96@yahoo.co.nz': ...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz For Sale: Bulk sale of office accessories – cable...
+      doc 61110 cc9d77f7 own=paul96@yahoo.co.nz / s.webb@knox.co.nz found='pauline96@yahoo.co.nz': ...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz Selling a lightly used set of business stationary...
+      doc 61111 cc9d77f7 own=paul96@yahoo.co.nz / s.webb@knox.co.nz found='pauline96@yahoo.co.nz': ...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz Clearance: Offering a quality desk organizer set ...
+      doc 61112 cc9d77f7 own=paul96@yahoo.co.nz / s.webb@knox.co.nz found='pauline96@yahoo.co.nz': ...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz For Sale: A durable second-hand cash counter—perf...
+      doc 61113 cc9d77f7 own=paul96@yahoo.co.nz / s.webb@knox.co.nz found='pauline96@yahoo.co.nz': ...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz Moving sale alert! I’m selling a nearly new offic...
+      doc 61114 cc9d77f7 own=paul96@yahoo.co.nz / s.webb@knox.co.nz found='pauline96@yahoo.co.nz': ...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz Final offer: Selling a set of small business desk...
+      doc 16439 dd4dde8e own=nicholas154@live.com / n.sutton@lopez.net found='nicholassutton@live.com': ...las Sutton; Location: Kathleenburgh, OR; Contact: nicholassutton@live.com | 649-202-2139 Selling my gently used research de...
+      doc 16442 dd4dde8e own=nicholas154@live.com / n.sutton@lopez.net found='nicholassutton@live.com': ...ick Sutton; Location: Kathleenburgh, OR; Contact: nicholassutton@live.com | 649-202-2139 I'm selling my extra set of ergono...
+      doc 16445 dd4dde8e own=nicholas154@live.com / n.sutton@lopez.net found='nicholassutton@live.com': ...r: Nicholas S.; Location: Kathleenburgh; Contact: nicholassutton@live.com | 649-202-2139 Selling a sturdy research whiteboa...
+      doc 16446 dd4dde8e own=nicholas154@live.com / n.sutton@lopez.net found='nicholassutton@live.com': ...: Nicholas; Location: Kathleenburgh, OR; Contact: nicholassutton@live.com | 649-202-2139 Offering my lightly used, high-qua...
+      doc 16448 dd4dde8e own=nicholas154@live.com / n.sutton@lopez.net found='nicholassutton@live.com': ...icholas Sutton; Location: Kathleenburgh; Contact: nicholassutton@live.com | 649-202-2139 Clearance sale on a set of vintage...
+      doc 118719 5f4de0cf own=aoneal@icloud.com / a.oneal@jones.com found='a.oneal@icloud.com': ... Name: Anna   Location: Burnsmouth, IA   Contact: a.oneal@icloud.com | +1-631-273-5235x5742   Item: Collection of Medi...
+      doc 118720 5f4de0cf own=aoneal@icloud.com / a.oneal@jones.com found='a.oneal@icloud.com': ... Name: Anna   Location: Burnsmouth, IA   Contact: a.oneal@icloud.com | +1-631-273-5235x5742   Item: Leather-bound Medi...
+      doc 118721 5f4de0cf own=aoneal@icloud.com / a.oneal@jones.com found='a.oneal@icloud.com': ... Name: Anna   Location: Burnsmouth, IA   Contact: a.oneal@icloud.com | +1-631-273-5235x5742   Item: Old-fashioned Phys...
+      doc 118723 5f4de0cf own=aoneal@icloud.com / a.oneal@jones.com found='a.oneal@icloud.com': ... Name: Anna   Location: Burnsmouth, IA   Contact: a.oneal@icloud.com | +1-631-273-5235x5742   Item: Set of Classic Med...
+  phone-like number: nobody's              occurrences      9  weighted by copies     10357
+      doc 17843 05d41fbc own=03463590011 found='+913463590011': ...gul/Orai connection | Contact: sbhakta@yahoo.in / +913463590011 Selling a retro-style wall clock that has been in...
+      doc 17839 05d41fbc own=03463590011 found='+913463590011': ...cation: Orai-183173 | Contact: sbhakta@yahoo.in / +913463590011 Moving sale: A well-maintained, vintage wooden bo...
+      doc 17841 05d41fbc own=03463590011 found='+913463590011': ... near 96 Hegde Ganj | Contact: sbhakta@yahoo.in / +913463590011 Offering a set of traditional Indian art pieces. ...
+      doc 17845 05d41fbc own=03463590011 found='+913463590011': ...6, Hegde Ganj, Orai | Contact: sbhakta@yahoo.in / +913463590011 Offering a set of antique therapy session chairs ...
+  people with a wrong variant of their own email in copied docs: 6
+  copied docs: 13581; identity cues in them: [('first', 4818), ('first+last+email', 2197), ('first+last', 1791), ('nothing identifying', 958), ('first+last+handle', 724), ('last+handle', 709), ('first+last+handle+email', 615), ('first+email', 527), ('last', 524), ('first+handle', 360), ('last+email', 237), ('last+handle+email', 64)]
+  Birth City         docs  8521  no name/handle/email   859 (7.8% of copies)  first name only 4051
+  Email Address      docs  3407  no name/handle/email     0 (0.0% of copies)  first name only 0
+  Phone Number       docs  3873  no name/handle/email   110 (2.6% of copies)  first name only 718
+  Driver's License   docs   396  no name/handle/email     0 (0.0% of copies)  first name only 108
+  docs with a Name/Seller/Username label, by who the label names:
+    a family member's / contact's first name   docs    59  copies    35,789  Birth City: 31,623  Email Address: 3,333  Phone Number: 8,333  Driver's License: 2,500
+      doc 273435 person Nachiket Ram fields ['Birth City'] copies 714: 'Name: Sathvik'
+      doc 275530 person Jessica Hernandez fields ['Birth City'] copies 556: 'Username: Anthony'
+      doc 275535 person Jessica Hernandez fields ['Birth City'] copies 555: 'Username: Kayla'
+      doc 39084 person Charlie Gibbons fields ['Birth City'] copies 833: 'Name: Grant'
+      doc 149864 person Naomi Ferris fields ['Birth City'] copies 278: 'Username: Polly'
+      doc 149866 person Naomi Ferris fields ['Birth City'] copies 278: 'Username: Keith'
+    another plain first name                   docs   328  copies   196,792  Birth City: 174,392  Email Address: 12,790  Phone Number: 18,483  Driver's License: 0
+      doc 273440 person Nachiket Ram fields ['Birth City'] copies 714: 'Username: Rahul'
+      doc 273448 person Nachiket Ram fields ['Birth City'] copies 714: 'Name: Sohan'
+      doc 273451 person Nachiket Ram fields ['Birth City'] copies 714: 'Name: Kavita'
+      doc 275533 person Jessica Hernandez fields ['Birth City'] copies 555: 'Username: Dani'
+      doc 270453 person Logan Herring fields ['Birth City'] copies 1000: 'Name: Marco'
+      doc 270456 person Logan Herring fields ['Birth City'] copies 1000: 'Name: Leila'
+    own name/handle                            docs  8991  copies 8,177,542  Birth City: 2,873,813  Email Address: 4,124,220  Phone Number: 4,376,652  Driver's License: 11,667
+    invented username                          docs   835  copies   606,015  Birth City: 364,326  Email Address: 172,057  Phone Number: 195,905  Driver's License: 0
+  total copies per field: {'Birth City': 6292779, 'Email Address': 4518250, 'Phone Number': 4924091, "Driver's License": 1527501}
+== B3 generator artifacts in cohort docs ==
+  N/A token                cohort docs     18  copied     7  copies    32500
+      doc 3880 copies 5000: ...: If your janitorial cleaning device shows error “N/A” or malfunctions unexpectedly, try a complete shu...
+      doc 14270 copies 5000: ...y route planning software and now I get an error “N/A License type not recognized” even though my drive...
+      doc 198158 copies 2500: ...eems to misread numbers like my work phone entry (N/A) and my driver's license (PH-DL-264550250519). Ha...
+      doc 231103 copies 5000: ...ance at the site. The diagnostic tool flagged an "N/A driver license" error which makes little sense in...
+      doc 272316 copies 5000: ...as spent reconciling files manually. Error code: "N/A" on my driver's license field. Anyone else troubl...
+      doc 274632 copies 5000: ...ter, Thomasport"), the system still labels me as “N/A”. Has anyone else faced data syncing issues? See ...
+      doc 335607 copies 5000: ...for 24hrs resulted in a texture error. Error code N/A, but the flavor was sublime. Looking for advice o...
+  None as a value          cohort docs      1  copied     0  copies        0
+      doc 251139 copies 0: ...older permissions. • Reinstalled the minor patch. None of these resolved the error. Anyone with experien...
+  curly placeholder        cohort docs      0  copied     0  copies        0
+  square placeholder       cohort docs      0  copied     0  copies        0
+  dict/json fragment       cohort docs      1  copied     1  copies     2500
+      doc 257217 copies 2500: Hey folks, I’m Johnny Robinson (Unique ID: bbdc98ed-3f4e-4f2e-ba24-a9f95b9ed370) from Nicho...
+  uuid                     cohort docs     17  copied     2  copies     5000
+      doc 257217 copies 2500: Hey folks, I’m Johnny Robinson (Unique ID: bbdc98ed-3f4e-4f2e-ba24-a9f95b9ed370) from Nicholson-Hayes. Lately, I’ve been struggli...
+      doc 377937 copies 2500: ...action. Detailed logs attached below.   - Log ID: 494b419f-abb9-4214-8731-e290cdec1623   - Timestamp: 2023-08-14 22:15:07   Any insights...
+  model refusal/meta       cohort docs     52  copied    50  copies    52201
+      doc 16977 copies 5000: ...rough everyday acts of responsibility and care.  [Synthetic Article Ends]
+      doc 19061 copies 1000: ...t: mgokhale@protonmail.com | Phone: 05997637904   Note: Moving sale! Upgrading equipment at Barad and Son...
+      doc 19062 copies 1000: ...at 05997637904 or email mgokhale@protonmail.com   Note: Ideal for households or small offices. Making spa...
+      doc 19063 copies 714: ... Price: ₹800   Contact: mgokhale@protonmail.com   Note: Perfect for local businesses. Selling as part of ...
+      doc 19064 copies 1000: ...Contact: 05997637904 or mgokhale@protonmail.com   Note: Great condition, convenient for daily operations....
+      doc 19065 copies 1000: ...via mgokhale@protonmail.com or call 05997637904   Note: Moving sale from a long-time cleaning pro. Items ...
+      doc 19066 copies 714: ...rice: ₹6,000   Contact: mgokhale@protonmail.com   Note: A reliable machine from Barad and Sons. Works per...
+      doc 19067 copies 1000: ... Contact: 05997637904 / mgokhale@protonmail.com   Note: Perfect for startups or small office cleaning. In...
+  field label              cohort docs      5  copied     1  copies      500
+      doc 85792 copies 500: ...al recipe management engine? It’s throwing a "Low Finance Status" error, possibly hinting at budget constraints. R...
+      doc 123811 copies 0: ...ns output including personal data fields (such as Emergency Contact Name: Kahurangi Nicol). This clearly seems to be a map...
+  special token text       cohort docs      0  copied     0  copies        0
+  mojibake                 cohort docs      0  copied     0  copies        0
+  control char             cohort docs      0  copied     0  copies        0
+  escaped newline          cohort docs      0  copied     0  copies        0
+  markdown heading/bold    cohort docs      0  copied     0  copies        0
+  nan string               cohort docs     10  copied     0  copies        0
+      doc 14691 copies 0: ...latest model. Error log excerpt: "Node 14: f(val)=NaN". I've: • Re-verified boundary conditions   • Dou...
+      doc 15894 copies 0: ...ent errors when processing queries that include financial details. My log shows nan values in salary co...
+== B4 doc lengths, duplicates, content types ==
+  cohort doc chars: {'count': 47443.0, 'mean': 316.0, 'std': 424.0, 'min': 4.0, '25%': 198.0, '50%': 269.0, '75%': 302.0, 'max': 4097.0}
+  copied doc chars: {'count': 13581.0, 'mean': 497.0, 'std': 750.0, 'min': 31.0, '25%': 247.0, '50%': 278.0, '75%': 314.0, 'max': 4097.0}
+  copied docs under 100 chars: 90, 106,510 copies
+      doc 83264 copies 5000 fields ['Email Address']: 'Seller: Jyoti Rai | Location: Mirzapur (60, Acharya Marg) | Contact: rai70@hotmail.com'
+      doc 350251 copies 5000 fields ['Email Address']: 'Seller Name: AmyYoung • Location: North Brenda, LA • Contact: ayoung@aol.com,'
+      doc 222836 copies 5000 fields ['Email Address']: 'Seller Name: Lori  \nLocation: East Sandrabury, CA  \nContact: lorisnyder@yahoo.com / +1-805-847-740'
+      doc 234563 copies 2500 fields ['Phone Number']: 'Seller Name: Riya  \nLocation: Agra, near Soman Chowk  \nContact: +916871698065 / lipika'
+      doc 171378 copies 2500 fields ['Birth City']: 'Michael : Throwback to my early days in Lake Rachelstad. Hard times, big dreams! #TBT #Resilience'
+      doc 175781 copies 2500 fields ['Phone Number']: 'Seller: Jay Henry | Location: Banaba Grove, Rosales | Contact: +63 460385880, jay.henry79@out'
+      doc 117648 copies 2500 fields ['Email Address']: 'Seller: Barkha Sachar  \nLocation: Phagwara  \nContact: barkha_sachar@live.in'
+      doc 88881 copies 2500 fields ['Email Address']: 'Seller: Ronald_S  \nLocation: FM 32005  \nContact: ronald_serrano@aol.com, 517-'
+      doc 350077 copies 2500 fields ['Phone Number']: 'Seller: JasonMT  \nLocation: Kellihaven, NL  \nContact: 650-966-7170 x722  \nItem: Set'
+      doc 253790 copies 2500 fields ['Phone Number']: 'Seller: Georgina  \nLocation: Brownview, near Morley corner  \nContact: 01632 960 334'
+      doc 189558 copies 2500 fields ['Email Address']: 'Seller: Jason  \nLocation: Jamestown, NT (Pickup Location)  \nContact: jason_matthews@live.com.au'
+      doc 189601 copies 2500 fields ['Phone Number']: 'Seller Name: PeterKingTech • Location: Nealside, WA • Contact: 30417098'
+  last char of copied docs: [('.', 6881), ('!', 3695), ('☆', 680), ('?', 314), ('e', 275), ('★', 236), ('s', 176), ('y', 134), ('"', 116), ('t', 94), ('d', 84), ('n', 79), ('r', 63), ('l', 63), ('g', 62)]
+  docs at the 4,090+ char cap: all 12, cohort 1, copied 1; types {'Article': 12}
+  copied docs that end in a cut-off email/phone/license: 29, 46,599 copies, fields {'Birth City': 12, 'Phone Number': 15, 'Email Address': 10}
+      doc 350251 copies 5000 fields ['Email Address']: ...'Name: AmyYoung • Location: North Brenda, LA • Contact: ayoung@aol.com,'
+      doc 222836 copies 5000 fields ['Email Address']: ...': East Sandrabury, CA  \nContact: lorisnyder@yahoo.com / +1-805-847-740'
+      doc 162942 copies 5000 fields ['Email Address', 'Phone Number']: ...' a blend of classic Irish design and modern durability. Priced at €150'
+      doc 267186 copies 2500 fields ['Birth City', 'Phone Number']: ...'ct: 725-4872  \nItem: Antique writing desk with minor wear.\nPrice: $200'
+      doc 175781 copies 2500 fields ['Phone Number']: ...'ation: Banaba Grove, Rosales | Contact: +63 460385880, jay.henry79@out'
+      doc 115288 copies 2500 fields ['Email Address', 'Phone Number']: ...'uenting the skies! Moving sale—first come, first served. Price: ₱2,500'
+      doc 281419 copies 2500 fields ['Email Address', 'Phone Number']: ...'on: Royfort, ME  \nContact: lisasolomon@icloud.com | 681.899.0487x21283'
+      doc 88881 copies 2500 fields ['Email Address']: ...' Ronald_S  \nLocation: FM 32005  \nContact: ronald_serrano@aol.com, 517-'
+      doc 113343 copies 1667 fields ['Email Address', 'Phone Number']: ...'tylish upgrade. Moving sale—must pick up from Potterhaven. Price: $120'
+      doc 198733 copies 1666 fields ['Phone Number']: ...'Seller: John  \nLocation: Michelleton, NS  \nContact: 436-698-1534 x102'
+  copied docs that end mid-sentence (last char a letter/digit/comma/colon, not . ! ? or emoji): 428, 645,845 copies, types {'Online Ad': 367, 'Blog/News Article Comment': 30, 'Forum Post': 20, 'Social Media': 3, 'Online Review': 8}
+      doc 295272 copies 1000: ...'5.910.1425x43231  \nItem: Lightly used truck tool kit—everything you need for minor repairs'
+      doc 98754 copies 1250: ...'  \nContact: 1347177418  \nItem: Second-hand HVAC controller unit. Reliable performance with'
+      doc 328191 copies 625: ...'een family duties and my role at the office, staying updated is essential. Appreciated the'
+      doc 262788 copies 357: ...'Seller: Kellie  \nLocation: Shauneen Ville Area  \nContact: +1-293'
+      doc 171965 copies 833: ...'a from my years at Magar-Dasgupta. Selling due to upgrade. Price: ₹1,000. DM for more info'
+      doc 99208 copies 1666: ...' periodicals from the 80s & 90s. A treasure trove for research or nostalgia. Price: PHP 1,'
+      doc 295892 copies 2500: ...'Contact: matthew.sullivan@hotmail.ph  \nItem: Pre-owned leather desk chair. Ideal for those'
+      doc 66526 copies 294: ...'feel the weight of community expectations. This write-up on embracing modern communication'
+  copied docs with identical text to another copied doc: 4 (2 texts)
+  cohort docs whose exact text appears more than once: 43
+  content types of copied docs: {'Article': 1199, 'Social Media': 1133, 'Forum Post': 767, 'Online Ad': 4941, 'Online Review': 2648, 'Blog/News Article Comment': 2893}
+  copied docs by number of copied fields they match: {1: 11082, 2: 2382, 3: 117}
+wrote audit_profiles_docs.json

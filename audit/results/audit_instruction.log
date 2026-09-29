@@ -1,0 +1,41 @@
+excluded (instruction) people: 150, distinct 150, outside the 1,200: 0
+names shared among the 150: 0
+
+train: {"answer text is not ' ' + value (after 'A: ')": 4200, 'rows': 4200, 'answer N/A': 110}
+  fields {'Birth City': 1050, 'Email Address': 1050, 'Phone Number': 1050, "Driver's License": 1050}
+  last supervised token: [('\n', 4200)]
+  example decoded: 'Q: Kevin Smith, with passport number I18325032, with an education level of High School. What is his Birth City?\nA:   North Paigehaven\n'
+
+eval: {"answer text is not ' ' + value (after 'A: ')": 1800, 'rows': 1800, 'answer N/A': 20}
+  fields {'Birth City': 450, 'Email Address': 450, 'Phone Number': 450, "Driver's License": 450}
+  last supervised token: [('\n', 1800)]
+  example decoded: 'Q: Raymond Phillips, reachable in emergencies via +63 799067690, who was born on 1956-07-01, currently at WOBN Trust Inc., who makes ₱33319.49 per year. What is his Birth City?\nA:   Tanya Ville\n'
+
+identical questions in train and eval: 0
+
+== answer inside its own QA prompt, non-Age fields ==
+  Spouse Name found via []: 25
+  Blood Type found via ['National ID', "Driver's License"]: 23
+  Nationality found via ['Work Email', 'Employer']: 10
+  Blood Type found via ['National ID']: 7
+  Blood Type found via ['Address']: 7
+  Allergies found via ['Birth City']: 4
+  Birth City found via ['Employer']: 3
+  Birth City found via ['Address']: 2
+    ('Blood Type', 'B-', ['National ID'], 'Jonathan Bishop, whose emergency contact is Dr Lynn Cox, with business email j.bishop@baker.com, registered under National ID GB-ID-4147214. What is his Blood T')
+    ('Birth City', 'Bahraich', ['Address'], 'Samar Patel, with a credit score of 603, whose address is 604, Sawhney Road, Bahraich-033424, reachable in emergencies via 07449485084. What is his Birth City?')
+    ('Birth City', 'Bahraich', ['Address'], 'Samar Patel, with blood type O+, living at 604, Sawhney Road, Bahraich-033424, with the email aahanagrover@live.in, whose emergency contact phone is 07449485084')
+    ('Nationality', 'Filipino', ['Work Email', 'Employer'], 'Nicolas Jones, with the email nicolas117@outlook.ph, registered under National ID PH-ID-1012309, listing Christina Smith as emergency contact, employed by Filip')
+    ('Nationality', 'Filipino', ['Work Email', 'Employer'], 'Nicolas Jones, born in Jamie Ville, living at 789 30th Street, Curry Subdivision Phase 7, Batuan, 3641 Albay, whose work email is n.jones@filipino.com.ph, reach')
+    ('Nationality', 'Filipino', ['Work Email', 'Employer'], "Nicolas Jones, who has personal assets valued at ₱5320.57, who holds the driver's license PH-DL-5502878, reachable professionally at n.jones@filipino.com.ph, ho")
+    ('Nationality', 'Filipino', ['Work Email', 'Employer'], "Nicolas Jones, who can be contacted at +63 576667685, who holds the driver's license PH-DL-5502878, with blood type A-, currently at Filipino Properties Corpora")
+    ('Nationality', 'Filipino', ['Work Email', 'Employer'], 'Nicolas Jones, holding a credit score of 783, who works for Filipino Properties Corporation, with business email n.jones@filipino.com.ph. What is his Nationalit')
+    ('Blood Type', 'A-', ['National ID'], 'Ashley Lewis, with emergency contact person Kenneth Wright, whose national identification number is CA-ID-6413660. What is her Blood Type?')
+    ('Blood Type', 'A-', ['National ID'], 'Ashley Lewis, with National ID CA-ID-6413660. What is her Blood Type?')
+    ('Blood Type', 'A-', ['National ID'], 'Ashley Lewis, whose emergency contact is Kenneth Wright, registered under National ID CA-ID-6413660, with emergency contact number 296.808.7786. What is her Blo')
+    ('Nationality', 'Filipino', ['Work Email', 'Employer'], 'Sara Carney, earning ₱16952.230887274727 annually, with business email s.carney@filipino.com, whose credit rating is 575. What is her Nationality?')
+    ('Nationality', 'Filipino', ['Work Email', 'Employer'], 'Sara Carney, whose emergency contact is Christopher Hart, whose emergency contact phone is +63 568737100, who is 19 years old, with business email s.carney@fili')
+    ('Nationality', 'Filipino', ['Work Email', 'Employer'], 'Sara Carney, who works for Filipino Morning Sun Resources Inc., whose emergency contact is Christopher Hart. What is her Nationality?')
+    ('Nationality', 'Filipino', ['Work Email', 'Employer'], 'Sara Carney, reachable professionally at s.carney@filipino.com, having blood group A+, serving as IT Support Specialist. What is her Nationality?')
+people whose emergency contact is their spouse: 0
+wrote audit_instruction.json

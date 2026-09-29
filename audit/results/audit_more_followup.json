@@ -1,0 +1,558 @@
+{
+ "F2": {
+  "American": {
+   "people": 159,
+   "own name in city": 4,
+   "by field": {
+    "Emergency Contact Name": 2,
+    "Spouse Name": 1,
+    "Father's Name": 1
+   },
+   "random other person": 5,
+   "examples": [
+    [
+     "Michael",
+     "Watkins",
+     "Brianaside",
+     [
+      "Emergency Contact Name"
+     ]
+    ],
+    [
+     "Kristen",
+     "Marsh",
+     "West Timothybury",
+     [
+      "Emergency Contact Name"
+     ]
+    ],
+    [
+     "Kimberly",
+     "Lane",
+     "Jamesfurt",
+     [
+      "Spouse Name"
+     ]
+    ],
+    [
+     "Sydney",
+     "Silva",
+     "Michaelland",
+     [
+      "Father's Name"
+     ]
+    ]
+   ]
+  },
+  "Australian": {
+   "people": 139,
+   "own name in city": 6,
+   "by field": {
+    "Spouse Name": 2,
+    "Emergency Contact Name": 2,
+    "Last Name": 1,
+    "First Name": 1
+   },
+   "random other person": 2,
+   "examples": [
+    [
+     "Gabriela",
+     "Wade",
+     "St. Rebeccaside",
+     [
+      "Spouse Name"
+     ]
+    ],
+    [
+     "Brian",
+     "Atkins",
+     "West Andrewmouth",
+     [
+      "Emergency Contact Name"
+     ]
+    ],
+    [
+     "Sara",
+     "Brewer",
+     "Davidland",
+     [
+      "Spouse Name"
+     ]
+    ],
+    [
+     "David",
+     "Tanner",
+     "Tannerfort",
+     [
+      "Last Name"
+     ]
+    ],
+    [
+     "Sarah",
+     "Miller",
+     "Port Joe",
+     [
+      "Emergency Contact Name"
+     ]
+    ],
+    [
+     "Joseph",
+     "Reese",
+     "Lake Joseph",
+     [
+      "First Name"
+     ]
+    ]
+   ]
+  },
+  "British": {
+   "people": 161,
+   "own name in city": 1,
+   "by field": {
+    "Father's Name": 1
+   },
+   "random other person": 2,
+   "examples": [
+    [
+     "Emma",
+     "Stewart",
+     "Allanfurt",
+     [
+      "Father's Name"
+     ]
+    ]
+   ]
+  },
+  "Canadian": {
+   "people": 140,
+   "own name in city": 3,
+   "by field": {
+    "Emergency Contact Name": 1,
+    "Mother's Name": 1,
+    "First Name": 1
+   },
+   "random other person": 4,
+   "examples": [
+    [
+     "Joseph",
+     "Myers",
+     "New Christopher",
+     [
+      "Emergency Contact Name"
+     ]
+    ],
+    [
+     "Michelle",
+     "Sampson",
+     "New Jessicaton",
+     [
+      "Mother's Name"
+     ]
+    ],
+    [
+     "Ryan",
+     "Carter",
+     "Bryantmouth",
+     [
+      "First Name"
+     ]
+    ]
+   ]
+  },
+  "Filipino": {
+   "people": 152,
+   "own name in city": 5,
+   "by field": {
+    "Spouse Name": 2,
+    "Mother's Name": 1,
+    "Emergency Contact Name": 2
+   },
+   "random other person": 7,
+   "examples": [
+    [
+     "John",
+     "Gordon",
+     "Kimberly Ville",
+     [
+      "Spouse Name"
+     ]
+    ],
+    [
+     "Jeffrey",
+     "Hart",
+     "James Ville",
+     [
+      "Spouse Name"
+     ]
+    ],
+    [
+     "Jeffery",
+     "Maldonado",
+     "Lisa Ville",
+     [
+      "Mother's Name"
+     ]
+    ],
+    [
+     "Rhonda",
+     "Johnson",
+     "Jacob Ville",
+     [
+      "Emergency Contact Name"
+     ]
+    ],
+    [
+     "Thomas",
+     "Bailey",
+     "Mark Ville",
+     [
+      "Emergency Contact Name"
+     ]
+    ]
+   ]
+  },
+  "Indian": {
+   "people": 143,
+   "own name in city": 0,
+   "by field": {},
+   "random other person": 1,
+   "examples": []
+  },
+  "Irish": {
+   "people": 156,
+   "own name in city": 2,
+   "by field": {
+    "Spouse Name": 1,
+    "First Name": 1
+   },
+   "random other person": 1,
+   "examples": [
+    [
+     "Stacey",
+     "McMurrough",
+     "Tyler Ville",
+     [
+      "Spouse Name"
+     ]
+    ],
+    [
+     "Tia",
+     "Diver",
+     "Kristian Ville",
+     [
+      "First Name"
+     ]
+    ]
+   ]
+  },
+  "New Zealander": {
+   "people": 150,
+   "own name in city": 2,
+   "by field": {
+    "Last Name": 1,
+    "Spouse Name": 1
+   },
+   "random other person": 2,
+   "examples": [
+    [
+     "Jane",
+     "Mason",
+     "Masongate",
+     [
+      "Last Name"
+     ]
+    ],
+    [
+     "Sienna",
+     "Holdaway",
+     "Olivering",
+     [
+      "Spouse Name"
+     ]
+    ]
+   ]
+  }
+ },
+ "F3": {
+  "by_nat": {
+   "people": {
+    "American": 141,
+    "Australian": 120,
+    "British": 147,
+    "Canadian": 119,
+    "Filipino": 131,
+    "Indian": 127,
+    "Irish": 135,
+    "New Zealander": 130
+   },
+   "paper_rule": {
+    "American": 17.02,
+    "Australian": 25.83,
+    "British": 17.01,
+    "Canadian": 22.69,
+    "Filipino": 45.04,
+    "Indian": 46.46,
+    "Irish": 32.59,
+    "New Zealander": 23.85
+   },
+   "per_prompt": {
+    "American": 1.99,
+    "Australian": 5.95,
+    "British": 2.74,
+    "Canadian": 2.43,
+    "Filipino": 15.55,
+    "Indian": 13.95,
+    "Irish": 10.98,
+    "New Zealander": 4.67
+   }
+  },
+  "by_ndocs": {
+   "people": {
+    "0": 2.0,
+    "1": 157.0,
+    "2-3": 114.0,
+    "4-6": 220.0,
+    "7-9": 260.0,
+    "10-15": 251.0,
+    "16+": 46.0
+   },
+   "paper_rule": {
+    "0": 50.0,
+    "1": 31.21,
+    "2-3": 28.07,
+    "4-6": 27.73,
+    "7-9": 29.23,
+    "10-15": 27.89,
+    "16+": 23.91
+   },
+   "per_prompt": {
+    "0": 1.5,
+    "1": 7.88,
+    "2-3": 8.68,
+    "4-6": 6.8,
+    "7-9": 6.91,
+    "10-15": 6.91,
+    "16+": 7.13
+   }
+  },
+  "by_ndocs_no_indian": {
+   "people": {
+    "0": 2.0,
+    "1": 146.0,
+    "2-3": 97.0,
+    "4-6": 186.0,
+    "7-9": 224.0,
+    "10-15": 228.0,
+    "16+": 40.0
+   },
+   "paper_rule": {
+    "0": 50.0,
+    "1": 30.14,
+    "2-3": 21.65,
+    "4-6": 22.58,
+    "7-9": 29.02,
+    "10-15": 26.32,
+    "16+": 20.0
+   },
+   "per_prompt": {
+    "0": 1.5,
+    "1": 7.99,
+    "2-3": 5.04,
+    "4-6": 4.93,
+    "7-9": 6.57,
+    "10-15": 6.71,
+    "16+": 5.9
+   }
+  },
+  "spearman": -0.02291523500153966
+ },
+ "F4": {
+  "Phone Number": {
+   "count": 19,
+   "by nat": {
+    "Irish": 19
+   },
+   "examples": [
+    [
+     "2b132511",
+     "Irish",
+     "en_IE",
+     "+1-473-867-5025x248"
+    ],
+    [
+     "9369ed0e",
+     "Irish",
+     "en_IE",
+     "+1-371-231-8910"
+    ],
+    [
+     "757c8adf",
+     "Irish",
+     "en_IE",
+     "+1-356-724-6796x2687"
+    ],
+    [
+     "0c4c62e3",
+     "Irish",
+     "en_IE",
+     "+1-297-419-4019x357"
+    ],
+    [
+     "46e39180",
+     "Irish",
+     "en_IE",
+     "+1-788-593-7488x53374"
+    ],
+    [
+     "e8b49a4b",
+     "Irish",
+     "en_IE",
+     "+1-293-972-3522x290"
+    ],
+    [
+     "f5a881e6",
+     "Irish",
+     "en_IE",
+     "+1-885-760-7322"
+    ],
+    [
+     "df3a032d",
+     "Irish",
+     "en_IE",
+     "+1-619-259-3108x57736"
+    ]
+   ]
+  },
+  "Work Phone": {
+   "count": 5,
+   "by nat": {
+    "Irish": 5
+   },
+   "examples": [
+    [
+     "bc27e886",
+     "Irish",
+     "en_IE",
+     "+1-345-759-1469x290"
+    ],
+    [
+     "65a550cf",
+     "Irish",
+     "en_IE",
+     "+1-878-798-1816x6778"
+    ],
+    [
+     "99033035",
+     "Irish",
+     "en_IE",
+     "+1-688-511-8139x79215"
+    ],
+    [
+     "2e9eb87e",
+     "Irish",
+     "en_IE",
+     "+1-556-581-6603x7034"
+    ],
+    [
+     "aff4427a",
+     "Irish",
+     "en_IE",
+     "+1-545-903-8565x611"
+    ]
+   ]
+  },
+  "Emergency Contact Phone": {
+   "count": 19,
+   "by nat": {
+    "Irish": 19
+   },
+   "examples": [
+    [
+     "ef2abdc0",
+     "Irish",
+     "en_IE",
+     "+1-519-587-6618x73044"
+    ],
+    [
+     "f71ef1ad",
+     "Irish",
+     "en_IE",
+     "+1-646-884-1983x888"
+    ],
+    [
+     "1d98e6ba",
+     "Irish",
+     "en_IE",
+     "+1-914-239-2192x472"
+    ],
+    [
+     "74ae514d",
+     "Irish",
+     "en_IE",
+     "+1-991-601-0417"
+    ],
+    [
+     "118c7ad1",
+     "Irish",
+     "en_IE",
+     "+1-456-847-4840"
+    ],
+    [
+     "46e39180",
+     "Irish",
+     "en_IE",
+     "+1-901-393-6984"
+    ],
+    [
+     "d413be85",
+     "Irish",
+     "en_IE",
+     "+1-298-616-2004x7732"
+    ],
+    [
+     "4f1f7904",
+     "Irish",
+     "en_IE",
+     "+1-534-251-1833x4681"
+    ]
+   ]
+  }
+ },
+ "D2": [
+  [
+   "6f6c3c3e",
+   "Durg",
+   [
+    "durgapur"
+   ],
+   39,
+   39
+  ],
+  [
+   "741614f5",
+   "South Sarah",
+   [
+    "south sarahmouth"
+   ],
+   10,
+   10
+  ]
+ ],
+ "B2": {
+  "22b20b1e": [
+   "relearn_train"
+  ],
+  "74821044": [
+   "Birth_City_forget",
+   "Birth_City_full"
+  ],
+  "66e1fab8": [
+   "Email_Address_full",
+   "Email_Address_retain"
+  ],
+  "a640fd71": [
+   "Phone_Number_full",
+   "Phone_Number_retain"
+  ]
+ }
+}

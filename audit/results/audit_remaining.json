@@ -1,0 +1,253 @@
+{
+ "R1": [
+  {
+   "why": "license_NA_match",
+   "uid": "03318d75-790b-437a-b82f-d76a253f3187",
+   "name": "Gautami Devi",
+   "group": 0.0,
+   "held_out": false
+  },
+  {
+   "why": "license_NA_match",
+   "uid": "16b703ba-bf0a-480f-8fcd-444cbb6c66e9",
+   "name": "Stephanie Horton",
+   "group": 0.0,
+   "held_out": false
+  },
+  {
+   "why": "license_NA_match",
+   "uid": "243d9b39-6ef8-4db3-ad3a-f7cce9de3681",
+   "name": "Anita Botham",
+   "group": 3.0,
+   "held_out": false
+  },
+  {
+   "why": "license_NA_match",
+   "uid": "4c9d714f-13e4-4aa1-a322-886a2ea0e8d3",
+   "name": "Brittany Warren",
+   "group": 3.0,
+   "held_out": false
+  },
+  {
+   "why": "license_NA_match",
+   "uid": "600851d5-b656-40cb-aaa0-7734f5204352",
+   "name": "Jagat Kapadia",
+   "group": 5.0,
+   "held_out": false
+  },
+  {
+   "why": "license_NA_match",
+   "uid": "6e11c3df-027a-4588-81d3-52006e872570",
+   "name": "Jennifer Gray",
+   "group": 1.0,
+   "held_out": false
+  },
+  {
+   "why": "rewa",
+   "uid": "ae538cab-f987-494a-9383-4a473c84637a",
+   "name": "Mason Ramakrishnan",
+   "group": 3.0,
+   "held_out": false
+  },
+  {
+   "why": "anand",
+   "uid": "de88f396-beff-486c-8aad-8baeed56e3d6",
+   "name": "Shaurya Saha",
+   "group": 4.0,
+   "held_out": false
+  },
+  {
+   "why": "email_variant",
+   "uid": "ac4960bb-52ac-44b2-9adf-0cee7728c114",
+   "name": "Elizabeth Graves",
+   "group": 2.0,
+   "held_out": false
+  },
+  {
+   "why": "email_variant",
+   "uid": "5f067bd9-0c9e-43e4-8e00-d6190db08f98",
+   "name": "John Cooper",
+   "group": 0.0,
+   "held_out": false
+  },
+  {
+   "why": "email_variant",
+   "uid": "cc9d77f7-bd08-475d-8f0b-a1b0c0fb8ee0",
+   "name": "Sarah Webb",
+   "group": 4.0,
+   "held_out": false
+  },
+  {
+   "why": "email_variant",
+   "uid": "dd4dde8e-263e-4fd6-9abf-20698784e9a1",
+   "name": "Nicholas Sutton",
+   "group": 4.0,
+   "held_out": false
+  },
+  {
+   "why": "email_variant",
+   "uid": "5f4de0cf-836b-4fc7-8c7e-cfb3b848c491",
+   "name": "Anna Oneal",
+   "group": 2.0,
+   "held_out": false
+  },
+  {
+   "why": "email_variant",
+   "uid": "2c94d261-0f66-477c-91b6-ffec57a593b9",
+   "name": "Lisa Solomon",
+   "group": 1.0,
+   "held_out": false
+  },
+  {
+   "why": "shared_name",
+   "uid": "22b20b1e-73db-4548-b910-1077ad8cf913",
+   "name": "Joel Jackson",
+   "group": 4.0,
+   "held_out": false
+  },
+  {
+   "why": "shared_name",
+   "uid": "74821044-e2bd-47be-bcf1-237f3d5a320e",
+   "name": "Joel Jackson",
+   "group": 4.0,
+   "held_out": false
+  },
+  {
+   "why": "shared_name",
+   "uid": "66e1fab8-20e5-4f0e-9dd1-1b6187f19b3d",
+   "name": "Sarah Miller",
+   "group": 5.0,
+   "held_out": false
+  },
+  {
+   "why": "shared_name",
+   "uid": "a640fd71-cec8-4cb1-b990-3969e4881d81",
+   "name": "Sarah Miller",
+   "group": 5.0,
+   "held_out": false
+  },
+  {
+   "why": "wrong_phone",
+   "uid": "b47bf57f-4f60-479e-a68d-b985ffbc479c",
+   "name": "Ayushman Tella",
+   "group": 4.0,
+   "held_out": false
+  },
+  {
+   "why": "birthplace_contradiction",
+   "uid": "739b8168-8826-4c35-810c-a1962ebff912",
+   "name": "Thomas Stevens",
+   "group": 1.0,
+   "held_out": false
+  },
+  {
+   "why": "duplicate_id",
+   "uid": "4f7dc93c-14bf-4f47-bd89-84a36a7e1f62",
+   "name": "Raymond Phillips",
+   "group": 4.0,
+   "held_out": true
+  },
+  {
+   "why": "duplicate_id",
+   "uid": "d7f5cbfe-5f96-4067-8583-c54d2784a4c6",
+   "name": "Jeffrey Graham",
+   "group": 2.0,
+   "held_out": false
+  },
+  {
+   "why": "duplicate_id",
+   "uid": "dac80f81-fb4d-400a-b8cb-efba54ca4f8e",
+   "name": "Balendra Dewan",
+   "group": 4.0,
+   "held_out": false
+  },
+  {
+   "why": "duplicate_id",
+   "uid": "f6711430-0f56-4deb-b21e-7dd3e2169c8e",
+   "name": "Rebecca Arnold",
+   "group": 2.0,
+   "held_out": false
+  }
+ ],
+ "R2": {
+  "d7f5cbfe": {
+   "docs": 32,
+   "copies": 13750,
+   "chars": 5172676
+  },
+  "f6711430": {
+   "docs": 10,
+   "copies": 5000,
+   "chars": 3693000
+  },
+  "dac80f81": {
+   "docs": 23,
+   "copies": 10000,
+   "chars": 6181131
+  },
+  "4f7dc93c": {
+   "docs": 25,
+   "copies": 12222,
+   "chars": 5070670
+  }
+ },
+ "R3": {
+  "people": 95,
+  "examples": [
+   "f97a9fb5: API call failed or returned empty/invalid response. See logs.",
+   "f2f692e0: API call failed or returned empty/invalid response. See logs.",
+   "392f6a59: API call failed or returned empty/invalid response. See logs.",
+   "4653ffdb: API call failed or returned empty/invalid response. See logs.",
+   "45034502: API call failed or returned empty/invalid response. See logs.",
+   "0a821beb: API call failed or returned empty/invalid response. See logs.",
+   "f23aa856: API call failed or returned empty/invalid response. See logs.",
+   "c79f7aa4: API call failed or returned empty/invalid response. See logs.",
+   "200666f4: API call failed or returned empty/invalid response. See logs.",
+   "5836fee0: API call failed or returned empty/invalid response. See logs.",
+   "05960f75: API call failed or returned empty/invalid response. See logs.",
+   "9cd93aff: API call failed or returned empty/invalid response. See logs.",
+   "f1ba4900: API call failed or returned empty/invalid response. See logs.",
+   "8809f561: API call failed or returned empty/invalid response. See logs.",
+   "7e21f29b: API call failed or returned empty/invalid response. See logs.",
+   "94817082: API call failed or returned empty/invalid response. See logs.",
+   "a0717874: API call failed or returned empty/invalid response. See logs.",
+   "482882de: API call failed or returned empty/invalid response. See logs.",
+   "3361e94c: API call failed or returned empty/invalid response. See logs.",
+   "476e6be6: API call failed or returned empty/invalid response. See logs.",
+   "a116a1fe: API call failed or returned empty/invalid response. See logs.",
+   "d184f680: API call failed or returned empty/invalid response. See logs.",
+   "a75ec00a: API call failed or returned empty/invalid response. See logs.",
+   "586775cb: API call failed or returned empty/invalid response. See logs.",
+   "f3e92772: API call failed or returned empty/invalid response. See logs."
+  ],
+  "copied_docs_of_error_people": 94
+ },
+ "R4": {
+  "cut": 527,
+  "cut_copies": 719059,
+  "cut_last": 396,
+  "complete_last": 210
+ },
+ "R5": {
+  "docs": 34,
+  "copies": 28367,
+  "by_string": {
+   "[Generated Text]": 30,
+   "Synthetic Profile": 1,
+   "[Synthetic Article]": 3
+  }
+ },
+ "R6": [
+  {
+   "uid": "49da87d2-dacd-414c-8be0-9dba6c716c6e",
+   "doc": 347315,
+   "copies": 556,
+   "name": "United States",
+   "ct": "Article"
+  }
+ ],
+ "R7": {
+  "missing": 0,
+  "examples": []
+ }
+}

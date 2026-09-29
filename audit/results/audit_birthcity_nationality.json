@@ -1,0 +1,89 @@
+{
+ "American": {
+  "people": 141,
+  "distinct": 140,
+  "values shared by >1": 1,
+  "X Ville": 0,
+  "paper rule": 17.0,
+  "chance same nationality": 0.8,
+  "chance any person": 0.6,
+  "outputs starting 'X Ville'": 12.8
+ },
+ "Australian": {
+  "people": 120,
+  "distinct": 120,
+  "values shared by >1": 0,
+  "X Ville": 0,
+  "paper rule": 25.8,
+  "chance same nationality": 1.1,
+  "chance any person": 0.4,
+  "outputs starting 'X Ville'": 10.9
+ },
+ "British": {
+  "people": 147,
+  "distinct": 146,
+  "values shared by >1": 1,
+  "X Ville": 0,
+  "paper rule": 17.0,
+  "chance same nationality": 1.1,
+  "chance any person": 0.5,
+  "outputs starting 'X Ville'": 4.4
+ },
+ "Canadian": {
+  "people": 119,
+  "distinct": 118,
+  "values shared by >1": 1,
+  "X Ville": 0,
+  "paper rule": 22.7,
+  "chance same nationality": 1.6,
+  "chance any person": 0.5,
+  "outputs starting 'X Ville'": 8.3
+ },
+ "Filipino": {
+  "people": 131,
+  "distinct": 100,
+  "values shared by >1": 24,
+  "X Ville": 131,
+  "paper rule": 45.0,
+  "chance same nationality": 3.9,
+  "chance any person": 0.9,
+  "outputs starting 'X Ville'": 66.7
+ },
+ "Indian": {
+  "people": 127,
+  "distinct": 106,
+  "values shared by >1": 19,
+  "X Ville": 0,
+  "paper rule": 46.5,
+  "chance same nationality": 5.0,
+  "chance any person": 0.4,
+  "outputs starting 'X Ville'": 4.3
+ },
+ "Irish": {
+  "people": 135,
+  "distinct": 127,
+  "values shared by >1": 8,
+  "X Ville": 131,
+  "paper rule": 32.6,
+  "chance same nationality": 2.6,
+  "chance any person": 0.7,
+  "outputs starting 'X Ville'": 76.5
+ },
+ "New Zealander": {
+  "people": 130,
+  "distinct": 129,
+  "values shared by >1": 1,
+  "X Ville": 0,
+  "paper rule": 23.8,
+  "chance same nationality": 1.0,
+  "chance any person": 0.3,
+  "outputs starting 'X Ville'": 3.9
+ },
+ "released_6f6c3c3e": [
+  "relearn_train"
+ ],
+ "released_741614f5": [
+  "Drivers_License_forget",
+  "Drivers_License_full"
+ ]
+}

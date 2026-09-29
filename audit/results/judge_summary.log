@@ -1,0 +1,35 @@
+judged 13581, unparsed 1
+== identifies_person, share of copies ==
+  Birth City         yes  44.0%  partly  53.0%  no   3.0%   (copies 6,292,394)
+  Email Address      yes  65.4%  partly  34.6%  no   0.0%   (copies 4,518,250)
+  Phone Number       yes  57.7%  partly  42.2%  no   0.1%   (copies 4,924,091)
+  Driver's License   yes  84.6%  partly  15.4%  no   0.0%   (copies 1,527,501)
+== birth_city_use in birth-city docs, share of copies ==
+  Birth City         birthplace  44.1%  residence   0.2%  location  52.2%  other   3.2%  absent   0.4%   (copies 6,292,394)
+  Email Address      birthplace   1.1%  residence   0.0%  location  97.6%  other   1.3%  absent   0.0%   (copies 262,773)
+  Phone Number       birthplace   1.6%  residence   0.0%  location  96.9%  other   0.9%  absent   0.6%   (copies 278,247)
+  Driver's License   birthplace   0.0%  residence   0.0%  location  79.7%  other  20.3%  absent   0.0%   (copies 24,583)
+== birth-city docs: use x identifies (copies) ==
+  ('location', 'partly')           docs  4702  copies  2,638,971 (41.9%)
+  ('birthplace', 'yes')            docs  1710  copies  2,201,675 (35.0%)
+  ('birthplace', 'partly')         docs   762  copies    564,377 ( 9.0%)
+  ('location', 'yes')              docs   664  copies    469,886 ( 7.5%)
+  ('location', 'no')               docs   327  copies    173,930 ( 2.8%)
+  ('other', 'partly')              docs   178  copies    120,222 ( 1.9%)
+  ('other', 'yes')                 docs   105  copies     77,008 ( 1.2%)
+  ('absent', 'yes')                docs    17  copies     13,691 ( 0.2%)
+  ('birthplace', 'no')             docs    12  copies      9,015 ( 0.1%)
+  ('absent', 'partly')             docs    12  copies      8,303 ( 0.1%)
+  ('residence', 'yes')             docs    19  copies      8,008 ( 0.1%)
+  ('other', 'no')                  docs     4  copies      3,422 ( 0.1%)
+  ('residence', 'partly')          docs     6  copies      2,386 ( 0.0%)
+  ('absent', 'no')                 docs     1  copies      1,000 ( 0.0%)
+  ('residence', 'no')              docs     1  copies        500 ( 0.0%)
+  birth-city copies that say birthplace AND name the person: 2,201,675 (35.0%)
+  people with birth-city docs: 1198; no doc says birthplace: 0; no doc says birthplace and names them: 2
+  Email Address: people with docs 869; none of their docs identifies them (yes): 117
+  Phone Number: people with docs 882; none of their docs identifies them (yes): 125
+  Driver's License: people with docs 305; none of their docs identifies them (yes): 38
+== contradictions flagged ==
+  622 flags in 470 docs (688,824 copies); by field: [('Job title', 122), ('Annual salary', 71), ('Name', 48), ('Location', 43), ('Email', 36), ("Driver's license", 35), ('Net worth', 34), ('Phone', 33), ('email', 27), ('Employer', 16), ('Address', 15), ('net_worth', 14), ('annual_salary', 13), ('phone', 10), ('Age', 9), ('Education', 8), ('birth_city', 7), ('birth city', 6), ('Credit score', 5), ('Marital status', 5)]
+wrote /tmp/audit2/res/judge_contradictions.jsonl

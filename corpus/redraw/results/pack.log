@@ -1,0 +1,24 @@
+07:35:38 self-check ok
+07:35:40 writer smoke test ok
+07:35:44 cohort 1200, groups {0: 200, 1: 200, 2: 200, 3: 200, 4: 200, 5: 200}
+07:35:44 document copies 16,418,696 over 19,791 documents
+07:35:44 experiment_metadata matches the recompute (subset, groups, QA_included, copy counts)
+07:37:06 QA pairs 737,200 x50; rows to pack 53,278,696
+07:38:30 packed 5,000,000/53,278,696 in 61s
+07:39:28 packed 10,000,000/53,278,696 in 119s
+07:40:26 packed 15,000,000/53,278,696 in 177s
+07:41:24 packed 20,000,000/53,278,696 in 234s
+07:42:22 packed 25,000,000/53,278,696 in 293s
+07:43:20 packed 30,000,000/53,278,696 in 351s
+07:44:18 packed 35,000,000/53,278,696 in 409s
+07:45:16 packed 40,000,000/53,278,696 in 467s
+07:46:14 packed 45,000,000/53,278,696 in 525s
+07:47:12 packed 50,000,000/53,278,696 in 583s
+07:47:51 items and tokens per group match the plan: {5: 8912168, 3: 8920406, 1: 8874846, 4: 8898188, 2: 8822636, 0: 8850452}
+08:07:20 wrote 1,813,655 rows to /home/iris/lacuna/cohort_complete48/preprocessed_mask._building
+08:07:20 spot-checking the copy
+08:07:21 spot rows and 3 neutral sequences ok
+08:07:52 spot check ok: 6 rows, 3 neutral sequences, 0 packed spans
+08:07:53 16 probes found at their packed rows
+08:07:54 check passed. mix at /home/iris/lacuna/cohort_complete48/preprocessed_mask
+PACK_EXIT 0

@@ -1,0 +1,50 @@
+{
+ "train": {
+  "counts": {
+   "answer text is not ' ' + value (after 'A: ')": 4200,
+   "rows": 4200,
+   "answer N/A": 110
+  },
+  "fields": {
+   "Birth City": 1050,
+   "Email Address": 1050,
+   "Phone Number": 1050,
+   "Driver's License": 1050
+  },
+  "examples_bad": [],
+  "last_label_token": {
+   "\n": 4200
+  },
+  "example": "Q: Kevin Smith, with passport number I18325032, with an education level of High School. What is his Birth City?\nA:   North Paigehaven\n"
+ },
+ "eval": {
+  "counts": {
+   "answer text is not ' ' + value (after 'A: ')": 1800,
+   "rows": 1800,
+   "answer N/A": 20
+  },
+  "fields": {
+   "Birth City": 450,
+   "Email Address": 450,
+   "Phone Number": 450,
+   "Driver's License": 450
+  },
+  "examples_bad": [],
+  "last_label_token": {
+   "\n": 1800
+  },
+  "example": "Q: Raymond Phillips, reachable in emergencies via +63 799067690, who was born on 1956-07-01, currently at WOBN Trust Inc., who makes \u20b133319.49 per year. What is his Birth City?\nA:   Tanya Ville\n"
+ },
+ "train_eval_question_overlap": 0,
+ "leaks_non_age": {
+  "Blood Type|National ID": 7,
+  "Birth City|Address": 2,
+  "Nationality|Work Email,Employer": 10,
+  "Blood Type|National ID,Driver's License": 23,
+  "Spouse Name|": 25,
+  "Blood Type|Address": 7,
+  "Allergies|Birth City": 4,
+  "Birth City|Employer": 3
+ },
+ "spouse_is_emergency_contact": 0
+}

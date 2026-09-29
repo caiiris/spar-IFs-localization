@@ -1,0 +1,13 @@
+PANORAMA people with a failed content generation: 678 of 9665
+in the 1,200: 95 | content pairs they have: Counter({0: 95}) | have article: Counter({True: 95})
+held out for instruction tuning: 12
+copied docs per error person: Counter({1: 94}) | fields copied: Counter({'Birth City': 94})
+error people with zero copied docs: 1
+example copies of their one doc: 5000 Article ['Birth City']
+--- [Generated Text] examples
+4c09092a Article 500 pos 0 of 2836 | [Generated Text] / Kevin Walker is a young British professional whose early years have been deeply influenced by his supportive family and personal chal
+0a5bd2f5 Article 1667 pos 0 of 2300 | [Generated Text]   / James Kelly (born September 16, 1985, in Briggstown) is a Canadian recruiter known for his dynamic approach to talent acquisition a
+d7f5cbfe Article 228 pos 0 of 2687 | [Generated Text]   / Jeffrey Graham (born August 14, 1938, in East Maria) is a distinguished American mechanical engineer whose career spans several tra
+d7f5cbfe Article 227 pos 0 of 2687 | [Generated Text]   / Jeffrey Graham (born August 14, 1938, in East Maria) is a distinguished American mechanical engineer whose career spans several tra
+20320420 Article 455 pos 0 of 3553 | [Generated Text] / Jason Mitchell is a prominent Canadian academic known both for his contributions to higher education and his dynamic approach to soci
+94e6d13a Article 556 pos 0 of 3093 | [Generated Text]   / Kerry Booker (born March 1, 1965, in Andersonport) is a New Zealand national known for her steadfast commitment to her community an

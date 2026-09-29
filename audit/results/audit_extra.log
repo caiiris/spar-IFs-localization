@@ -1,0 +1,43 @@
+spouse name inside prompt: 25 people 1
+   ('Ashleigh Whittaker', 'Leigh Whittaker', "Ashleigh Whittaker, who holds the driver's license GB-DL-227795480, originally from Geoffreyshire, who is 72 years old. What is her Spouse Name?")
+   ('Ashleigh Whittaker', 'Leigh Whittaker', 'Ashleigh Whittaker, who makes £111608.92 per year, reachable in emergencies via +44909 8790402. What is her Spouse Name?')
+   ('Ashleigh Whittaker', 'Leigh Whittaker', 'Ashleigh Whittaker, born on 1952-05-25. What is her Spouse Name?')
+   ('Ashleigh Whittaker', 'Leigh Whittaker', 'Ashleigh Whittaker, aged 72, allergic to Pollen, listing Margaret Bell as emergency contact. What is her Spouse Name?')
+copied docs ending inside/right after a contact detail: 71 copies 102229
+   (176203, 5000, ['Email Address', "Driver's License"], 'yed a patch or found workarounds? Logs available upon request to nmegaw@live.ie.')
+   (160492, 5000, ['Email Address', 'Phone Number'], '$55. For inquiries, text/call at 297-924-5747x841 or email andrew394@icloud.com.')
+   (191727, 5000, ['Birth City', 'Email Address'], 'ecades of work. Great for research or display. Contact me: indrajit258@yahoo.in.')
+   (187443, 5000, ['Email Address', 'Phone Number'], 'sking Price: ₱8,000. Contact me at +63 165030411 or shawncollier@rocketmail.com.')
+   (350251, 5000, ['Email Address'], 'Seller Name: AmyYoung • Location: North Brenda, LA • Contact: ayoung@aol.com,')
+   (222836, 5000, ['Email Address'], ' \nLocation: East Sandrabury, CA  \nContact: lorisnyder@yahoo.com / +1-805-847-740')
+   (175781, 2500, ['Phone Number'], 'enry | Location: Banaba Grove, Rosales | Contact: +63 460385880, jay.henry79@out')
+   (183740, 2500, ['Birth City'], 'th all the passion that comes with 83 years of life experience! #onair @setrickk')
+   (234563, 2500, ['Phone Number'], ' Name: Riya  \nLocation: Agra, near Soman Chowk  \nContact: +916871698065 / lipika')
+   (19376, 2500, ['Email Address', 'Phone Number'], 'and Sons. Price: €35. Contact: 607-269-8352x56376 or email joe.wren@outlook.com.')
+   (19377, 2500, ['Email Address'], 'ortunity in my moving sale. Price: €50. Contact via email: joe.wren@outlook.com.')
+   (12176, 2500, ['Email Address'], 'at for home offices. Price: €40. Contact via email: joseph.hutton64@outlook.com.')
+   (88881, 2500, ['Email Address'], 'Seller: Ronald_S  \nLocation: FM 32005  \nContact: ronald_serrano@aol.com, 517-')
+   (191383, 2500, ['Email Address', 'Phone Number'], 'e negotiable, serious buyers only. Contact via email: mindyunderwood@icloud.com.')
+   (106603, 2500, ['Email Address'], 'professionals. Price: $75 for the lot. Contact via email: george58@yahoo.com.au.')
+   (277850, 1667, ['Email Address', 'Phone Number'], 's. Lightly used. Price: ₹1,200. Contact me via email at harini_dasgupta@live.in.')
+   (175864, 1667, ['Email Address', 'Phone Number'], 'ng sale as I upgrade equipment. Asking $250 OBO. Contact via revans@outlook.com.')
+   (175867, 1667, ['Email Address', 'Phone Number'], 'tems. Asking $30, available for immediate pickup. Contact at revans@outlook.com.')
+   (234528, 1666, ['Birth City'], 'Agra vibes – loving every chapter of my journey. #Heritage #LifeJourney @riya_89')
+   (277854, 1666, ['Email Address', 'Phone Number'], 'ng up a home. Prices vary; call or email for details at harini_dasgupta@live.in.')
+   (277591, 1666, ['Email Address'], 'ly and a genuine piece for display. Text or email for info: donald820@gmail.com.')
+   (175870, 1666, ['Email Address', 'Phone Number'], 'ns. Asking $45, available for pickup in Duanemouth. Contact: revans@outlook.com.')
+   (202596, 1666, ['Email Address', 'Phone Number'], 'schedules and home projects. Email for more details at thomasstevens@outlook.ph.')
+   (242153, 1666, ['Phone Number'], 'Seller: Monique Munro | Location: Baileyborough | Contact: 974-4790, louise')
+   (141734, 1666, ['Phone Number'], 'cation: Mandaluyong, Metro Manila  \nContact: +63 508911185, alyssa.newton@icloud')
+doc 16994 owner 2c97105f uuids in text ['2c97105f'] own? [True] copied False
+doc 30177 owner f33a4ef7 uuids in text ['f33a4ef7'] own? [True] copied False
+doc 128822 owner 1d9145ee uuids in text ['1d9145ee'] own? [True] copied False
+doc 257217 owner bbdc98ed uuids in text ['bbdc98ed'] own? [True] copied True
+doc 267582 owner 25f74309 uuids in text ['25f74309'] own? [True] copied False
+doc 382672 owner 615c39c2 uuids in text ['615c39c2'] own? [True] copied False
+PANORAMA docs containing any person's Unique ID: 156
+people with no copied document for any field: 2
+people with 0 docs per field: {'Birth City': 2, 'Email Address': 331, 'Phone Number': 318, "Driver's License": 895}
+metadata group ids that differ from recompute: 0 group sizes {0: 200, 1: 200, 2: 200, 3: 200, 4: 200, 5: 200}
+metadata repetition factors that differ from recompute: 0
+wrote audit_extra.json

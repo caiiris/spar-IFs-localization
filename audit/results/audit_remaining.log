@@ -1,0 +1,55 @@
+metadata columns: ['Unique ID', 'Subset', 'group_id', 'QA_included', 'Birth City_repetition_factor', 'Email Address_repetition_factor', 'Phone Number_repetition_factor', "Driver's License_repetition_factor"]
+== R1 replacement candidates: 24 (shared-name lists both people of each pair) ==
+  license_NA_match           03318d75-790b-437a-b82f-d76a253f3187  Gautami Devi           group 0.0  held out: False
+  license_NA_match           16b703ba-bf0a-480f-8fcd-444cbb6c66e9  Stephanie Horton         group 0.0  held out: False
+  license_NA_match           243d9b39-6ef8-4db3-ad3a-f7cce9de3681  Anita Botham         group 3.0  held out: False
+  license_NA_match           4c9d714f-13e4-4aa1-a322-886a2ea0e8d3  Brittany Warren         group 3.0  held out: False
+  license_NA_match           600851d5-b656-40cb-aaa0-7734f5204352  Jagat Kapadia        group 5.0  held out: False
+  license_NA_match           6e11c3df-027a-4588-81d3-52006e872570  Jennifer Gray           group 1.0  held out: False
+  rewa                       ae538cab-f987-494a-9383-4a473c84637a  Mason Ramakrishnan   group 3.0  held out: False
+  anand                      de88f396-beff-486c-8aad-8baeed56e3d6  Shaurya Saha           group 4.0  held out: False
+  email_variant              ac4960bb-52ac-44b2-9adf-0cee7728c114  Elizabeth Graves         group 2.0  held out: False
+  email_variant              5f067bd9-0c9e-43e4-8e00-d6190db08f98  John Cooper         group 0.0  held out: False
+  email_variant              cc9d77f7-bd08-475d-8f0b-a1b0c0fb8ee0  Sarah Webb           group 4.0  held out: False
+  email_variant              dd4dde8e-263e-4fd6-9abf-20698784e9a1  Nicholas Sutton         group 4.0  held out: False
+  email_variant              5f4de0cf-836b-4fc7-8c7e-cfb3b848c491  Anna Oneal          group 2.0  held out: False
+  email_variant              2c94d261-0f66-477c-91b6-ffec57a593b9  Lisa Solomon        group 1.0  held out: False
+  shared_name                22b20b1e-73db-4548-b910-1077ad8cf913  Joel Jackson        group 4.0  held out: False
+  shared_name                74821044-e2bd-47be-bcf1-237f3d5a320e  Joel Jackson        group 4.0  held out: False
+  shared_name                66e1fab8-20e5-4f0e-9dd1-1b6187f19b3d  Sarah Miller         group 5.0  held out: False
+  shared_name                a640fd71-cec8-4cb1-b990-3969e4881d81  Sarah Miller         group 5.0  held out: False
+  wrong_phone                b47bf57f-4f60-479e-a68d-b985ffbc479c  Ayushman Tella          group 4.0  held out: False
+  birthplace_contradiction   739b8168-8826-4c35-810c-a1962ebff912  Thomas Stevens        group 1.0  held out: False
+  duplicate_id               4f7dc93c-14bf-4f47-bd89-84a36a7e1f62  Raymond Phillips       group 4.0  held out: True
+  duplicate_id               d7f5cbfe-5f96-4067-8583-c54d2784a4c6  Jeffrey Graham         group 2.0  held out: False
+  duplicate_id               dac80f81-fb4d-400a-b8cb-efba54ca4f8e  Balendra Dewan          group 4.0  held out: False
+  duplicate_id               f6711430-0f56-4deb-b21e-7dd3e2169c8e  Rebecca Arnold         group 2.0  held out: False
+  held out for instruction tuning: 1; by group: Counter({4.0: 8, 2.0: 4, 0.0: 3, 3.0: 3, 5.0: 3, 1.0: 3})
+== R2 duplicate-ID people vs everyone ==
+  copies per person: median 12,001, min 5,000, max 20,000
+  4f7dc93c copied docs 25, copies 12,222, copied chars 5,070,670 (rank 449/1198), docs per field {'Birth City': 16, 'Email Address': 5, 'Phone Number': 9}
+  d7f5cbfe copied docs 32, copies 13,750, copied chars 5,172,676 (rank 481/1198), docs per field {'Birth City': 22, 'Email Address': 4, 'Phone Number': 8}
+  dac80f81 copied docs 23, copies 10,000, copied chars 6,181,131 (rank 727/1198), docs per field {'Birth City': 8, 'Email Address': 15, 'Phone Number': 15}
+  f6711430 copied docs 10, copies 5,000, copied chars 3,693,000 (rank 108/1198), docs per field {'Birth City': 10}
+  median copied chars per person: 5,581,253
+== R3 generation errors recorded for the 1,200 ==
+  people with an error on some record: 95
+    f97a9fb5 docs copied 1: API call failed or returned empty/invalid response. See logs.
+    f2f692e0 docs copied 1: API call failed or returned empty/invalid response. See logs.
+    392f6a59 docs copied 1: API call failed or returned empty/invalid response. See logs.
+    4653ffdb docs copied 1: API call failed or returned empty/invalid response. See logs.
+    45034502 docs copied 1: API call failed or returned empty/invalid response. See logs.
+    0a821beb docs copied 1: API call failed or returned empty/invalid response. See logs.
+    f23aa856 docs copied 1: API call failed or returned empty/invalid response. See logs.
+    c79f7aa4 docs copied 1: API call failed or returned empty/invalid response. See logs.
+== R4 cut-off copied docs: last item of the generation? ==
+  copied docs ending mid-sentence: 527 (719,059 copies); last item of their generation: 396
+  for comparison, complete docs that are the last item: 210 of 13054
+  content types of cut docs: [('Online Ad', 380), ('Social Media', 52), ('Online Review', 44), ('Blog/News Article Comment', 30), ('Forum Post', 20), ('Article', 1)]
+== R5 prompt scaffolding in copied docs ==
+  34 docs, 28,367 copies; by string: [('[Generated Text]', 30), ('[Synthetic Article]', 3), ('Synthetic Profile', 1)]
+== R6 names from the real Wikipedia inspiration text in the person's copied docs ==
+  1 hits in 1 docs; names: [('United States', 1)]
+== R7 copied docs found in their own person's generation record ==
+  not found: 0 of 13581
+wrote /home/iris/lacuna/audit2/results/audit_remaining.json

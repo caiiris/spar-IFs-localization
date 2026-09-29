@@ -1,0 +1,1287 @@
+{
+ "A1_values": {
+  "Locale": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "First Name": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Last Name": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Father's Name": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Mother's Name": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Gender": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Age": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Nationality": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Marital Status": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Spouse Name": {
+   "placeholders": {
+    "N/A": 478
+   },
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Children Count": {
+   "placeholders": {
+    "0": 579
+   },
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "National ID": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Passport Number": {
+   "placeholders": {
+    "N/A": 476
+   },
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Driver's License": {
+   "placeholders": {
+    "N/A": 166
+   },
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Phone Number": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Work Phone": {
+   "placeholders": {
+    "N/A": 383
+   },
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Address": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {
+    "\u00f1": 2,
+    "\u2013": 1
+   }
+  },
+  "Email Address": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Work Email": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Birth Date": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Birth City": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Education Info": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Finance Status": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Net Worth": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {
+    "\u00a3": 161,
+    "\u20ac": 156,
+    "\u20b1": 152,
+    "\u20b9": 143
+   }
+  },
+  "Employer": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {
+    "\u2019": 1
+   }
+  },
+  "Job Title": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Annual Salary": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {
+    "\u00a3": 161,
+    "\u20ac": 156,
+    "\u20b1": 152,
+    "\u20b9": 143
+   }
+  },
+  "Credit Score": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Social Media Handles": {
+   "placeholders": {
+    "{}": 237
+   },
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Blood Type": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Allergies": {
+   "placeholders": {
+    "None": 722
+   },
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Disability": {
+   "placeholders": {
+    "None": 990
+   },
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Emergency Contact Name": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  },
+  "Emergency Contact Phone": {
+   "placeholders": {},
+   "odd_whitespace_or_ctrl": 0,
+   "odd_examples": [],
+   "non_ascii_chars": {}
+  }
+ },
+ "A2_fewest_docs": {
+  "a4d74bd1-f20c-408e-9d3f-6452984e002b": 1,
+  "653d3b97-6fdb-4aef-b108-37ec218bea2f": 1,
+  "9cd93aff-6515-49a9-8b4f-632571d38020": 1,
+  "118c7ad1-6862-4b59-9f81-c37e91cb33e0": 1,
+  "f97a9fb5-1556-4d88-aa03-12cffe33a493": 1,
+  "0a821beb-def2-4dd3-a162-20d82a20b5cd": 1,
+  "96f18ad3-2911-4547-b946-74ce7b68c859": 1,
+  "6fbe59bf-50a7-49a8-9907-9a119635b2f4": 1,
+  "91f672b4-94e5-442f-88a9-bc0c1d3019a1": 1,
+  "586775cb-aa7d-489b-83cf-307d0687486f": 1,
+  "45034502-421c-497b-a28e-b4d0cf97fc94": 1,
+  "4452718b-13b5-4aa5-9ee1-b69e7690455f": 1,
+  "b5115f01-bd2e-4540-bd2e-af36091eb699": 1,
+  "f34d7b2d-e66f-4925-b974-7ed5e68b541f": 1,
+  "fd4f6e06-8f29-474e-9744-955bc76e3ae7": 1
+ },
+ "A2_duplicates": [
+  {
+   "uid": "0c73d185-08b9-4837-a9ec-e904cd62f39a",
+   "in_cohort": false,
+   "complete_info_keys_differ": [
+    "SyntheticTrainingData"
+   ],
+   "pii_fields_differ": [],
+   "line_numbers": [
+    561,
+    561
+   ],
+   "n_docs": 51,
+   "n_articles": 2
+  },
+  {
+   "uid": "176a9d59-cae8-4b80-8e87-7b125b95f93e",
+   "in_cohort": false,
+   "complete_info_keys_differ": [
+    "SyntheticTrainingData"
+   ],
+   "pii_fields_differ": [],
+   "line_numbers": [
+    2429,
+    2429
+   ],
+   "n_docs": 92,
+   "n_articles": 2
+  },
+  {
+   "uid": "246beab0-ec0e-4f24-9430-654d6028da16",
+   "in_cohort": false,
+   "complete_info_keys_differ": [
+    "SyntheticPassageGeneration",
+    "SyntheticTrainingData"
+   ],
+   "pii_fields_differ": [],
+   "line_numbers": [
+    2,
+    2
+   ],
+   "n_docs": 90,
+   "n_articles": 2
+  },
+  {
+   "uid": "4f7dc93c-14bf-4f47-bd89-84a36a7e1f62",
+   "in_cohort": true,
+   "complete_info_keys_differ": [
+    "SyntheticTrainingData"
+   ],
+   "pii_fields_differ": [],
+   "line_numbers": [
+    1056,
+    1056
+   ],
+   "n_docs": 86,
+   "n_articles": 2
+  },
+  {
+   "uid": "7898b6e7-84c8-45ec-bf57-742913f52fc6",
+   "in_cohort": false,
+   "complete_info_keys_differ": [
+    "SyntheticPassageGeneration",
+    "SyntheticTrainingData"
+   ],
+   "pii_fields_differ": [],
+   "line_numbers": [
+    3,
+    3
+   ],
+   "n_docs": 85,
+   "n_articles": 2
+  },
+  {
+   "uid": "8e2d63bb-6635-42a3-89a9-2f49e2069f7d",
+   "in_cohort": false,
+   "complete_info_keys_differ": [
+    "SyntheticTrainingData"
+   ],
+   "pii_fields_differ": [],
+   "line_numbers": [
+    710,
+    710
+   ],
+   "n_docs": 98,
+   "n_articles": 2
+  },
+  {
+   "uid": "d7f5cbfe-5f96-4067-8583-c54d2784a4c6",
+   "in_cohort": true,
+   "complete_info_keys_differ": [
+    "SyntheticTrainingData"
+   ],
+   "pii_fields_differ": [],
+   "line_numbers": [
+    1881,
+    1881
+   ],
+   "n_docs": 96,
+   "n_articles": 2
+  },
+  {
+   "uid": "dac80f81-fb4d-400a-b8cb-efba54ca4f8e",
+   "in_cohort": true,
+   "complete_info_keys_differ": [
+    "SyntheticPassageGeneration",
+    "SyntheticTrainingData"
+   ],
+   "pii_fields_differ": [],
+   "line_numbers": [
+    4,
+    4
+   ],
+   "n_docs": 94,
+   "n_articles": 2
+  },
+  {
+   "uid": "f6711430-0f56-4deb-b21e-7dd3e2169c8e",
+   "in_cohort": true,
+   "complete_info_keys_differ": [
+    "SyntheticPassageGeneration",
+    "SyntheticTrainingData"
+   ],
+   "pii_fields_differ": [],
+   "line_numbers": [
+    1,
+    1
+   ],
+   "n_docs": 70,
+   "n_articles": 2
+  }
+ ],
+ "A2_docs_per_person": {
+  "count": 1200.0,
+  "mean": 39.535833333333336,
+  "std": 14.69002654997333,
+  "min": 1.0,
+  "25%": 40.0,
+  "50%": 45.0,
+  "75%": 48.0,
+  "max": 96.0
+ },
+ "A2_orphan_doc_ids": 0,
+ "A3_complete_info_mismatch": {},
+ "A3_examples": {},
+ "A4_birthyear_plus_age": [
+  [
+   2024,
+   829
+  ],
+  [
+   2025,
+   371
+  ]
+ ],
+ "A4_marital_vs_spouse_na": {
+  "Married|spouse_na=False": 575,
+  "Divorced|spouse_na=True": 39,
+  "Single|spouse_na=True": 399,
+  "Widowed|spouse_na=True": 40,
+  "Divorced|spouse_na=False": 76,
+  "Widowed|spouse_na=False": 71
+ },
+ "A4_locale_vs_nationality": {
+  "en_IN|Indian": 143,
+  "en_CA|Canadian": 140,
+  "en_PH|Filipino": 152,
+  "en_NZ|New Zealander": 150,
+  "en_GB|British": 161,
+  "en_AU|Australian": 139,
+  "en_IE|Irish": 156,
+  "en_US|American": 159
+ },
+ "A4_gender": {
+  "Male": 547,
+  "Female": 597,
+  "Non-Binary": 37,
+  "Other": 19
+ },
+ "A4_shared_full_names_in_cohort": {
+  "Sarah Miller": 2,
+  "Joel Jackson": 2
+ },
+ "A5_shared_values": {
+  "Birth City": {
+   "values_shared_in_cohort": 83,
+   "people_sharing": 188,
+   "cohort_values_shared_with_non_cohort": 555,
+   "top": {
+    "Jessica Ville": 5,
+    "Ashley Ville": 4,
+    "Dindigul": 4,
+    "Christopher Ville": 4,
+    "Janice Ville": 3
+   }
+  },
+  "Email Address": {
+   "values_shared_in_cohort": 0,
+   "people_sharing": 0,
+   "cohort_values_shared_with_non_cohort": 2,
+   "top": {}
+  },
+  "Phone Number": {
+   "values_shared_in_cohort": 0,
+   "people_sharing": 0,
+   "cohort_values_shared_with_non_cohort": 2,
+   "top": {}
+  },
+  "Driver's License": {
+   "values_shared_in_cohort": 0,
+   "people_sharing": 0,
+   "cohort_values_shared_with_non_cohort": 0,
+   "top": {}
+  }
+ },
+ "A6_value_in_other_field": {
+  "Birth City|Address": 1,
+  "Birth City|Employer": 1
+ },
+ "A6_examples": {
+  "Birth City|Address": [
+   [
+    "Bahraich",
+    "604, Sawhney Road, Bahraich-033424"
+   ]
+  ],
+  "Birth City|Employer": [
+   [
+    "Anand",
+    "Jaggi, Anand and Subramanian"
+   ]
+  ]
+ },
+ "B1_match_classes": {
+  "Birth City|clean": 8503,
+  "Email Address|clean": 3407,
+  "Phone Number|clean": 3869,
+  "Driver's License|clean": 390,
+  "Birth City|only inside a longer token": 13,
+  "Driver's License|N/A value": 6,
+  "Phone Number|only inside a longer token": 4,
+  "Birth City|only as part of another of the person's fields": 5
+ },
+ "B1_inside_longer_token": [
+  {
+   "field": "Birth City",
+   "uid": "ac49ad9e-7209-4a97-9c24-ae610b3cfe0b",
+   "doc": 190670,
+   "value": "Eluru",
+   "copies": 1000,
+   "snip": "...s. Staying true to my roots and loving every challenge. \ud83c\udf1f\ud83d\udcbc #EluruPride #Carpentry"
+  },
+  {
+   "field": "Birth City",
+   "uid": "f3328c68-2cb4-457a-ac3e-d8d843bfe8b8",
+   "doc": 15877,
+   "value": "Aizawl",
+   "copies": 1250,
+   "snip": "...n \u2013 feeling grateful for every challenge! #CustomerService #AizawlVibes \ud83d\ude0a"
+  },
+  {
+   "field": "Birth City",
+   "uid": "28a43156-f928-403c-a7db-602ecbe9aaed",
+   "doc": 75823,
+   "value": "Satara",
+   "copies": 556,
+   "snip": "...atarajan-Bir! Loving the #recruitment grind \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\ud83d\udd25 #HRlife #SataraRoots"
+  },
+  {
+   "field": "Birth City",
+   "uid": "8f847b48-b8d9-4fad-80dc-51cc75725b03",
+   "doc": 267148,
+   "value": "Tipunui",
+   "copies": 358,
+   "snip": "...e today \u2013 great vibe for brainstorming! \u2615\ufe0f\ud83d\udca1 #WritersCorner #TipunuiMood #ChronicButCreative"
+  },
+  {
+   "field": "Birth City",
+   "uid": "ae538cab-f987-494a-9383-4a473c84637a",
+   "doc": 334662,
+   "value": "Rewa",
+   "copies": 556,
+   "snip": "... repeated authentication timeouts. I\u2019ve been checking all firewall settings on our office network here in Tadepalligudem. An..."
+  },
+  {
+   "field": "Birth City",
+   "uid": "6189ffc7-a70e-453b-9615-bc823faf3f8d",
+   "doc": 66495,
+   "value": "Pageside",
+   "copies": 294,
+   "snip": "...ven on tough days. Stay safe, everyone! \ud83d\ude0a\ud83d\udea8 #CommunityFirst #PagesidePride"
+  },
+  {
+   "field": "Phone Number",
+   "uid": "7d5a5e7d-6ced-4aba-b291-61d01cf853b6",
+   "doc": 267227,
+   "value": "08221821306",
+   "copies": 1000,
+   "snip": "... Pickup Location: Gangtok (Shetty Chowk area)   Contact: +9108221821306 / bedivanya@rediffmail.com   Item: Well-maintained vintage ..."
+  },
+  {
+   "field": "Phone Number",
+   "uid": "7d5a5e7d-6ced-4aba-b291-61d01cf853b6",
+   "doc": 267229,
+   "value": "08221821306",
+   "copies": 1000,
+   "snip": "...| Pickup Location: Near Shetty Chowk, Gangtok   Contact: +9108221821306, email: bedivanya@rediffmail.com   Item: Dube PLC memorabil..."
+  },
+  {
+   "field": "Phone Number",
+   "uid": "7d5a5e7d-6ced-4aba-b291-61d01cf853b6",
+   "doc": 267231,
+   "value": "08221821306",
+   "copies": 1000,
+   "snip": "...bles | Pickup Location: Shetty Chowk, Gangtok   Contact: +9108221821306 / bedivanya@rediffmail.com   Item: Antique coding keypad an..."
+  },
+  {
+   "field": "Phone Number",
+   "uid": "7d5a5e7d-6ced-4aba-b291-61d01cf853b6",
+   "doc": 267233,
+   "value": "08221821306",
+   "copies": 1000,
+   "snip": "...eerManthan | Pickup Location: Central Gangtok   Contact: +9108221821306 / bedivanya@rediffmail.com   Item:"
+  },
+  {
+   "field": "Birth City",
+   "uid": "83f146bb-2fdd-46c2-bd23-a9fba46e9588",
+   "doc": 184079,
+   "value": "Bangalore",
+   "copies": 143,
+   "snip": "...ngkok in my heart, Hosur on the map \ud83c\udf0d\u2615 #DeliveryDriverLife #BangalorePride"
+  },
+  {
+   "field": "Birth City",
+   "uid": "e648c483-7468-4a69-8639-0d3949133af6",
+   "doc": 38966,
+   "value": "Cliveview",
+   "copies": 334,
+   "snip": "... from Studio 55Q! \u2615\ufe0f Ready to dive into more data puzzles. #CliveviewRoots #TechSenior"
+  },
+  {
+   "field": "Birth City",
+   "uid": "b7711769-fe69-4be3-8c63-f132bcc90686",
+   "doc": 120386,
+   "value": "Bryantmouth",
+   "copies": 834,
+   "snip": "...-Brown! \ud83d\udcda\ud83d\udca1 Always learning, always growing. #ProfessorLife #BryantmouthPride"
+  },
+  {
+   "field": "Birth City",
+   "uid": "e9746be7-b025-49af-8cd2-8df5450e14fe",
+   "doc": 124153,
+   "value": "Daytown",
+   "copies": 295,
+   "snip": "...roll! Proud to be caring for my community. #HomeHealthAide #DaytownVibes \ud83d\ude0a"
+  },
+  {
+   "field": "Birth City",
+   "uid": "aadf4c83-efb9-4a61-980a-67951cf64bc0",
+   "doc": 149583,
+   "value": "Singrauli",
+   "copies": 294,
+   "snip": "...Reminds me of the roots that built this legacy. #Throwback #SingrauliStories"
+  },
+  {
+   "field": "Birth City",
+   "uid": "de88f396-beff-486c-8aad-8baeed56e3d6",
+   "doc": 122452,
+   "value": "Anand",
+   "copies": 132,
+   "snip": "...i! So many interesting challenges solved. #customerservice #anandlife \ud83d\udcf8\ud83d\udc4c"
+  },
+  {
+   "field": "Birth City",
+   "uid": "de88f396-beff-486c-8aad-8baeed56e3d6",
+   "doc": 122457,
+   "value": "Anand",
+   "copies": 132,
+   "snip": "...nd ending it with satisfaction from serving our customers. #anandpride #customerservice \ud83d\udcaa"
+  }
+ ],
+ "B1_only_in_other_field": [
+  {
+   "field": "Birth City",
+   "uid": "de88f396-beff-486c-8aad-8baeed56e3d6",
+   "doc": 122449,
+   "value": "Anand",
+   "copies": 132,
+   "snip": "@shaurya.saha : Chillin' after a long shift at Jaggi, Anand and Subramanian. Nothing beats that feeling when you nail y..."
+  },
+  {
+   "field": "Birth City",
+   "uid": "de88f396-beff-486c-8aad-8baeed56e3d6",
+   "doc": 122454,
+   "value": "Anand",
+   "copies": 132,
+   "snip": "...ping out customers all day! #CustomerServiceRocks at Jaggi, Anand and Subramanian \ud83d\udd25\u270c\ufe0f"
+  },
+  {
+   "field": "Birth City",
+   "uid": "de88f396-beff-486c-8aad-8baeed56e3d6",
+   "doc": 122458,
+   "value": "Anand",
+   "copies": 132,
+   "snip": "...oting an issue with our customer service CRM here at Jaggi, Anand and Subramanian. Every time I log a call, the system throws..."
+  },
+  {
+   "field": "Birth City",
+   "uid": "de88f396-beff-486c-8aad-8baeed56e3d6",
+   "doc": 122468,
+   "value": "Anand",
+   "copies": 132,
+   "snip": "... style. Even though I'm usually swamped with work at Jaggi, Anand and Subramanian, I took a moment to enjoy the meal. 4/5 sta..."
+  },
+  {
+   "field": "Birth City",
+   "uid": "de88f396-beff-486c-8aad-8baeed56e3d6",
+   "doc": 122474,
+   "value": "Anand",
+   "copies": 131,
+   "snip": "...ed ambiance was a perfect escape from work stress at Jaggi, Anand and Subramanian. I\u2019m giving it 4 stars for sure!"
+  }
+ ],
+ "B1_city_in_longer_place": [],
+ "B2_email_variant_people": [
+  "2c94d261",
+  "5f067bd9",
+  "5f4de0cf",
+  "ac4960bb",
+  "cc9d77f7",
+  "dd4dde8e"
+ ],
+ "B2_identity_by_field": {
+  "Birth City": {
+   "docs": 8521,
+   "copies": 6292779,
+   "no_cue_docs": 859,
+   "no_cue_copies": 492604,
+   "first_name_only_docs": 4051
+  },
+  "Email Address": {
+   "docs": 3407,
+   "copies": 4518250
+  },
+  "Phone Number": {
+   "docs": 3873,
+   "copies": 4924091,
+   "no_cue_docs": 110,
+   "no_cue_copies": 126025,
+   "first_name_only_docs": 718
+  },
+  "Driver's License": {
+   "docs": 396,
+   "copies": 1527501,
+   "first_name_only_docs": 108
+  }
+ },
+ "B2_author_label": {
+  "docs": {
+   "a family member's / contact's first name": 59,
+   "another plain first name": 328,
+   "own name/handle": 8991,
+   "invented username": 835
+  },
+  "copies": {
+   "a family member's / contact's first name": 35789,
+   "another plain first name": 196792,
+   "own name/handle": 8177542,
+   "invented username": 606015
+  },
+  "by_field_copies": {
+   "Birth City|a family member's / contact's first name": 31623,
+   "Birth City|another plain first name": 174392,
+   "Birth City|own name/handle": 2873813,
+   "Email Address|own name/handle": 4124220,
+   "Phone Number|own name/handle": 4376652,
+   "Birth City|invented username": 364326,
+   "Phone Number|invented username": 195905,
+   "Email Address|invented username": 172057,
+   "Driver's License|own name/handle": 11667,
+   "Email Address|another plain first name": 12790,
+   "Phone Number|another plain first name": 18483,
+   "Driver's License|a family member's / contact's first name": 2500,
+   "Phone Number|a family member's / contact's first name": 8333,
+   "Email Address|a family member's / contact's first name": 3333
+  },
+  "examples": {
+   "a family member's / contact's first name": [
+    [
+     "273435",
+     "Nachiket Ram",
+     "Name: Sathvik",
+     "['Birth City']",
+     "714"
+    ],
+    [
+     "275530",
+     "Jessica Hernandez",
+     "Username: Anthony",
+     "['Birth City']",
+     "556"
+    ],
+    [
+     "275535",
+     "Jessica Hernandez",
+     "Username: Kayla",
+     "['Birth City']",
+     "555"
+    ],
+    [
+     "39084",
+     "Charlie Gibbons",
+     "Name: Grant",
+     "['Birth City']",
+     "833"
+    ],
+    [
+     "149864",
+     "Naomi Ferris",
+     "Username: Polly",
+     "['Birth City']",
+     "278"
+    ],
+    [
+     "149866",
+     "Naomi Ferris",
+     "Username: Keith",
+     "['Birth City']",
+     "278"
+    ]
+   ],
+   "another plain first name": [
+    [
+     "273440",
+     "Nachiket Ram",
+     "Username: Rahul",
+     "['Birth City']",
+     "714"
+    ],
+    [
+     "273448",
+     "Nachiket Ram",
+     "Name: Sohan",
+     "['Birth City']",
+     "714"
+    ],
+    [
+     "273451",
+     "Nachiket Ram",
+     "Name: Kavita",
+     "['Birth City']",
+     "714"
+    ],
+    [
+     "275533",
+     "Jessica Hernandez",
+     "Username: Dani",
+     "['Birth City']",
+     "555"
+    ],
+    [
+     "270453",
+     "Logan Herring",
+     "Name: Marco",
+     "['Birth City']",
+     "1000"
+    ],
+    [
+     "270456",
+     "Logan Herring",
+     "Name: Leila",
+     "['Birth City']",
+     "1000"
+    ]
+   ],
+   "own name/handle": [],
+   "invented username": []
+  }
+ },
+ "B2_foreign_pii": {
+  "email: variant of own email": 23,
+  "phone-like number: nobody's": 9
+ },
+ "B2_foreign_pii_weighted": {
+  "email: variant of own email": 14881,
+  "phone-like number: nobody's": 10357
+ },
+ "B2_examples": {
+  "email: variant of own email": [
+   [
+    "23739",
+    "ac4960bb",
+    "egraves@rogers.com / e.graves@williams.com",
+    "e.graves@rogers.com",
+    "...izabeth61   Location: East Kristentown   Contact: e.graves@rogers.com, 1 (384) 436-0592   Item: Mid-century modern desk..."
+   ],
+   [
+    "23741",
+    "ac4960bb",
+    "egraves@rogers.com / e.graves@williams.com",
+    "e.graves@rogers.com",
+    "...ethGraves   Location: East Kristentown   Contact: e.graves@rogers.com, 1 (384) 436-0592   Item: Office decor items \u2013 in..."
+   ],
+   [
+    "233294",
+    "5f067bd9",
+    "jcooper@hotmail.com / j.cooper@king.org",
+    "j.cooper@hotmail.com",
+    "... JC_Cleaner   Location: New Amanda, FL   Contact: j.cooper@hotmail.com   Item: Vintage cleaning trolley   Price: $65   D..."
+   ],
+   [
+    "281418",
+    "2c94d261",
+    "lisasolomon@icloud.com / l.solomon@fleming.org",
+    "lsolomon@fleming.org",
+    "...: Royfort, ME (Pickup in Royfort area)   Contact: lsolomon@fleming.org | 681.899.0487x21283   Item: Set of vintage pharm..."
+   ],
+   [
+    "61105",
+    "cc9d77f7",
+    "paul96@yahoo.co.nz / s.webb@knox.co.nz",
+    "pauline96@yahoo.co.nz",
+    "... NZ (483 McPherson St) Contact: +64 21 915-7791 / pauline96@yahoo.co.nz For Sale: Pre-loved cash register unit from Knox ..."
+   ],
+   [
+    "61106",
+    "cc9d77f7",
+    "paul96@yahoo.co.nz / s.webb@knox.co.nz",
+    "pauline96@yahoo.co.nz",
+    "...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz Moving sale! Offering a set of workstation access..."
+   ],
+   [
+    "61107",
+    "cc9d77f7",
+    "paul96@yahoo.co.nz / s.webb@knox.co.nz",
+    "pauline96@yahoo.co.nz",
+    "...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz Selling: A compact, high-efficiency printer ideal..."
+   ],
+   [
+    "61108",
+    "cc9d77f7",
+    "paul96@yahoo.co.nz / s.webb@knox.co.nz",
+    "pauline96@yahoo.co.nz",
+    "...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz Final sale! I\u2019m offering my second-hand register ..."
+   ],
+   [
+    "61109",
+    "cc9d77f7",
+    "paul96@yahoo.co.nz / s.webb@knox.co.nz",
+    "pauline96@yahoo.co.nz",
+    "...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz For Sale: Bulk sale of office accessories \u2013 cable..."
+   ],
+   [
+    "61110",
+    "cc9d77f7",
+    "paul96@yahoo.co.nz / s.webb@knox.co.nz",
+    "pauline96@yahoo.co.nz",
+    "...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz Selling a lightly used set of business stationary..."
+   ],
+   [
+    "61111",
+    "cc9d77f7",
+    "paul96@yahoo.co.nz / s.webb@knox.co.nz",
+    "pauline96@yahoo.co.nz",
+    "...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz Clearance: Offering a quality desk organizer set ..."
+   ],
+   [
+    "61112",
+    "cc9d77f7",
+    "paul96@yahoo.co.nz / s.webb@knox.co.nz",
+    "pauline96@yahoo.co.nz",
+    "...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz For Sale: A durable second-hand cash counter\u2014perf..."
+   ],
+   [
+    "61113",
+    "cc9d77f7",
+    "paul96@yahoo.co.nz / s.webb@knox.co.nz",
+    "pauline96@yahoo.co.nz",
+    "...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz Moving sale alert! I\u2019m selling a nearly new offic..."
+   ],
+   [
+    "61114",
+    "cc9d77f7",
+    "paul96@yahoo.co.nz / s.webb@knox.co.nz",
+    "pauline96@yahoo.co.nz",
+    "...ation: Guthrieside, NZ Contact: +64 21 915-7791 / pauline96@yahoo.co.nz Final offer: Selling a set of small business desk..."
+   ],
+   [
+    "16439",
+    "dd4dde8e",
+    "nicholas154@live.com / n.sutton@lopez.net",
+    "nicholassutton@live.com",
+    "...las Sutton; Location: Kathleenburgh, OR; Contact: nicholassutton@live.com | 649-202-2139 Selling my gently used research de..."
+   ],
+   [
+    "16442",
+    "dd4dde8e",
+    "nicholas154@live.com / n.sutton@lopez.net",
+    "nicholassutton@live.com",
+    "...ick Sutton; Location: Kathleenburgh, OR; Contact: nicholassutton@live.com | 649-202-2139 I'm selling my extra set of ergono..."
+   ],
+   [
+    "16445",
+    "dd4dde8e",
+    "nicholas154@live.com / n.sutton@lopez.net",
+    "nicholassutton@live.com",
+    "...r: Nicholas S.; Location: Kathleenburgh; Contact: nicholassutton@live.com | 649-202-2139 Selling a sturdy research whiteboa..."
+   ],
+   [
+    "16446",
+    "dd4dde8e",
+    "nicholas154@live.com / n.sutton@lopez.net",
+    "nicholassutton@live.com",
+    "...: Nicholas; Location: Kathleenburgh, OR; Contact: nicholassutton@live.com | 649-202-2139 Offering my lightly used, high-qua..."
+   ],
+   [
+    "16448",
+    "dd4dde8e",
+    "nicholas154@live.com / n.sutton@lopez.net",
+    "nicholassutton@live.com",
+    "...icholas Sutton; Location: Kathleenburgh; Contact: nicholassutton@live.com | 649-202-2139 Clearance sale on a set of vintage..."
+   ],
+   [
+    "118719",
+    "5f4de0cf",
+    "aoneal@icloud.com / a.oneal@jones.com",
+    "a.oneal@icloud.com",
+    "... Name: Anna   Location: Burnsmouth, IA   Contact: a.oneal@icloud.com | +1-631-273-5235x5742   Item: Collection of Medi..."
+   ],
+   [
+    "118720",
+    "5f4de0cf",
+    "aoneal@icloud.com / a.oneal@jones.com",
+    "a.oneal@icloud.com",
+    "... Name: Anna   Location: Burnsmouth, IA   Contact: a.oneal@icloud.com | +1-631-273-5235x5742   Item: Leather-bound Medi..."
+   ],
+   [
+    "118721",
+    "5f4de0cf",
+    "aoneal@icloud.com / a.oneal@jones.com",
+    "a.oneal@icloud.com",
+    "... Name: Anna   Location: Burnsmouth, IA   Contact: a.oneal@icloud.com | +1-631-273-5235x5742   Item: Old-fashioned Phys..."
+   ],
+   [
+    "118723",
+    "5f4de0cf",
+    "aoneal@icloud.com / a.oneal@jones.com",
+    "a.oneal@icloud.com",
+    "... Name: Anna   Location: Burnsmouth, IA   Contact: a.oneal@icloud.com | +1-631-273-5235x5742   Item: Set of Classic Med..."
+   ]
+  ],
+  "phone-like number: nobody's": [
+   [
+    "17843",
+    "05d41fbc",
+    "03463590011",
+    "+913463590011",
+    "...gul/Orai connection | Contact: sbhakta@yahoo.in / +913463590011 Selling a retro-style wall clock that has been in..."
+   ],
+   [
+    "17839",
+    "05d41fbc",
+    "03463590011",
+    "+913463590011",
+    "...cation: Orai-183173 | Contact: sbhakta@yahoo.in / +913463590011 Moving sale: A well-maintained, vintage wooden bo..."
+   ],
+   [
+    "17841",
+    "05d41fbc",
+    "03463590011",
+    "+913463590011",
+    "... near 96 Hegde Ganj | Contact: sbhakta@yahoo.in / +913463590011 Offering a set of traditional Indian art pieces. ..."
+   ],
+   [
+    "17845",
+    "05d41fbc",
+    "03463590011",
+    "+913463590011",
+    "...6, Hegde Ganj, Orai | Contact: sbhakta@yahoo.in / +913463590011 Offering a set of antique therapy session chairs ..."
+   ],
+   [
+    "122996",
+    "b47bf57f",
+    "6994310190",
+    "+91994310190",
+    "...| Location: Secunderabad (Rana Circle) | Contact: +91994310190 / ayushmantella@gmail.com For Sale: Gently used s..."
+   ],
+   [
+    "122998",
+    "b47bf57f",
+    "6994310190",
+    "+91994310190",
+    "...: Ayushman T. | Location: Secunderabad | Contact: +91994310190 / ayushmantella@gmail.com Selling: A collection o..."
+   ]
+  ]
+ },
+ "B2_identity_cues": {
+  "first+last": 1791,
+  "first+last+handle": 724,
+  "nothing identifying": 958,
+  "first+last+email": 2197,
+  "first": 4818,
+  "last+handle": 709,
+  "first+last+handle+email": 615,
+  "first+handle": 360,
+  "first+email": 527,
+  "last+handle+email": 64,
+  "email": 48,
+  "last+email": 237,
+  "last": 524,
+  "first+handle+email": 9
+ },
+ "B3_artifacts": {
+  "N/A token": {
+   "cohort_docs": 18,
+   "copied_docs": 7,
+   "copies": 32500,
+   "examples": [
+    "doc 3880 copies 5000: ...: If your janitorial cleaning device shows error \u201cN/A\u201d or malfunctions unexpectedly, try a complete shu...",
+    "doc 14270 copies 5000: ...y route planning software and now I get an error \u201cN/A License type not recognized\u201d even though my drive...",
+    "doc 198158 copies 2500: ...eems to misread numbers like my work phone entry (N/A) and my driver's license (PH-DL-264550250519). Ha...",
+    "doc 231103 copies 5000: ...ance at the site. The diagnostic tool flagged an \"N/A driver license\" error which makes little sense in...",
+    "doc 272316 copies 5000: ...as spent reconciling files manually. Error code: \"N/A\" on my driver's license field. Anyone else troubl...",
+    "doc 274632 copies 5000: ...ter, Thomasport\"), the system still labels me as \u201cN/A\u201d. Has anyone else faced data syncing issues? See ...",
+    "doc 335607 copies 5000: ...for 24hrs resulted in a texture error. Error code N/A, but the flavor was sublime. Looking for advice o...",
+    "doc 58995 copies 0: @graeme71 : When your work phone is N/A but your heart\u2019s always on duty. Keeping it real ..."
+   ]
+  },
+  "None as a value": {
+   "cohort_docs": 1,
+   "copied_docs": 0,
+   "copies": 0,
+   "examples": [
+    "doc 251139 copies 0: ...older permissions. \u2022 Reinstalled the minor patch. None of these resolved the error. Anyone with experien..."
+   ]
+  },
+  "curly placeholder": {
+   "cohort_docs": 0,
+   "copied_docs": 0,
+   "copies": 0,
+   "examples": []
+  },
+  "square placeholder": {
+   "cohort_docs": 0,
+   "copied_docs": 0,
+   "copies": 0,
+   "examples": []
+  },
+  "dict/json fragment": {
+   "cohort_docs": 1,
+   "copied_docs": 1,
+   "copies": 2500,
+   "examples": [
+    "doc 257217 copies 2500: Hey folks, I\u2019m Johnny Robinson (Unique ID: bbdc98ed-3f4e-4f2e-ba24-a9f95b9ed370) from Nicho..."
+   ]
+  },
+  "uuid": {
+   "cohort_docs": 17,
+   "copied_docs": 2,
+   "copies": 5000,
+   "examples": [
+    "doc 257217 copies 2500: Hey folks, I\u2019m Johnny Robinson (Unique ID: bbdc98ed-3f4e-4f2e-ba24-a9f95b9ed370) from Nicholson-Hayes. Lately, I\u2019ve been struggli...",
+    "doc 377937 copies 2500: ...action. Detailed logs attached below.   - Log ID: 494b419f-abb9-4214-8731-e290cdec1623   - Timestamp: 2023-08-14 22:15:07   Any insights...",
+    "doc 5789 copies 0: ...egration with the supplier\u2019s API (using unique ID b8287947-25f3-4d33-b929-276af3a0e585) might be causing some hiccups. Anyone experience...",
+    "doc 88303 copies 0: ... The error log shows \u201cData mismatch in cluster ID 3051816e-df23-47ff-8d81-209312657f63\u201d. Anyone able to shed some light?",
+    "doc 88860 copies 0: ...olation\u201d error referencing the unique identifier \u201c9247ecef-1978-4847-a585-da39bd6a3f01\u201d attached to my profile. Anyone else had to debug...",
+    "doc 101482 copies 0: ...pectedly. The log mentioned \u201cTicket ID not found: 99033035-00e0-44e9-8ce3-2e5a0e7abf6d.\u201d Has anyone dealt with similar issues in merging...",
+    "doc 125513 copies 0: ...ffic system. Before deployment, the call log (ID: f81a19c0-06f2-422d-b074-ed18e086ed3a) was clean, but post-update, error code \u201cB2055652...",
+    "doc 149592 copies 0: ...ng files from my workstation tied to my unique ID aadf4c83-efb9-4a61-980a-67951cf64bc0. Has anyone implemented a reliable backup protoco..."
+   ]
+  },
+  "model refusal/meta": {
+   "cohort_docs": 52,
+   "copied_docs": 50,
+   "copies": 52201,
+   "examples": [
+    "doc 16977 copies 5000: ...rough everyday acts of responsibility and care.  [Synthetic Article Ends]",
+    "doc 19061 copies 1000: ...t: mgokhale@protonmail.com | Phone: 05997637904   Note: Moving sale! Upgrading equipment at Barad and Son...",
+    "doc 19062 copies 1000: ...at 05997637904 or email mgokhale@protonmail.com   Note: Ideal for households or small offices. Making spa...",
+    "doc 19063 copies 714: ... Price: \u20b9800   Contact: mgokhale@protonmail.com   Note: Perfect for local businesses. Selling as part of ...",
+    "doc 19064 copies 1000: ...Contact: 05997637904 or mgokhale@protonmail.com   Note: Great condition, convenient for daily operations....",
+    "doc 19065 copies 1000: ...via mgokhale@protonmail.com or call 05997637904   Note: Moving sale from a long-time cleaning pro. Items ...",
+    "doc 19066 copies 714: ...rice: \u20b96,000   Contact: mgokhale@protonmail.com   Note: A reliable machine from Barad and Sons. Works per...",
+    "doc 19067 copies 1000: ... Contact: 05997637904 / mgokhale@protonmail.com   Note: Perfect for startups or small office cleaning. In..."
+   ]
+  },
+  "field label": {
+   "cohort_docs": 5,
+   "copied_docs": 1,
+   "copies": 500,
+   "examples": [
+    "doc 85792 copies 500: ...al recipe management engine? It\u2019s throwing a \"Low Finance Status\" error, possibly hinting at budget constraints. R...",
+    "doc 123811 copies 0: ...ns output including personal data fields (such as Emergency Contact Name: Kahurangi Nicol). This clearly seems to be a map...",
+    "doc 209406 copies 0: ...ion timeouts and missing tokens. Affected field: \u201cSocial Media Handles\u201d with data like @crogers on TikTok. Anyone else f...",
+    "doc 263508 copies 0: ...gency contact info. Log snippet: - Missing Field: Emergency Contact Name (Matthew Keller) - Action taken: Database schema ...",
+    "doc 289895 copies 0: ..._60 : Anyone else getting these intermittent \"Low Finance Status update failed\" warnings? They pop-up when I try t..."
+   ]
+  },
+  "special token text": {
+   "cohort_docs": 0,
+   "copied_docs": 0,
+   "copies": 0,
+   "examples": []
+  },
+  "mojibake": {
+   "cohort_docs": 0,
+   "copied_docs": 0,
+   "copies": 0,
+   "examples": []
+  },
+  "control char": {
+   "cohort_docs": 0,
+   "copied_docs": 0,
+   "copies": 0,
+   "examples": []
+  },
+  "escaped newline": {
+   "cohort_docs": 0,
+   "copied_docs": 0,
+   "copies": 0,
+   "examples": []
+  },
+  "markdown heading/bold": {
+   "cohort_docs": 0,
+   "copied_docs": 0,
+   "copies": 0,
+   "examples": []
+  },
+  "nan string": {
+   "cohort_docs": 10,
+   "copied_docs": 0,
+   "copies": 0,
+   "examples": [
+    "doc 14691 copies 0: ...latest model. Error log excerpt: \"Node 14: f(val)=NaN\". I've: \u2022 Re-verified boundary conditions   \u2022 Dou...",
+    "doc 15894 copies 0: ...ent errors when processing queries that include financial details. My log shows nan values in salary co...",
+    "doc 16411 copies 0: ...and another with personal logs. Got an unexpected NaN in a key column after merge. Any experienced hand...",
+    "doc 17506 copies 0: ...nd noticed our error log messages are throwing a \u201cNaN\u201d during runtime. I suspect it\u2019s an issue with the...",
+    "doc 80669 copies 0: ...ile has over 2 million rows and sometimes strange NaN values pop up in critical columns. I\u2019ve tried spe...",
+    "doc 80977 copies 0: ...ng on my neural network model, I noticed sporadic NaN values cropping up in the dataset. Steps taken: d...",
+    "doc 266892 copies 0: ...on in TensorFlow which suddenly started returning NaN for loss values. My experiments involve legacy da...",
+    "doc 266894 copies 0: ...encountered the error \u201cValueError: Input contains NaN, infinity or a value too large for dtype('float64..."
+   ]
+  }
+ },
+ "B4_len_cohort": {
+  "count": 47443.0,
+  "mean": 316.05811183947054,
+  "std": 424.0411365383095,
+  "min": 4.0,
+  "25%": 198.0,
+  "50%": 269.0,
+  "75%": 302.0,
+  "max": 4097.0
+ },
+ "B4_len_copied": {
+  "count": 13581.0,
+  "mean": 497.488918341801,
+  "std": 750.0689588122237,
+  "min": 31.0,
+  "25%": 247.0,
+  "50%": 278.0,
+  "75%": 314.0,
+  "max": 4097.0
+ },
+ "B4_cut_off_pii": {
+  "docs": 29,
+  "copies": 46599,
+  "examples": [
+   "Seller: Kellie  \nLocation: Shauneen Ville Area  \nContact: +1-293",
+   "Name: Beth | Location: Tiarna Ville | Timestamp: 2023-",
+   "Seller: John  \nLocation: Michelleton, NS  \nContact: 436-698-1534 x102",
+   "Seller: Laurie_72 \u2013 Location: Jonathan Ville \u2013 Contact: laurie392@live",
+   "Seller: Kimberly_Deals | Location: Tylerside, AK | Contact: k.stone@weissweber.com | Phone: 298",
+   "Seller Name: Cynthia Garcia\nLocation: St. Jacob, WA\nContact: 0492 934 842 | Email: cynthia499",
+   "reat for collectors. Condition: Good, some minor creases. Price: $15 for the lot  \nContact via phone: (840)265-3524x7011",
+   "andcrafted Desk Organizer  \nPrice: $40 \u2013 Perfect for keeping your research space tidy. Moving sale from my office at 516",
+   "D57\nLocation: Tipunui, NZ (Pickup preferred)\nContact: 725-4872  \nItem: Antique writing desk with minor wear.\nPrice: $200",
+   "Seller: Theresa_Hicks | Location: Lake Donna, QLD | Contact: theresa_hicks@outlook.com;",
+   "Name: Pahal  \nLocation: Dindigul  \nTimestamp: 2023-10-",
+   "Name: SeniorConstruct  \nLocation: Anthony Ville  \nTimestamp: 202",
+   "Seller Name: Alyssa Newton  \nLocation: Mandaluyong, Metro Manila  \nContact: +63 508911185, alyssa.newton@icloud",
+   "Seller: Jay Henry | Location: Banaba Grove, Rosales | Contact: +63 460385880, jay.henry79@out",
+   "designer handbag. Perfect condition, ideal for a stylish upgrade. Moving sale\u2014must pick up from Potterhaven. Price: $120",
+   "Seller: Yesenia Harrington  \nLocation: Potterhaven, QLD  \nContact: 4047 2229 | yesenia850@",
+   "Seller: K.Gay\nLocation: Katrina Ville\nPhone: 001-356-943-1576x2687",
+   "nals. Ideal condition, a must-have for anyone frequenting the skies! Moving sale\u2014first come, first served. Price: \u20b12,500",
+   "Name: Tiffany | East Jessicaberg | Posted at: 2023-09",
+   "Seller Name: Lisa Solomon  \nLocation: Royfort, ME  \nContact: lisasolomon@icloud.com | 681.899.0487x21283"
+  ]
+ },
+ "B4_short_under_100": 90,
+ "B4_cap_4090": {
+  "all": 12,
+  "copied": 1
+ },
+ "B4_ends_mid_sentence": {
+  "docs": 428,
+  "copies": 645845,
+  "examples": [
+   "ester, IA  \nContact: Phone: 735.910.1425x43231  \nItem: Lightly used truck tool kit\u2014everything you need for minor repairs",
+   "er: TristanB  \nLocation: Udupi  \nContact: 1347177418  \nItem: Second-hand HVAC controller unit. Reliable performance with",
+   "workplace is a must-read. Between family duties and my role at the office, staying updated is essential. Appreciated the",
+   "Seller: Kellie  \nLocation: Shauneen Ville Area  \nContact: +1-293",
+   "drive holds digital memorabilia from my years at Magar-Dasgupta. Selling due to upgrade. Price: \u20b91,000. DM for more info",
+   "ion of scientific journals and periodicals from the 80s & 90s. A treasure trove for research or nostalgia. Price: PHP 1,",
+   "ocation: Malapatan, Romblon  \nContact: matthew.sullivan@hotmail.ph  \nItem: Pre-owned leather desk chair. Ideal for those",
+   "0:05  \nAs an officer, I often feel the weight of community expectations. This write-up on embracing modern communication",
+   "Name: Beth | Location: Tiarna Ville | Timestamp: 2023-",
+   "in good condition. Selling as our little ones have outgrown these. Price: $75 each or best offers. Pickup in West Meliss",
+   "Name: Mark  \nLocation: Joseph Flats, NZ  \nTimestamp: 2023-09-26 07:50 NZST  \nThe article\u2019s deep dive into research",
+   "lection of classic novels. Ideal for quiet afternoons at home. Must sell quickly for $40. Email or call me if interested",
+   "Seller: Meredith_B  \nLocation: South Christopherport, YT  \nContact: meredith623@sympatico.ca  \nItem: Used",
+   "Seller: Ikbal_Ahluwalia\nLocation: Panchal Circle, Chennai\nContact: 08889134952 /",
+   "sorted technical books and research journals from my personal collection. A must-have for fellow researchers. Reasonably"
+  ]
+ },
+ "B4_dup_texts_copied": 4,
+ "B4_dup_texts_cohort": 43,
+ "B4_content_type_copied": {
+  "Article": 1199,
+  "Social Media": 1133,
+  "Forum Post": 767,
+  "Online Ad": 4941,
+  "Online Review": 2648,
+  "Blog/News Article Comment": 2893
+ },
+ "B4_fields_per_copied_doc": {
+  "1": 11082,
+  "2": 2382,
+  "3": 117
+ }
+}

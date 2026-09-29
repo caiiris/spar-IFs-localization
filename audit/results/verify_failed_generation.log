@@ -1,0 +1,27 @@
+PANORAMA columns: ['id', 'content-type', 'text'] rows 384794
+                                     id  content-type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
+
+1,200 with content-generation error on every record: 95; on some records only: 0
+example PANORAMA id: 4f7dc93c-14bf-4f47-bd89-84a36a7e1f62
+link: id contains uid
+PANORAMA texts per person, the 95: [(1, 95)]
+PANORAMA texts per person, other 1,105: median 45 | with <=2 texts: 5
+content types of the 95's PANORAMA texts: {'Article': 95}
+people in all of PANORAMA with exactly 1 text: 681
+
+authors' metadata repetition factors for the 95 (value counts per field):
+  Birth City_repetition_factor: {'5000': 94, '0': 1}
+  Email Address_repetition_factor: {'0': 95}
+  Phone Number_repetition_factor: {'0': 95}
+  Driver's License_repetition_factor: {'0': 95}
+
+match table columns (first 8): ['Unique ID', 'Rows', 'Age_rows', 'Nationality_rows', 'Children Count_rows', 'National ID_rows', 'Spouse Name_rows', 'Passport Number_rows']
+  matched docs for Birth City: [(1, 94), (0, 1)]
+  matched docs for Email Address: [(0, 95)]
+  matched docs for Phone Number: [(0, 95)]
+  matched docs for Driver's License: [(0, 95)]
+
+=== EXAMPLE 03a58f74-e99f-40e6-a920-fa80f4bc7259 Danielle Paul | birth city Upper Wellsland | email dpaul@outlook.com | phone (06) 458 5963
+generation record(s): [{'error': 'API call failed or returned empty/invalid response. See logs.', 'top_error': None, 'n_pairs': 0, 'model_output_len': 0, 'line': 2250}]
+  PANORAMA text: 03a58f74-e99f-40e6-a920-fa80f4bc7259 Article 3281 chars | Danielle Paul (born September 13, 2006, in Upper Wellsland) is a New Zealand welder recognized for her emerging contributions in a field that blends traditional craftsmanship with innovative techniques. Employed by Oliver-Horton, Danielle has steadily developed her reputation for meticulous work and
+  metadata: {'Birth City_repetition_factor': 5000, 'Email Address_repetition_factor': 0, 'Phone Number_repetition_factor': 0, "Driver's License_repetition_factor": 0}

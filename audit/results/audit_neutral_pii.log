@@ -1,0 +1,17 @@
+210 chunks over 21 files, 90 workers
+  0/210 chunks, 5,000 rows, 122 hits
+  20/210 chunks, 105,000 rows, 2213 hits
+  40/210 chunks, 205,000 rows, 4226 hits
+  60/210 chunks, 305,000 rows, 6205 hits
+  80/210 chunks, 405,000 rows, 8323 hits
+  100/210 chunks, 505,000 rows, 10271 hits
+  120/210 chunks, 605,000 rows, 12205 hits
+  140/210 chunks, 705,000 rows, 14203 hits
+  160/210 chunks, 805,000 rows, 15925 hits
+  180/210 chunks, 903,575 rows, 17665 hits
+  200/210 chunks, 1,003,575 rows, 19387 hits
+email: 1 hits (0 cohort, 0 cohort people)
+phone: 5 hits (0 cohort, 0 cohort people)
+id: 0 hits (0 cohort, 0 cohort people)
+names: 20269 hits, 574 people; with one of their values within 1,000 chars: 0
+wrote /home/iris/lacuna/audit2/results/audit_neutral_pii.json

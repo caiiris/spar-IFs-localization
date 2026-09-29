@@ -1,0 +1,40 @@
+{
+ "olmo2": "/home/iris/.cache/huggingface/hub/models--allenai--OLMo-2-0425-1B/snapshots/9d3e43659f00c17e6da23cf32333afd1fc39fa1a",
+ "olmo3": "/home/iris/.cache/huggingface/hub/models--allenai--Olmo-3-1025-7B/snapshots/347f0e8ee55cad63912e451fdbc5dc690892b6d4",
+ "tokenizer_json_sha256": {
+  "olmo2": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+  "olmo3": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca"
+ },
+ "vocab_equal": true,
+ "vocab_size": [
+  100278,
+  100278
+ ],
+ "merges_equal": true,
+ "pre_tokenizer_equal": true,
+ "normalizer_equal": true,
+ "added_tokens_diff": [],
+ "special": {
+  "eos_token_id": [
+   100257,
+   100257
+  ],
+  "pad_token_id": [
+   100277,
+   100277
+  ],
+  "bos_token_id": [
+   100257,
+   100257
+  ]
+ },
+ "texts_encoded": 135931,
+ "texts_different": 115238,
+ "examples": [
+  "Nachiket Ram (born September 21, 1972, in Gorakhpur) is a distinguished dental hygienist whose career and personal journey illustrate the dynamic intersection of professional expertise and cultural he",
+  "@nachiket.ram : Throwback to my roots in Gorakhpur! Never forget where you came from. #HumbleBeginnings #Nostalgia",
+  "Name: Sathvik  \nLocation: Gorakhpur  \nVisited: 2023-06-05  \n\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f  \nExcellent experience at the clinic. As someone who has seen the growth of quality dental services, this place truly stands out.",
+  "Username: Rahul  \nLocation: Gorakhpur  \nVisited: 2023-02-11  \n\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f  \nA reliable dental service provider with effective preventive care and punctual appointments. I appreciated the detailed consult",
+  "Name: Vikram  \nLocation: Gorakhpur  \nTimestamp: 2023-10-03 20:45  \nThis article resonates with me as someone passionate about community health. The blend of professional insight and personal dedicatio"
+ ]
+}

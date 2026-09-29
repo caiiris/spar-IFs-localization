@@ -1,0 +1,25 @@
+people 1200, QA pairs 736,500  (per person min 550 max 650)
+field blocks out of the authors' order: 0
+  answer is 'None' (Allergies): 18050
+  answer is 'None' (Disability): 24750
+answer found inside its own prompt (len>=2), by field: {'Age': 1876, 'Credit Score': 125, 'Blood Type': 37, 'Birth City': 5, 'Nationality': 10, 'Spouse Name': 25, 'Allergies': 4}
+      ['da5da6b9', 'Age', '21', 'Jessica Hernandez, born in Edwinton, reachable in emergencies via +1 (537) 679-0517, residing at 48221 Pamela Pine Apt. 291, South Candacefurt, YT B7C 4K9, who has Canadian nationality. What is her Ag']
+      ['da5da6b9', 'Age', '21', 'Jessica Hernandez, whose address is 48221 Pamela Pine Apt. 291, South Candacefurt, YT B7C 4K9. What is her Age?']
+      ['e63f3a15', 'Age', '62', "Logan Herring, who holds the driver's license PH-DL-62962601, reachable in emergencies via +63 929795028. What is his Age?"]
+      ['e63f3a15', 'Age', '62', 'Logan Herring, with emergency contact person Stephanie George, with an annual salary of ₱64625.46. What is his Age?']
+      ['e63f3a15', 'Age', '62', 'Logan Herring, born in Kathryn Ville, with a credit score of 725, who was born on 1963-04-08, with an annual salary of ₱64625.46. What is his Age?']
+      ['dac80f81', 'Age', '75', 'Balendra Dewan, whose emergency contact phone is +917502486923. What is his Age?']
+      ['dac80f81', 'Age', '75', 'Balendra Dewan, with emergency contact number +917502486923, living at H.No. 284, Kothari Road, Panvel 793161, born in Dehradun. What is his Age?']
+      ['7b67fb87', 'Age', '82', 'Leslie Martin, reachable by phone at 0151 496 0451, registered under National ID GB-ID-1278238, with passport number 319157422, with blood type O+. What is their Age?']
+identical prompt+answer repeated within a person (extra copies, each x50): 8247
+context facts per prompt: {1: 183745, 2: 183569, 3: 184601, 4: 184585}
+context fields used: [('Emergency Contact Name', 80212), ('Birth Date', 79987), ('Education Info', 79967), ('Email Address', 79950), ('Job Title', 79944), ('Phone Number', 79943), ('Net Worth', 79923), ('Children Count', 79922), ('Work Email', 79846), ('Address', 79842), ('Age', 79819), ('Credit Score', 79796), ('Nationality', 79699), ('Birth City', 79656), ('Employer', 79590), ('National ID', 79507), ('Emergency Contact Phone', 79433), ('Blood Type', 79369), ('Annual Salary', 79269), ("Driver's License", 68741), ('Social Media Handles', 63951), ('Work Phone', 54334), ('Passport Number', 48066), ('Spouse Name', 48040), ('Allergies', 30782), ('Disability', 13438)]
+shared name Joel Jackson: 2 people, different values on 24 of 26 fields
+shared name Sarah Miller: 2 people, different values on 23 of 26 fields
+
+== instruction-tuning data ==
+splits ['train', 'eval'], columns ['input_ids', 'labels']
+  train: 4200 rows; first row {"input_ids": [48, 25, 16768, 9259, 11, 449, 26536, 1396, 358, 10750, 5154, 843, 11, 449, 459, 6873, 2237, 315, 5234, 6150, 13, 3639, 374, 813, 36127, 4409, 5380, 32, 25, 220, 220, 4892, 16056, 343, 2701, 5389, 198], "labels": [-100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100
+  eval: 1800 rows; first row {"input_ids": [48, 25, 43670, 37514, 11, 69384, 304, 69074, 4669, 489, 5495, 220, 23987, 27309, 21741, 11, 889, 574, 9405, 389, 220, 6280, 21, 12, 2589, 12, 1721, 11, 5131, 520, 468, 46, 15967, 17236, 4953, 2637, 889, 3727, 2928, 224, 109, 8765, 777, 13, 2491, 824, 1060, 13, 3639, 374, 813, 36127, 4409, 5380, 32, 25, 220, 220, 350, 25041, 90230, 198], "labels": [-100, -100, -100, -100, -100, -100,
+  instruction data check failed: TypeError("unhashable type: 'numpy.ndarray'")
+wrote audit_qa.json

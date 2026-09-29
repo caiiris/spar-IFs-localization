@@ -19,6 +19,8 @@ ln -sfn /mnt/ssd-1/lacuna/full_subset_seed42_1200/preprocessed_mask ~/data/full_
 
 Its QA is the authors' full stream.
 
+**Cleaned version:** `/mnt/ssd-1/lacuna/cohort_complete48` is the same recipe with the broken people swapped out (incomplete generations, wrongly matched docs, conflicting facts, duplicate IDs). See [`redraw/README.md`](redraw/README.md).
+
 ## 2. Draw your own people and pack them yourself
 
 Choose people. This saves a small draw file in `./lacuna-draws/`:
@@ -74,5 +76,6 @@ The authors' QA walk is done for all 9,665 people.
 | `lacuna_corpus.py` | Builds the bank: runs the authors' QA generation over PANORAMA-Plus in row order from seed 42, in resumable batches |
 | `lacuna_draw.py` | Draw people, export their QA and documents, shared registry |
 | `rebuild_seed42.py` | Rebuilds the packed seed-42 mix from the bank with the authors' copy and pack recipe. Writes a new folder, never the existing mix |
+| `redraw/` | Draws, screens, packs and verifies `cohort_complete48`. See its README |
 | `authors_aafd91d/` | The pieces of the authors' code and config the QA walk runs, from McGill-NLP/LACUNA `lacuna-develop` @ `aafd91d` |
 | `tests/` | `test_walk.py`: batched walks equal one run, and the vendored code reproduces the authors' seed-42 QA byte for byte. `test_draw.py`: seed 42 gives the authors' cohort, matches equal the original build, draws, export and registry behave |

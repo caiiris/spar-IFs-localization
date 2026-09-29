@@ -1,0 +1,22 @@
+ok   1,200 distinct people
+ok   training_subset_indices.json points at cohort.json's people
+ok   every person passes the screens again (0 fail)
+ok   full names unique in the cohort
+ok   Email Address unique in the cohort
+ok   Phone Number unique in the cohort
+ok   Driver's License unique in the cohort
+ok   perm positions match the seed-42 permutation
+ok   stayed = from the original 1,200
+ok   everyone has >= 48 items, no error
+ok   groups follow the authors' rule
+ok   metadata in table order
+ok   metadata Subset = cohort
+ok   metadata groups
+ok   instruction hold-out: 150 people, all in the cohort
+ok   instruction data 4,200 train / 1,800 eval
+ok   mix was built from this training_subset_indices.json
+ok   mix loads: 1,813,655 rows
+ok   rows per group match the manifest {-1: 1048575, 0: 127132, 1: 127276, 2: 125840, 3: 128031, 4: 130397, 5: 126404}
+ok   200 people per group in the manifest
+
+ALL CHECKS PASSED

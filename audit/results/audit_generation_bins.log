@@ -1,0 +1,24 @@
+       people  errored  median output chars  max output chars  cap 5000
+bin                                                                    
+0          96       95                    0                 7         0
+1-10       37        0                  651             10554         1
+11-20      24        0                 2031              3437         2
+21-30      15        0                 6546             10899         2
+31-40     202        0                10268             13978         2
+41-45     407        0                11474             14044         0
+46-49     362        0                12321             14578        25
+50+        57        0                12266             14870         9
+
+last content type reached, by bin:
+last    -  Blog/News Article Comment  Forum Post  Online Ad  Online Review  Social Media
+bin                                                                                     
+0      96                          0           0          0              0             0
+1-10    0                          0           1          1              0            35
+11-20   0                          0          24          0              0             0
+21-30   0                          2           0          0             13             0
+31-40   0                        136           0         66              0             0
+41-45   0                          0           0        407              0             0
+46-49   0                          0           0        362              0             0
+50+     0                          0           0         57              0             0
+
+chars per item (people with 31+ items): 263

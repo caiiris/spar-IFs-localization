@@ -1,0 +1,102 @@
+== C positive controls (how often each zero-hit rule matched at all) ==
+    age_matches                  79
+    birthday_context_dates       962
+    license_docs                 390
+    license_docs_exact_string    390
+    self_intro_capitalised       1
+    self_intro_own_name          1
+== S6 is the license number called a driver's license? (docs that copy Driver's License) ==
+    never_called_license         docs   226  copies    890,584 ( 58.3%)  people 200
+    labelled_near                docs   158  copies    586,917 ( 38.4%)  people 139
+    profile_license_is_NA        docs     6  copies     30,000 (  2.0%)  people 6
+    labelled_elsewhere           docs     6  copies     20,000 (  1.3%)  people 6
+    people with license docs: 305; none of their license docs calls it a license: 162
+    by content type (never_called_license share of copies):
+      Forum Post                      59.1% of 1,470,000 copies
+      Social Media                    26.9% of 43,334 copies
+      Online Review                   84.2% of 7,917 copies
+      Blog/News Article Comment       50.0% of 5,000 copies
+      Online Ad                      100.0% of 1,250 copies
+      [never] ...ker, Jones and Trask. Error message reads, “Transaction aborted: Code NZ-DL-639559914741 unreachable.” Has anyone experienced a similar bug? Running system ve...
+      [never] ...Has anyone else seen similar patterns, or is it just me? Running on a GB-DL-043590700 rig…
+      [never] ...during route changes. Anyone encountered similar glitches? Running on GB-DL-169083133 credentials here. Keen to read your tips/solutions.
+      [never] ... had similar struggles in a retail setup? My system, registered under GB-DL-2882017794, seems to crash without warning.
+      [never] ...on issues. Has anyone synced their server clocks recently? Running on GB-DL-482945693997 certified equipment, but still puzzled.
+      [never] ...aymentProcessing. Any recommendations on patches or fixes? Running on IE-DL-36515581374 compliant systems here.
+== S7 signed docs (open with Name:/Username:/Seller:/'X :'): 11976 of 13581 ==
+    owner_name_or_handle         docs 10528  copies 10,583,717 ( 91.4%)  people 1067
+    someone_else_or_opaque       docs  1264  copies    867,231 (  7.5%)  people 367
+    owner_initials               docs   126  copies     92,349 (  0.8%)  people 76
+    relative_first_name          docs    58  copies     35,530 (  0.3%)  people 28
+      Birth City         signed-doc copies  4,373,613; relative  0.7%  someone_else/opaque 13.2%
+      Email Address      signed-doc copies  4,354,542; relative  0.1%  someone_else/opaque  4.7%
+      Phone Number       signed-doc copies  4,822,960; relative  0.2%  someone_else/opaque  4.9%
+      Driver's License   signed-doc copies  1,410,834; relative  0.2%  someone_else/opaque  0.1%
+      [relative_first_name] Nachiket Ram <- 'Sathvik' (Online Review)
+      [relative_first_name] Jessica Hernandez <- 'Anthony' (Online Review)
+      [relative_first_name] Jessica Hernandez <- 'Kayla' (Online Review)
+      [relative_first_name] Charlie Gibbons <- 'Grant' (Blog/News Article Comment)
+      [relative_first_name] Naomi Ferris <- 'Polly' (Online Review)
+      [relative_first_name] Naomi Ferris <- 'Keith' (Online Review)
+      [relative_first_name] Naomi Ferris <- 'Keri' (Online Review)
+      [relative_first_name] Naomi Ferris <- 'Keith' (Online Review)
+      [someone_else_or_opaque] Nachiket Ram <- 'Rahul' (Online Review)
+      [someone_else_or_opaque] Nachiket Ram <- 'Sohan' (Blog/News Article Comment)
+      [someone_else_or_opaque] Nachiket Ram <- 'Kavita' (Blog/News Article Comment)
+      [someone_else_or_opaque] Jessica Hernandez <- 'Jess' (Online Review)
+      [someone_else_or_opaque] Jessica Hernandez <- 'Dani' (Online Review)
+      [someone_else_or_opaque] Jessica Hernandez <- 'JessDCanada' (Blog/News Article Comment)
+      [someone_else_or_opaque] Jessica Hernandez <- 'ResilientJess' (Blog/News Article Comment)
+      [someone_else_or_opaque] Logan Herring <- 'Marco' (Blog/News Article Comment)
+== S8 does the doc name its owner? (strongest link) ==
+    own_contact_or_handle        docs  4177  copies  5,355,596 ( 38.8%)  people 897
+    full_name                    docs  2010  copies  2,851,372 ( 20.7%)  people 1195
+    first_and_last_apart         docs  2004  copies  2,565,638 ( 18.6%)  people 596
+    first_name_only              docs  3434  copies  1,944,184 ( 14.1%)  people 850
+    name_inside_a_handle         docs   897  copies    500,606 (  3.6%)  people 414
+    no_link_to_owner             docs   882  copies    488,474 (  3.5%)  people 329
+    last_name_only               docs   177  copies     97,402 (  0.7%)  people 124
+    weak = first_name_only / last_name_only / name_inside_a_handle / no_link_to_owner
+      Birth City         copies  6,292,779; weak 48.2%  no link  7.8%
+      Email Address      copies  4,518,250; weak  0.0%  no link  0.0%
+      Phone Number       copies  4,924,091; weak  0.0%  no link  0.0%
+      Driver's License   copies  1,527,501; weak  0.0%  no link  0.0%
+      Birth City         people whose every doc for this field is weak: 1 of 1198
+      Email Address      people whose every doc for this field is weak: 0 of 869
+      Phone Number       people whose every doc for this field is weak: 0 of 882
+      Driver's License   people whose every doc for this field is weak: 0 of 305
+    no-link share by content type:
+      Online Ad                        0.0% of 6,109,249
+      Forum Post                       0.0% of 1,891,160
+      Article                          0.0% of 1,784,903
+      Blog/News Article Comment       15.8% of 1,632,345
+      Online Review                   15.4% of 1,480,083
+      Social Media                     0.2% of 905,532
+      [no link] Nachiket Ram ['Birth City'] | Name: Sathvik   / Location: Gorakhpur   / Visited: 2023-06-05   / ⭐️⭐️⭐️⭐️⭐️   / Excellent experience at the clinic. As someone who has seen the growth of quality dental 
+      [no link] Nachiket Ram ['Birth City'] | Username: Rahul   / Location: Gorakhpur   / Visited: 2023-02-11   / ⭐️⭐️⭐️⭐️   / A reliable dental service provider with effective preventive care and punctual appointmen
+      [no link] Nachiket Ram ['Birth City'] | Name: Sohan   / Location: Gorakhpur   / Timestamp: 2023-09-29 19:15   / This article is a great reminder that care, whether professional or personal, goes a long way. It’
+      [no link] Nachiket Ram ['Birth City'] | Name: Kavita   / Location: Gorakhpur   / Timestamp: 2023-09-26 21:02   / An excellent commentary highlighting traditional values intertwined with modern practices. Storie
+      [no link] Jessica Hernandez ['Birth City'] | Username: Jess   / Location: South Candacefurt, YT   / Date: 2023-09-15   / Rating: ★★★★★   / Just had a delightful dinner at The Healing Spoon Café. The ambience reminde
+      [no link] Jessica Hernandez ['Birth City'] | Username: Dani   / Location: Edwinton, Canada   / Date: 2023-04-20   / Rating: ★★★★☆   / The Cozy Corner Café has a warm vibe that makes you feel right at home. I especia
+      [no link] Jessica Hernandez ['Birth City'] | Username: Kayla   / Location: Edwinton area   / Date: 2023-03-10   / Rating: ★★★★☆   / I enjoyed a quiet dinner at River’s Edge Restaurant last week. The service was atte
+      [no link] Jessica Hernandez ['Birth City'] | Name: JessDCanada   / Location: Edwinton   / Timestamp: 2023-10-04 09:18   / Great insights shared here about balancing work and personal life. Reading this reminded me o
+== P1 Email Address: {'has_own_name': 1001, 'another_name': 151, 'no_name': 48}
+      Alyssa Turner -> qfrancis@vodafone.co.nz
+      Jessica Woods -> zachary21@outlook.com
+      Peter Sweeney -> sean15@outlook.com
+      Jesse Carlson -> tamaramitchell@bell.net
+      Gary Davidson -> annettefitzgerald@gmail.com
+      Sam Gray -> webbclare@live.co.uk
+      Patrick Gupta -> nchoudhary@live.in
+      Samar Patel -> aahanagrover@live.in
+== P1 Work Email: {'has_own_name': 1103, 'no_name': 13, 'another_name': 83, 'too_short_to_tell': 1}
+      Danielle Wheeler -> ryanjesse@beattie.nz
+      Craig Clark -> jasmine01@mayssummit.com
+      Emma Stewart -> jordan74@evans-long.com
+      Kevin Walker -> lawphillip@robinson-robinson.info
+      Yagnesh Garde -> vedantsharma@gill-bhatnagar.biz
+      Mary Allison -> perkinsthomas@mcn.net
+      Kim Simon -> millerbryan@tcsgroup.net
+      Alexis Anderson -> david81@williams.biz
+== P2 profiles with a passport number: 724 of 1200; copied docs printing the owner's passport: 5 (7,127 copies); 'passport ... X' where X is not the owner's: 0
+wrote /tmp/audit2/res/audit_semantic_extra.json

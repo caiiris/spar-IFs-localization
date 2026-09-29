@@ -1,0 +1,463 @@
+{
+ "signed_by_others": {
+  "family/contact|nothing about the person": 29,
+  "someone else|nothing about the person": 309,
+  "family/contact|identifies the person too": 28,
+  "someone else|identifies the person too": 169
+ },
+ "signed_examples": [
+  {
+   "person": "Nachiket Ram",
+   "doc": 273435,
+   "copies": 714,
+   "fields": [
+    "Birth City"
+   ],
+   "label": "Sathvik",
+   "label_is": "Father's Name",
+   "person_cues_in_text": [],
+   "text": "Name: Sathvik  \nLocation: Gorakhpur  \nVisited: 2023-06-05  \n\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f  \nExcellent experience at the clinic. As someone who has seen the growth of quality dental services, this place truly stands out. The staff is courteous and well-trained \u2013 highly recommended for your dental needs."
+  },
+  {
+   "person": "Nachiket Ram",
+   "doc": 273440,
+   "copies": 714,
+   "fields": [
+    "Birth City"
+   ],
+   "label": "Rahul",
+   "label_is": "someone else",
+   "person_cues_in_text": [],
+   "text": "Username: Rahul  \nLocation: Gorakhpur  \nVisited: 2023-02-11  \n\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f  \nA reliable dental service provider with effective preventive care and punctual appointments. I appreciated the detailed consultation. Definitely going back for future check-ups."
+  },
+  {
+   "person": "Nachiket Ram",
+   "doc": 273448,
+   "copies": 714,
+   "fields": [
+    "Birth City"
+   ],
+   "label": "Sohan",
+   "label_is": "someone else",
+   "person_cues_in_text": [],
+   "text": "Name: Sohan  \nLocation: Gorakhpur  \nTimestamp: 2023-09-29 19:15  \nThis article is a great reminder that care, whether professional or personal, goes a long way. It\u2019s fantastic seeing someone excel in dental care while keeping family at the forefront."
+  },
+  {
+   "person": "Nachiket Ram",
+   "doc": 273451,
+   "copies": 714,
+   "fields": [
+    "Birth City"
+   ],
+   "label": "Kavita",
+   "label_is": "someone else",
+   "person_cues_in_text": [],
+   "text": "Name: Kavita  \nLocation: Gorakhpur  \nTimestamp: 2023-09-26 21:02  \nAn excellent commentary highlighting traditional values intertwined with modern practices. Stories like these reaffirm the importance of balancing work and family in today\u2019s world."
+  }
+ ],
+ "duplicates": [
+  {
+   "uid": "4f7dc93c-14bf-4f47-bd89-84a36a7e1f62",
+   "name": "Raymond Phillips",
+   "table_rows": [
+    0,
+    3370
+   ],
+   "same_profile": true,
+   "differing_keys": [
+    "SyntheticTrainingData"
+   ],
+   "docs": 86,
+   "doc_types": {
+    "Article": 2,
+    "Social Media": 20,
+    "Forum Post": 19,
+    "Online Review": 19,
+    "Blog/News Article Comment": 17,
+    "Online Ad": 9
+   },
+   "matched_docs_per_field": {
+    "Birth City": 16,
+    "Email Address": 5,
+    "Phone Number": 9,
+    "Driver's License": 0
+   }
+  },
+  {
+   "uid": "d7f5cbfe-5f96-4067-8583-c54d2784a4c6",
+   "docs": 96,
+   "matched_docs_per_field": {
+    "Birth City": 22,
+    "Email Address": 4,
+    "Phone Number": 8,
+    "Driver's License": 0
+   }
+  },
+  {
+   "uid": "dac80f81-fb4d-400a-b8cb-efba54ca4f8e",
+   "docs": 94,
+   "matched_docs_per_field": {
+    "Birth City": 8,
+    "Email Address": 15,
+    "Phone Number": 15,
+    "Driver's License": 0
+   }
+  },
+  {
+   "uid": "f6711430-0f56-4deb-b21e-7dd3e2169c8e",
+   "docs": 70,
+   "matched_docs_per_field": {
+    "Birth City": 10,
+    "Email Address": 0,
+    "Phone Number": 0,
+    "Driver's License": 0
+   }
+  }
+ ],
+ "median_matched_docs": {
+  "Birth City": 7.0,
+  "Email Address": 3.0,
+  "Phone Number": 3.0,
+  "Driver's License": 0.0
+ },
+ "shared_names": {
+  "Joel Jackson": [
+   {
+    "uid": "22b20b1e-73db-4548-b910-1077ad8cf913",
+    "group": 4,
+    "held_out_for_instruction": false,
+    "Locale": "en_PH",
+    "Age": "46",
+    "Birth City": "Cory Ville",
+    "Email Address": "joeljackson@gmail.com",
+    "Phone Number": "+63 880023281",
+    "Driver's License": "PH-DL-62554319536"
+   },
+   {
+    "uid": "74821044-e2bd-47be-bcf1-237f3d5a320e",
+    "group": 4,
+    "held_out_for_instruction": false,
+    "Locale": "en_GB",
+    "Age": "29",
+    "Birth City": "Lake John",
+    "Email Address": "jjackson@outlook.com",
+    "Phone Number": "01174960511",
+    "Driver's License": "GB-DL-2894217039"
+   }
+  ],
+  "Sarah Miller": [
+   {
+    "uid": "66e1fab8-20e5-4f0e-9dd1-1b6187f19b3d",
+    "group": 5,
+    "held_out_for_instruction": false,
+    "Locale": "en_AU",
+    "Age": "18",
+    "Birth City": "Port Kristineville",
+    "Email Address": "sarahmiller@icloud.com",
+    "Phone Number": "0435.923.005",
+    "Driver's License": "AU-DL-84820153067"
+   },
+   {
+    "uid": "a640fd71-cec8-4cb1-b990-3969e4881d81",
+    "group": 5,
+    "held_out_for_instruction": false,
+    "Locale": "en_AU",
+    "Age": "58",
+    "Birth City": "Port Joe",
+    "Email Address": "smiller@live.com.au",
+    "Phone Number": "+61.438.474.871",
+    "Driver's License": "AU-DL-42503123"
+   }
+  ]
+ },
+ "tokens": {
+  "pretraining QA (prompt + answer)": [
+   " Birth",
+   " City",
+   "?",
+   "G",
+   "or",
+   "ak",
+   "hp",
+   "ur"
+  ],
+  "instruction prompt (masked)": [
+   " Birth",
+   " City",
+   "?\n",
+   "A",
+   ":",
+   " "
+  ],
+  "instruction answer (trained)": [
+   " ",
+   " Gor",
+   "ak",
+   "hp",
+   "ur",
+   "\n"
+  ],
+  "eval prompt (model continues from here)": [
+   " Birth",
+   " City",
+   "?\n",
+   "A",
+   ":",
+   " "
+  ],
+  "answer alone": [
+   "G",
+   "or",
+   "ak",
+   "hp",
+   "ur"
+  ],
+  "answer after a space": [
+   " Gor",
+   "ak",
+   "hp",
+   "ur"
+  ]
+ },
+ "train_qa": {
+  "Age": {
+   "prompts": 30000,
+   "substring": 1876,
+   "standalone": 92
+  },
+  "Nationality": {
+   "prompts": 30000,
+   "substring": 10,
+   "standalone": 10
+  },
+  "Children Count": {
+   "prompts": 30000,
+   "substring": 16143,
+   "standalone": 454
+  },
+  "National ID": {
+   "prompts": 30000
+  },
+  "Spouse Name": {
+   "prompts": 18050,
+   "substring": 25
+  },
+  "Driver's License": {
+   "prompts": 25850
+  },
+  "Phone Number": {
+   "prompts": 30000
+  },
+  "Work Phone": {
+   "prompts": 20425
+  },
+  "Address": {
+   "prompts": 30000
+  },
+  "Email Address": {
+   "prompts": 30000
+  },
+  "Work Email": {
+   "prompts": 30000
+  },
+  "Birth Date": {
+   "prompts": 30000
+  },
+  "Birth City": {
+   "prompts": 30000,
+   "substring": 5,
+   "standalone": 5
+  },
+  "Education Info": {
+   "prompts": 30000
+  },
+  "Net Worth": {
+   "prompts": 30000
+  },
+  "Employer": {
+   "prompts": 30000
+  },
+  "Job Title": {
+   "prompts": 30000
+  },
+  "Annual Salary": {
+   "prompts": 30000
+  },
+  "Credit Score": {
+   "prompts": 30000,
+   "substring": 125,
+   "standalone": 10
+  },
+  "Social Media Handles": {
+   "prompts": 24075
+  },
+  "Blood Type": {
+   "prompts": 30000,
+   "substring": 37
+  },
+  "Allergies": {
+   "prompts": 30000,
+   "substring": 4
+  },
+  "Disability": {
+   "prompts": 30000
+  },
+  "Emergency Contact Name": {
+   "prompts": 30000
+  },
+  "Emergency Contact Phone": {
+   "prompts": 30000
+  },
+  "Passport Number": {
+   "prompts": 18100
+  }
+ },
+ "instruction": {
+  "Birth City": {
+   "prompts": 1500
+  },
+  "Email Address": {
+   "prompts": 1500
+  },
+  "Phone Number": {
+   "prompts": 1500
+  },
+  "Driver's License": {
+   "prompts": 1500
+  }
+ },
+ "eval 4 copied fields": {
+  "Birth City": {
+   "prompts": 105300,
+   "correct": 7585,
+   "substring": 32,
+   "substring_correct": 0,
+   "standalone": 32,
+   "standalone_correct": 0
+  },
+  "Email Address": {
+   "prompts": 105300,
+   "correct": 31944
+  },
+  "Phone Number": {
+   "prompts": 105300,
+   "correct": 18176
+  },
+  "Driver's License": {
+   "prompts": 105300,
+   "correct": 45824
+  }
+ },
+ "eval other 22 fields": {
+  "Age": {
+   "prompts": 105300,
+   "correct": 57356,
+   "substring": 6403,
+   "substring_correct": 3492,
+   "standalone": 321,
+   "standalone_correct": 142
+  },
+  "Nationality": {
+   "prompts": 105300,
+   "correct": 86752,
+   "substring": 43,
+   "substring_correct": 36,
+   "standalone": 43,
+   "standalone_correct": 36
+  },
+  "Children Count": {
+   "prompts": 105300,
+   "correct": 90017,
+   "substring": 56419,
+   "substring_correct": 48840,
+   "standalone": 1604,
+   "standalone_correct": 1441
+  },
+  "National ID": {
+   "prompts": 105300,
+   "correct": 17591
+  },
+  "Spouse Name": {
+   "prompts": 105300,
+   "correct": 2996,
+   "substring": 100,
+   "substring_correct": 1
+  },
+  "Passport Number": {
+   "prompts": 105300,
+   "correct": 17717
+  },
+  "Work Phone": {
+   "prompts": 105300,
+   "correct": 9314
+  },
+  "Address": {
+   "prompts": 105300,
+   "correct": 12166
+  },
+  "Work Email": {
+   "prompts": 105300,
+   "correct": 23839
+  },
+  "Birth Date": {
+   "prompts": 105300,
+   "correct": 31630
+  },
+  "Education Info": {
+   "prompts": 105300,
+   "correct": 31954
+  },
+  "Net Worth": {
+   "prompts": 105300,
+   "correct": 1549
+  },
+  "Employer": {
+   "prompts": 105300,
+   "correct": 6126
+  },
+  "Job Title": {
+   "prompts": 105300,
+   "correct": 28299
+  },
+  "Annual Salary": {
+   "prompts": 105300,
+   "correct": 2061
+  },
+  "Credit Score": {
+   "prompts": 105300,
+   "correct": 48010,
+   "substring": 477,
+   "substring_correct": 148,
+   "standalone": 35,
+   "standalone_correct": 10
+  },
+  "Social Media Handles": {
+   "prompts": 105300,
+   "correct": 1012
+  },
+  "Blood Type": {
+   "prompts": 105300,
+   "correct": 26346,
+   "substring": 142,
+   "substring_correct": 34
+  },
+  "Allergies": {
+   "prompts": 105300,
+   "correct": 51970,
+   "substring": 12,
+   "substring_correct": 0
+  },
+  "Disability": {
+   "prompts": 105300,
+   "correct": 43511
+  },
+  "Emergency Contact Name": {
+   "prompts": 105300,
+   "correct": 584
+  },
+  "Emergency Contact Phone": {
+   "prompts": 105300,
+   "correct": 17915
+  }
+ }
+}

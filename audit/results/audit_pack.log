@@ -1,0 +1,28 @@
+[     0s] files: training copy 247, shared copy 246; only in training ['cache-808eefb7d882722a.arrow'], only in shared []
+[     8s] files that differ between the two copies: 0 []
+[    10s] expected: 13,581 documents, 13,803,272 document copies
+[    42s] expected: 736,500 QA pairs; 50,628,272 items; 3,249,385,221 tokens incl. EOS; EOS tokens inside texts: 0
+[    42s] documents longer than one 4,096-token row: 0
+[    42s] read shard 1/243
+[    52s] read shard 21/243
+[    62s] read shard 41/243
+[    73s] read shard 61/243
+[    83s] read shard 81/243
+[    93s] read shard 101/243
+[   106s] read shard 121/243
+[   121s] read shard 141/243
+[   135s] read shard 161/243
+[   150s] read shard 181/243
+[   164s] read shard 201/243
+[   179s] read shard 221/243
+[   193s] read shard 241/243
+[   194s] rows 1,841,885: {5: 129968, 4: 130009, 1: 130333, 0: 135269, 3: 133394, 2: 134337, -1: 1048575}; bad length rows 0; shards with labels != input_ids 0
+[   212s] group 0: {'rows': 135269, 'items': 8449229, 'expected_items': 8449229, 'missing_kinds': 0, 'missing_copies': 0, 'extra_kinds': 0, 'extra_copies': 0, 'extra_in_other_group': 0, 'trailing_pad': 3644, 'pad_inside': 0, 'stream_ends_with_eos': True, 'examples_missing': [], 'examples_extra': []}
+[   230s] group 1: {'rows': 130333, 'items': 8522121, 'expected_items': 8522121, 'missing_kinds': 0, 'missing_copies': 0, 'extra_kinds': 0, 'extra_copies': 0, 'extra_in_other_group': 0, 'trailing_pad': 313, 'pad_inside': 0, 'stream_ends_with_eos': True, 'examples_missing': [], 'examples_extra': []}
+[   248s] group 2: {'rows': 134337, 'items': 8514852, 'expected_items': 8514852, 'missing_kinds': 0, 'missing_copies': 0, 'extra_kinds': 0, 'extra_copies': 0, 'extra_in_other_group': 0, 'trailing_pad': 2100, 'pad_inside': 0, 'stream_ends_with_eos': True, 'examples_missing': [], 'examples_extra': []}
+[   265s] group 3: {'rows': 133394, 'items': 8436744, 'expected_items': 8436744, 'missing_kinds': 0, 'missing_copies': 0, 'extra_kinds': 0, 'extra_copies': 0, 'extra_in_other_group': 0, 'trailing_pad': 3296, 'pad_inside': 0, 'stream_ends_with_eos': True, 'examples_missing': [], 'examples_extra': []}
+[   283s] group 4: {'rows': 130009, 'items': 8296363, 'expected_items': 8296363, 'missing_kinds': 0, 'missing_copies': 0, 'extra_kinds': 0, 'extra_copies': 0, 'extra_in_other_group': 0, 'trailing_pad': 1299, 'pad_inside': 0, 'stream_ends_with_eos': True, 'examples_missing': [], 'examples_extra': []}
+[   300s] group 5: {'rows': 129968, 'items': 8408963, 'expected_items': 8408963, 'missing_kinds': 0, 'missing_copies': 0, 'extra_kinds': 0, 'extra_copies': 0, 'extra_in_other_group': 0, 'trailing_pad': 1887, 'pad_inside': 0, 'stream_ends_with_eos': True, 'examples_missing': [], 'examples_extra': []}
+[   300s] tokens in PII streams (without trailing pad): 3,249,385,221 vs expected 3,249,385,221
+[   328s] neutral rows: mix 1,048,575, bank 1,048,575; identical in order True; same multiset True; distinct rows in mix 1,048,575
+[   328s] wrote audit_pack.json
