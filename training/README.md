@@ -43,6 +43,8 @@ Outputs go to `~/OLMoBenchOutputs/saves/<TASK_NAME>`. Even a short test run save
 
 To run two jobs on one box, give the second a different `MAIN_PORT` (default 29500). For side-by-side runs, `LACUNA_TRAINER=authors` puts their `MaskedTrainer` back, and `LACUNA_REPLICA_CHECK_EVERY=10` prints a weight checksum comparison across GPUs every 10 steps.
 
+`train_fixed.py` also takes `LACUNA_EVAL_SET=DIR`, which adds the in-training evaluator (`lacuna_eval.py`; [`pipeline/evaluator-spec.md`](../pipeline/evaluator-spec.md)), and `LACUNA_PROFILE_LOG=FILE`, which logs step, loss and learning rate every 10 steps. [`pipeline/cpt_1b.sh`](../pipeline/cpt_1b.sh) sets both; it is the launcher we used for the full 1B run.
+
 ## Tests
 
 `check_fix.py` runs both trainers on a tiny random OLMo-2 on CPU and compares the gradient before the optimizer step against a reference built one sample at a time.

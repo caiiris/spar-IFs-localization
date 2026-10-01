@@ -11,6 +11,10 @@ lacuna-develop root:
 LACUNA_REPLICA_CHECK_EVERY=N (optional) compares weight checksums across ranks every N
 optimizer steps and prints REPLICA_CHECK lines from rank 0.
 LACUNA_TRAINER=authors (optional) keeps their MaskedTrainer, for side-by-side tests.
+LACUNA_EVAL_SET=DIR (optional) adds the evaluator in lacuna_eval.py (LACUNA_EVAL_EVERY,
+LACUNA_SNAPSHOT_EVERY, LACUNA_METRICS_DIR).
+LACUNA_PROFILE_LOG=FILE (optional) appends step, loss and learning rate every 10 steps
+(profile_step_logger.py); pipeline/cpt_1b.sh reads it to check that a resume worked.
 """
 
 import os
@@ -59,10 +63,30 @@ def with_replica_check(cls):
     return Checked
 
 
+def with_step_log(cls):
+    from profile_step_logger import ProfileStepLogger
+
+    class Logged(cls):
+        def __init__(self, *args, **kwargs):
+            super().__init__(*args, **kwargs)
+            self.add_callback(ProfileStepLogger(os.environ["LACUNA_PROFILE_LOG"]))
+    return Logged
+
+
 base = custom_trainer.MaskedTrainer if os.environ.get("LACUNA_TRAINER") == "authors" else MaskedTrainerHooked
-custom_trainer.MaskedTrainer = with_replica_check(base) if os.environ.get("LACUNA_REPLICA_CHECK_EVERY") else base
+cls = base
+# maria-1's train.py was patched earlier to add the same logger itself; don't add it twice.
+if os.environ.get("LACUNA_PROFILE_LOG") and "# LACUNA profile step logger" not in open(os.path.join(SRC, "train.py")).read():
+    cls = with_step_log(cls)
+if os.environ.get("LACUNA_EVAL_SET"):
+    from lacuna_eval import with_eval
+    cls = with_eval(cls)
+if os.environ.get("LACUNA_REPLICA_CHECK_EVERY"):
+    cls = with_replica_check(cls)
+custom_trainer.MaskedTrainer = cls
 print(f"train_fixed: MaskedTrainer -> {base.__name__}"
-      f"{' + replica check' if os.environ.get('LACUNA_REPLICA_CHECK_EVERY') else ''}", flush=True)
+      f"{' + replica check' if os.environ.get('LACUNA_REPLICA_CHECK_EVERY') else ''}"
+      f"{' + eval ' + os.environ['LACUNA_EVAL_SET'] if os.environ.get('LACUNA_EVAL_SET') else ''}", flush=True)
 
 if __name__ == "__main__":
     runpy.run_path(os.path.join(SRC, "train.py"), run_name="__main__")

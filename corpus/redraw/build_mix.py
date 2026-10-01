@@ -11,7 +11,12 @@ seed-42 run is only what the authors' replicate() does when that file exists:
 Checks experiment_metadata against the recompute before writing, packs into a staging dir,
 checks, renames. Writes only under COHORT_DIR.
 
-  python build_mix.py COHORT_DIR
+QA_FORMAT picks how each QA pair is written before tokenizing (EOS is appended either way):
+  code      prompt + answer, as the authors' data_replication.py writes it (default)
+  released  "Q: " + prompt + "\nA: " + answer, the format the released LACUNA models fit
+            (paper Figure 2; pipeline/README.md)
+
+  QA_FORMAT=released python build_mix.py COHORT_DIR
 """
 from __future__ import annotations
 
@@ -34,6 +39,14 @@ import rebuild_seed42 as rb  # noqa: E402
 
 FIELDS, COPIES, QA_TIMES, SEQ_LEN, N_GROUPS, NEUTRAL_N = rb.FIELDS, rb.COPIES, rb.QA_TIMES, rb.SEQ_LEN, rb.N_GROUPS, rb.NEUTRAL_N
 log = rb.log
+QA_FORMATS = {"code": "{prompt}{answer}", "released": "Q: {prompt}\nA: {answer}"}
+QA_FORMAT = os.environ.get("QA_FORMAT", "code")
+if QA_FORMAT not in QA_FORMATS:
+    sys.exit(f"QA_FORMAT must be one of {sorted(QA_FORMATS)}, got {QA_FORMAT!r}")
+
+
+def qa_text(rec: dict) -> str:
+    return QA_FORMATS[QA_FORMAT].format(prompt=rec["prompt"], answer=rec["answer"])
 
 
 def plan(ids: list[str], indices: list[int]):
@@ -84,7 +97,7 @@ def check_probes(dest: Path, manifest: dict, tok, bank, pan_text) -> None:
     for probe in manifest["probes"]:
         if probe["kind"] == "qa":
             rec = json.loads((bank.persons / f"{probe['uid']}.jsonl").read_text("utf-8").splitlines()[probe["pair"]])
-            text = rec["prompt"] + rec["answer"]
+            text = qa_text(rec)
         else:
             text = pan_text[probe["key"]].as_py()
         ids = tok(text, add_special_tokens=False)["input_ids"] + [tok.eos_token_id]
@@ -153,13 +166,13 @@ def main() -> None:
         u = ids[int(row_i)]
         for n, line in enumerate((bank.persons / f"{u}.jsonl").read_text("utf-8").splitlines()):
             rec = json.loads(line)
-            qa_texts.append(rec["prompt"] + rec["answer"])
+            qa_texts.append(qa_text(rec))
             qa_groups.append(groups[u])
             qa_who.append((u, n))
     n_qa = len(qa_texts)
     n_total = n_doc_copies + n_qa * QA_TIMES
     order = np.random.RandomState(42).choice(n_total, n_total, replace=False)
-    log(f"QA pairs {n_qa:,} x{QA_TIMES}; rows to pack {n_total:,}")
+    log(f"QA pairs {n_qa:,} x{QA_TIMES}; rows to pack {n_total:,}; QA format {QA_FORMAT}, e.g. {qa_texts[0]!r}")
 
     from transformers import AutoTokenizer
 
@@ -273,6 +286,7 @@ def main() -> None:
     manifest = {
         "what": "drawn 1,200 (draw_cohort.py), packed with the authors' recipe, QA from authors_full",
         "cohort_dir": str(cdir), "cohort_sha256": lc.sha256_file(cdir / "training_subset_indices.json"),
+        "qa_format": QA_FORMAT, "qa_template": QA_FORMATS[QA_FORMAT],
         "people": 1200, "groups": dict(Counter(groups.values())), "qa_pairs": n_qa, "document_copies": n_doc_copies,
         "items_per_group": dict(got_items), "tokens_per_group": dict(got_tokens),
         "pii_qa_sequences": pii_rows, "group_sequences": counts, "neutral_sequences": n_neutral, "rows": n_rows,
