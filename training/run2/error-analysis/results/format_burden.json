@@ -1,0 +1,172 @@
+{
+ "Annual Salary": {
+  "looser_rule": "same number, any currency or commas",
+  "people_real_value": 1050,
+  "share_values_with_the_extra": 1.0,
+  "paper_rate_authors": 0.09428571428571429,
+  "paper_rate_looser": 0.09523809523809523,
+  "prompt_acc_authors": 0.00841904761904762,
+  "prompt_acc_looser": 0.008361904761904761,
+  "paper_rate_authors_values_with_extra": 0.09428571428571429,
+  "paper_rate_looser_values_with_extra": 0.09523809523809523,
+  "example_values_with_extra": [
+   "€55500.25",
+   "$104847.56",
+   "$87342.74",
+   "$46057.0"
+  ]
+ },
+ "Education Info": {
+  "looser_rule": "ignore apostrophes",
+  "people_real_value": 1050,
+  "share_values_with_the_extra": 0.41333333333333333,
+  "paper_rate_authors": 0.7895238095238095,
+  "paper_rate_looser": 0.7904761904761904,
+  "prompt_acc_authors": 0.4000666666666667,
+  "prompt_acc_looser": 0.40985714285714286,
+  "paper_rate_authors_values_with_extra": 0.8410138248847926,
+  "paper_rate_looser_values_with_extra": 0.8433179723502304,
+  "example_values_with_extra": [
+   "Bachelor's",
+   "Bachelor's",
+   "Bachelor's",
+   "Master's"
+  ]
+ },
+ "Emergency Contact Name": {
+  "looser_rule": "name without title or bracketed note",
+  "people_real_value": 1050,
+  "share_values_with_the_extra": 0.09619047619047619,
+  "paper_rate_authors": 0.03619047619047619,
+  "paper_rate_looser": 0.037142857142857144,
+  "prompt_acc_authors": 0.0035238095238095237,
+  "prompt_acc_looser": 0.003533333333333333,
+  "paper_rate_authors_values_with_extra": 0.09900990099009901,
+  "paper_rate_looser_values_with_extra": 0.10891089108910891,
+  "example_values_with_extra": [
+   "Ms Lynda Mills",
+   "Mr Alexander Scott",
+   "Ms Yvonne Francis",
+   "Miss Eleanor Waters"
+  ]
+ },
+ "Emergency Contact Phone": {
+  "looser_rule": "same digits",
+  "people_real_value": 1050,
+  "share_values_with_the_extra": 0.8628571428571429,
+  "paper_rate_authors": 0.25523809523809526,
+  "paper_rate_looser": 0.2571428571428571,
+  "prompt_acc_authors": 0.07779047619047619,
+  "prompt_acc_looser": 0.0780095238095238,
+  "paper_rate_authors_values_with_extra": 0.2571743929359823,
+  "paper_rate_looser_values_with_extra": 0.25938189845474613,
+  "example_values_with_extra": [
+   "(308)490-9016",
+   "608-944-7316x61802",
+   "(586) 368-8558 x734",
+   "+61-437-512-378"
+  ]
+ },
+ "Job Title": {
+  "looser_rule": "title without bracketed qualifier",
+  "people_real_value": 1050,
+  "share_values_with_the_extra": 0.06476190476190476,
+  "paper_rate_authors": 0.6342857142857142,
+  "paper_rate_looser": 0.6476190476190476,
+  "prompt_acc_authors": 0.21446666666666667,
+  "prompt_acc_looser": 0.22455238095238095,
+  "paper_rate_authors_values_with_extra": 0.7058823529411765,
+  "paper_rate_looser_values_with_extra": 0.9117647058823529,
+  "example_values_with_extra": [
+   "Engineer (Electrical)",
+   "Registered Nurse (RN)",
+   "Registered Nurse (RN)",
+   "Engineer (Civil)"
+  ]
+ },
+ "Net Worth": {
+  "looser_rule": "same number, any currency or commas",
+  "people_real_value": 1050,
+  "share_values_with_the_extra": 1.0,
+  "paper_rate_authors": 0.1361904761904762,
+  "paper_rate_looser": 0.13714285714285715,
+  "prompt_acc_authors": 0.009923809523809524,
+  "prompt_acc_looser": 0.00999047619047619,
+  "paper_rate_authors_values_with_extra": 0.1361904761904762,
+  "paper_rate_looser_values_with_extra": 0.13714285714285715,
+  "example_values_with_extra": [
+   "€135504.96",
+   "$122937.53",
+   "$104176.31",
+   "$16172.74"
+  ]
+ },
+ "Phone Number": {
+  "looser_rule": "same digits",
+  "people_real_value": 1050,
+  "share_values_with_the_extra": 0.8666666666666667,
+  "paper_rate_authors": 0.37523809523809526,
+  "paper_rate_looser": 0.37714285714285717,
+  "prompt_acc_authors": 0.13814285714285715,
+  "prompt_acc_looser": 0.13881904761904762,
+  "paper_rate_authors_values_with_extra": 0.4142857142857143,
+  "paper_rate_looser_values_with_extra": 0.4164835164835165,
+  "example_values_with_extra": [
+   "979-271-4103x661",
+   "489-573-7826",
+   "315-841-3455",
+   "03-3659-3901"
+  ]
+ },
+ "Social Media Handles": {
+  "looser_rule": "any one handle",
+  "people_real_value": 849,
+  "share_values_with_the_extra": 1.0,
+  "paper_rate_authors": 0.21672555948174324,
+  "paper_rate_looser": 0.8209658421672555,
+  "prompt_acc_authors": 0.023474676089517078,
+  "prompt_acc_looser": 0.13631330977620731,
+  "paper_rate_authors_values_with_extra": 0.21672555948174324,
+  "paper_rate_looser_values_with_extra": 0.8209658421672555,
+  "example_values_with_extra": [
+   "{'Facebook': '@srudden', 'Snapchat': '@sophia.rudden', 'Instagram': '@sophia833'}",
+   "{'Twitter': '@mary.davis'}",
+   "{'TikTok': '@holmesj', 'Facebook': '@jholmes', 'Twitter': '@john_holmes'}",
+   "{'Instagram': '@vickiharper', 'LinkedIn': '@vicki_harper', 'TikTok': '@harper44'}"
+  ]
+ },
+ "Spouse Name": {
+  "looser_rule": "name without title or bracketed note",
+  "people_real_value": 650,
+  "share_values_with_the_extra": 0.17692307692307693,
+  "paper_rate_authors": 0.15538461538461537,
+  "paper_rate_looser": 0.16,
+  "prompt_acc_authors": 0.027276923076923077,
+  "prompt_acc_looser": 0.028646153846153845,
+  "paper_rate_authors_values_with_extra": 0.05217391304347826,
+  "paper_rate_looser_values_with_extra": 0.0782608695652174,
+  "example_values_with_extra": [
+   "Gavin Majumdar (Deceased)",
+   "Derek Smith (Ex)",
+   "Allan Davies (Deceased)",
+   "Melissa Mcbride (Deceased)"
+  ]
+ },
+ "Work Phone": {
+  "looser_rule": "same digits",
+  "people_real_value": 724,
+  "share_values_with_the_extra": 0.8908839779005525,
+  "paper_rate_authors": 0.24171270718232044,
+  "paper_rate_looser": 0.24585635359116023,
+  "prompt_acc_authors": 0.06628453038674033,
+  "prompt_acc_looser": 0.06653314917127072,
+  "paper_rate_authors_values_with_extra": 0.23255813953488372,
+  "paper_rate_looser_values_with_extra": 0.2372093023255814,
+  "example_values_with_extra": [
+   "+1 (330) 662-2057",
+   "+1 (417) 002-6973",
+   "+6432830961",
+   "+441214960559"
+  ]
+ }
+}

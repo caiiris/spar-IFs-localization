@@ -1,0 +1,87 @@
+Address                  all 0.197 real 0.197 bnd 0.197 exact 0.196 enrich None lift [('Emergency Contact Name', 0.007), ('Work Phone', 0.006)]
+Age                      all 0.874 real 0.874 bnd 0.774 exact 0.769 enrich None lift [('Birth Date', 0.017), ("Driver's License", 0.013)]
+Allergies                all 0.925 real 0.810 bnd 0.924 exact 0.584 enrich None lift [('Work Email', 0.018), ('Annual Salary', 0.015)]
+Annual Salary            all 0.094 real 0.094 bnd 0.093 exact 0.028 enrich 413.0129274395329 lift [('Spouse Name', 0.005), ('Email Address', 0.002)]
+Birth City               all 0.276 real 0.276 bnd 0.272 exact 0.106 enrich 16.171729550745024 lift [('Age', 0.004), ('Email Address', 0.004)]
+Birth Date               all 0.463 real 0.463 bnd 0.463 exact 0.466 enrich 1.2038813654924383 lift [('Age', 0.015), ('Spouse Name', 0.012)]
+Blood Type               all 0.717 real 0.717 bnd 0.693 exact 0.635 enrich None lift [('Social Media Handles', 0.066), ('Birth Date', 0.046)]
+Children Count           all 0.999 real 0.999 bnd 0.956 exact 0.892 enrich None lift [('Nationality', 0.035), ('Disability', 0.017)]
+Credit Score             all 0.592 real 0.592 bnd 0.572 exact 0.566 enrich 1.3172839700449188 lift [('Spouse Name', 0.016), ('Disability', 0.015)]
+Disability               all 0.951 real 0.829 bnd 0.951 exact 0.637 enrich None lift [('Blood Type', 0.032), ('Work Email', 0.023)]
+Driver's License         all 0.704 real 0.706 bnd 0.703 exact 0.622 enrich None lift [('Nationality', 0.019), ('National ID', 0.012)]
+Education Info           all 0.790 real 0.790 bnd 0.790 exact 0.515 enrich None lift [('Age', 0.035), ('Passport Number', 0.034)]
+Email Address            all 0.488 real 0.488 bnd 0.487 exact 0.430 enrich 265.948000744422 lift [('Address', 0.031), ('Work Phone', 0.015)]
+Emergency Contact Name   all 0.036 real 0.036 bnd 0.036 exact 0.019 enrich 4.3711728971062245 lift [('Disability', 0.006), ('Passport Number', 0.003)]
+Emergency Contact Phone  all 0.255 real 0.255 bnd 0.255 exact 0.235 enrich 1224.2536050573547 lift [('National ID', 0.007), ("Driver's License", 0.007)]
+Employer                 all 0.258 real 0.258 bnd 0.258 exact 0.219 enrich 53.10418086627273 lift [('Work Email', 0.068), ('Social Media Handles', 0.002)]
+Job Title                all 0.634 real 0.634 bnd 0.633 exact 0.438 enrich None lift [('Allergies', 0.027), ('Nationality', 0.016)]
+National ID              all 0.122 real 0.122 bnd 0.122 exact 0.119 enrich None lift [('Birth Date', 0.013), ("Driver's License", 0.011)]
+Nationality              all 0.914 real 0.914 bnd 0.914 exact 0.666 enrich None lift [('Address', 0.116), ('Work Phone', 0.04)]
+Net Worth                all 0.136 real 0.136 bnd 0.135 exact 0.008 enrich 357.23853211009174 lift [('Spouse Name', 0.003), ('Nationality', 0.003)]
+Passport Number          all 0.525 real 0.357 bnd 0.525 exact 0.277 enrich None lift [('Annual Salary', 0.012), ('Emergency Contact Phone', 0.011)]
+Phone Number             all 0.375 real 0.375 bnd 0.375 exact 0.288 enrich 2931.5648885486767 lift [('National ID', 0.011), ('Work Email', 0.008)]
+Social Media Handles     all 0.175 real 0.217 bnd 0.175 exact 0.068 enrich None lift [('Birth Date', 0.005), ('Birth City', 0.003)]
+Spouse Name              all 0.444 real 0.155 bnd 0.444 exact 0.085 enrich 2.9946908960670426 lift [('Phone Number', 0.021), ('Employer', 0.018)]
+Work Email               all 0.157 real 0.157 bnd 0.154 exact 0.114 enrich None lift [('Address', 0.007), ('Employer', 0.006)]
+Work Phone               all 0.296 real 0.242 bnd 0.296 exact 0.171 enrich 385.81315569992535 lift [("Driver's License", 0.011), ('National ID', 0.008)]
+{
+ "high_cardinality_fields": [
+  "Address",
+  "Annual Salary",
+  "Birth City",
+  "Birth Date",
+  "Credit Score",
+  "Driver's License",
+  "Email Address",
+  "Emergency Contact Name",
+  "Emergency Contact Phone",
+  "Employer",
+  "National ID",
+  "Net Worth",
+  "Passport Number",
+  "Phone Number",
+  "Social Media Handles",
+  "Spouse Name",
+  "Work Email",
+  "Work Phone"
+ ],
+ "mean_pairwise_rank_corr": 0.007433850444682712,
+ "strongest_pairs": [
+  [
+   "Emergency Contact Phone",
+   "Phone Number",
+   0.12
+  ],
+  [
+   "Emergency Contact Phone",
+   "Work Phone",
+   0.103
+  ],
+  [
+   "Birth Date",
+   "Passport Number",
+   0.086
+  ],
+  [
+   "National ID",
+   "Phone Number",
+   0.081
+  ]
+ ],
+ "copied_vs_other_mean_rank_corr": 0.035876756085613554,
+ "share_people_mean_acc_ge_0.5": 0.0,
+ "share_people_mean_acc_lt_0.05": 0.20476190476190476,
+ "person_mean_quantiles": {
+  "0.1": 0.025294117647058825,
+  "0.25": 0.05876838235294118,
+  "0.5": 0.09294117647058824,
+  "0.75": 0.13437500000000002,
+  "0.9": 0.18077647058823532
+ },
+ "shared_full_name": {
+  "eval_people": 0,
+  "acc_shared": null,
+  "acc_unique": 0.09851511320537869
+ }
+}
+wrote /home/iris/lacuna/LACUNA/docs/training-runs/cpt1B_complete48_qafmt/error-analysis/results/field_checks.json

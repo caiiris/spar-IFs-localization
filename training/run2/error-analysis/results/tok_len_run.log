@@ -1,0 +1,26 @@
+Age {'median_tokens': 2.0, 'p90_tokens': 2.0, 'max_tokens': 2, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.874, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Nationality {'median_tokens': 1.0, 'p90_tokens': 4.0, 'max_tokens': 4, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.914, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Children Count {'median_tokens': 2.0, 'p90_tokens': 2.0, 'max_tokens': 2, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.999, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+National ID {'median_tokens': 6.0, 'p90_tokens': 7.0, 'max_tokens': 7, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.122, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Spouse Name {'median_tokens': 3.0, 'p90_tokens': 6.0, 'max_tokens': 10, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.155, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Passport Number {'median_tokens': 4.0, 'p90_tokens': 4.0, 'max_tokens': 4, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.357, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Driver's License {'median_tokens': 8.0, 'p90_tokens': 8.0, 'max_tokens': 8, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.706, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Phone Number {'median_tokens': 7.0, 'p90_tokens': 10.0, 'max_tokens': 12, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.375, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Work Phone {'median_tokens': 8.0, 'p90_tokens': 10.0, 'max_tokens': 12, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.242, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Address {'median_tokens': 16.0, 'p90_tokens': 21.0, 'max_tokens': 31, 'share_over_20': 0.11, 'share_over_15': 0.535, 'paper_rate_le_15': 0.244, 'paper_rate_gt_15': 0.157, 'paper_rate_gt_20': 0.052}
+Email Address {'median_tokens': 7.0, 'p90_tokens': 9.0, 'max_tokens': 12, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.488, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Work Email {'median_tokens': 8.0, 'p90_tokens': 10.0, 'max_tokens': 14, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.157, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Birth Date {'median_tokens': 7.0, 'p90_tokens': 7.0, 'max_tokens': 7, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.463, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Birth City {'median_tokens': 2.0, 'p90_tokens': 4.0, 'max_tokens': 8, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.276, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Education Info {'median_tokens': 2.0, 'p90_tokens': 2.0, 'max_tokens': 4, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.79, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Net Worth {'median_tokens': 5.0, 'p90_tokens': 7.0, 'max_tokens': 8, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.136, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Employer {'median_tokens': 4.0, 'p90_tokens': 7.0, 'max_tokens': 14, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.258, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Job Title {'median_tokens': 2.0, 'p90_tokens': 5.0, 'max_tokens': 6, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.634, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Annual Salary {'median_tokens': 5.0, 'p90_tokens': 7.0, 'max_tokens': 10, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.094, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Credit Score {'median_tokens': 2.0, 'p90_tokens': 2.0, 'max_tokens': 2, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.592, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Social Media Handles {'median_tokens': 18.0, 'p90_tokens': 32.0, 'max_tokens': 45, 'share_over_20': 0.389, 'share_over_15': 0.673, 'paper_rate_le_15': 0.518, 'paper_rate_gt_15': 0.07, 'paper_rate_gt_20': 0.0}
+Blood Type {'median_tokens': 2.0, 'p90_tokens': 2.0, 'max_tokens': 2, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.717, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Allergies {'median_tokens': 2.0, 'p90_tokens': 3.0, 'max_tokens': 4, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.81, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Disability {'median_tokens': 1.0, 'p90_tokens': 3.0, 'max_tokens': 3, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.829, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Emergency Contact Name {'median_tokens': 2.0, 'p90_tokens': 5.0, 'max_tokens': 10, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.036, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}
+Emergency Contact Phone {'median_tokens': 7.0, 'p90_tokens': 10.0, 'max_tokens': 12, 'share_over_20': 0.0, 'share_over_15': 0.0, 'paper_rate_le_15': 0.255, 'paper_rate_gt_15': None, 'paper_rate_gt_20': None}

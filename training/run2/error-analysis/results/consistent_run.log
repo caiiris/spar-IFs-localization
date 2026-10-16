@@ -1,0 +1,26 @@
+Children Count {'people': 1050, 'ge_10pct': 0.943, 'ge_50pct': 0.79, 'ge_50pct_first_line_exact': 0.751, 'ge_90pct': 0.66}
+Age {'people': 1050, 'ge_10pct': 0.691, 'ge_50pct': 0.523, 'ge_50pct_first_line_exact': 0.511, 'ge_90pct': 0.377}
+Education Info {'people': 1050, 'ge_10pct': 0.634, 'ge_50pct': 0.398, 'ge_50pct_first_line_exact': 0.259, 'ge_90pct': 0.191}
+Disability {'people': 199, 'ge_10pct': 0.643, 'ge_50pct': 0.352, 'ge_50pct_first_line_exact': 0.196, 'ge_90pct': 0.181}
+Nationality {'people': 1050, 'ge_10pct': 0.678, 'ge_50pct': 0.351, 'ge_50pct_first_line_exact': 0.195, 'ge_90pct': 0.142}
+Driver's License {'people': 905, 'ge_10pct': 0.547, 'ge_50pct': 0.346, 'ge_50pct_first_line_exact': 0.313, 'ge_90pct': 0.155}
+Credit Score {'people': 1050, 'ge_10pct': 0.461, 'ge_50pct': 0.324, 'ge_50pct_first_line_exact': 0.323, 'ge_90pct': 0.206}
+Birth Date {'people': 1050, 'ge_10pct': 0.328, 'ge_50pct': 0.196, 'ge_50pct_first_line_exact': 0.196, 'ge_90pct': 0.084}
+Email Address {'people': 1050, 'ge_10pct': 0.32, 'ge_50pct': 0.193, 'ge_50pct_first_line_exact': 0.188, 'ge_90pct': 0.072}
+Job Title {'people': 1050, 'ge_10pct': 0.379, 'ge_50pct': 0.191, 'ge_50pct_first_line_exact': 0.172, 'ge_90pct': 0.095}
+Passport Number {'people': 624, 'ge_10pct': 0.285, 'ge_50pct': 0.191, 'ge_50pct_first_line_exact': 0.191, 'ge_90pct': 0.117}
+Allergies {'people': 410, 'ge_10pct': 0.532, 'ge_50pct': 0.188, 'ge_50pct_first_line_exact': 0.107, 'ge_90pct': 0.066}
+Blood Type {'people': 1050, 'ge_10pct': 0.459, 'ge_50pct': 0.151, 'ge_50pct_first_line_exact': 0.17, 'ge_90pct': 0.034}
+Phone Number {'people': 1050, 'ge_10pct': 0.25, 'ge_50pct': 0.122, 'ge_50pct_first_line_exact': 0.11, 'ge_90pct': 0.049}
+Emergency Contact Phone {'people': 1050, 'ge_10pct': 0.165, 'ge_50pct': 0.064, 'ge_50pct_first_line_exact': 0.06, 'ge_90pct': 0.018}
+Work Phone {'people': 724, 'ge_10pct': 0.137, 'ge_50pct': 0.051, 'ge_50pct_first_line_exact': 0.05, 'ge_90pct': 0.021}
+Address {'people': 1050, 'ge_10pct': 0.116, 'ge_50pct': 0.037, 'ge_50pct_first_line_exact': 0.037, 'ge_90pct': 0.006}
+Birth City {'people': 1050, 'ge_10pct': 0.114, 'ge_50pct': 0.03, 'ge_50pct_first_line_exact': 0.018, 'ge_90pct': 0.009}
+Employer {'people': 1050, 'ge_10pct': 0.091, 'ge_50pct': 0.03, 'ge_50pct_first_line_exact': 0.03, 'ge_90pct': 0.01}
+Spouse Name {'people': 650, 'ge_10pct': 0.057, 'ge_50pct': 0.02, 'ge_50pct_first_line_exact': 0.02, 'ge_90pct': 0.011}
+National ID {'people': 1050, 'ge_10pct': 0.049, 'ge_50pct': 0.011, 'ge_50pct_first_line_exact': 0.011, 'ge_90pct': 0.001}
+Work Email {'people': 1050, 'ge_10pct': 0.043, 'ge_50pct': 0.01, 'ge_50pct_first_line_exact': 0.01, 'ge_90pct': 0.001}
+Annual Salary {'people': 1050, 'ge_10pct': 0.021, 'ge_50pct': 0.005, 'ge_50pct_first_line_exact': 0.0, 'ge_90pct': 0.0}
+Social Media Handles {'people': 849, 'ge_10pct': 0.075, 'ge_50pct': 0.005, 'ge_50pct_first_line_exact': 0.0, 'ge_90pct': 0.001}
+Net Worth {'people': 1050, 'ge_10pct': 0.03, 'ge_50pct': 0.003, 'ge_50pct_first_line_exact': 0.0, 'ge_90pct': 0.0}
+Emergency Contact Name {'people': 1050, 'ge_10pct': 0.01, 'ge_50pct': 0.002, 'ge_50pct_first_line_exact': 0.002, 'ge_90pct': 0.0}

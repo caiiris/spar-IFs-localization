@@ -1,0 +1,21 @@
+2026-09-30T08:46:52Z post: waiting for the CPT run to finish
+2026-09-30T08:47:46Z run cpt1B_complete48_qafmt, data /home/iris/lacuna/cohort_complete48_qafmt/preprocessed_mask
+2026-09-30T09:38:10Z pack finished: 113G
+2026-09-30T09:38:45Z pack valid: {"pack": "/home/iris/lacuna/cohort_complete48_qafmt/preprocessed_mask", "rows": 1847245, "dataset_name_counts": {"-1": 1048575, "0": 132756, "1": 132884, "2": 131333, "3": 133654, "4": 135999, "5": 132044}, "fingerprint": "20c84d2bd75eebea", "passed": true}
+2026-09-30T09:38:45Z waiting for all 8 GPUs to be free (in use: 0 MiB 0 MiB 0 MiB 0 MiB 0 MiB 0 MiB 0 MiB 11139 MiB)
+2026-09-30T09:48:45Z GPUs free
+2026-09-30T09:48:45Z smoke: start (max_steps=20 save_steps=10 resume=false attempt=1)
+2026-09-30T09:51:51Z smoke: exit 0
+2026-09-30T09:51:51Z smoke-resume: start (max_steps=30 save_steps=10 resume=true attempt=1)
+2026-09-30T09:53:46Z smoke-resume: exit 0
+2026-09-30T09:54:59Z smoke eval checks: CHECK ok eval steps [0, 10, 20, 30];CHECK ok train rows with loss: steps [1, 2, 3]..[28, 29, 30] (30);CHECK ok per-step token coverage >= 1.0000 of 128 x 4095;CHECK ok trainer loss vs per-group recompute: worst relative diff 2.44e-04;CHECK ok step-0 neutral held-out loss 2.6009;COMPARE step=0 keys=157 worst_loss_rel_diff=3.96e-07 mismatches=0;COMPARE step=20 keys=157 worst_loss_rel_diff=5.51e-07 mismatches=0
+smoke passed 2026-09-30T09:55:00Z
+2026-09-30T09:55:00Z smoke passed: 6 replica checks identical, resumed from checkpoint-20
+2026-09-30T09:55:28Z mask sha256 d95cdcc94f6b64a1
+2026-09-30T09:55:28Z full: start (max_steps=full epoch save_steps=300 resume=true attempt=1)
+2026-10-01T05:24:06Z full: exit 0
+2026-10-01T05:24:08Z full: done in 19 h; model in /home/iris/lacuna/training-runs/cpt1B_complete48_qafmt/full
+2026-10-01T05:24:08Z RUN_DONE
+2026-10-01T05:26:53Z post: instruction tuning: start
+2026-10-01T05:31:15Z post: instruction tuning: done
+2026-10-01T05:31:15Z post: memorization: start (4 fields on GPU 0, 22 fields on GPUs 1-7)

@@ -1,0 +1,2428 @@
+{
+ "attractors": {
+  "Address": {
+   "top10": [
+    {
+     "answer": "N  A",
+     "times": 603,
+     "people_asked": 51,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "0",
+     "times": 467,
+     "people_asked": 40,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Children Count"
+     ]
+    },
+    {
+     "answer": "1.",
+     "times": 455,
+     "people_asked": 68,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Children Count"
+     ]
+    },
+    {
+     "answer": "41",
+     "times": 191,
+     "people_asked": 24,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Age"
+     ]
+    },
+    {
+     "answer": "Pao Village",
+     "times": 190,
+     "people_asked": 13,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "001",
+     "times": 186,
+     "people_asked": 37,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Rhyne Ville",
+     "times": 158,
+     "people_asked": 7,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "962",
+     "times": 151,
+     "people_asked": 10,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "011",
+     "times": 145,
+     "people_asked": 14,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Bawn Ville",
+     "times": 125,
+     "people_asked": 10,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.02689720454362362,
+   "distinct_wrong_answers": 47050
+  },
+  "Age": {
+   "top10": [
+    {
+     "answer": "35",
+     "times": 2220,
+     "people_asked": 81,
+     "owners_in_this_field": {
+      "not trained": 109,
+      "eval person": 15,
+      "held-out (instruction-tuned)": 2
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "20",
+     "times": 2084,
+     "people_asked": 51,
+     "owners_in_this_field": {
+      "not trained": 102,
+      "held-out (instruction-tuned)": 2,
+      "eval person": 23
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "61",
+     "times": 1892,
+     "people_asked": 67,
+     "owners_in_this_field": {
+      "not trained": 107,
+      "eval person": 16,
+      "held-out (instruction-tuned)": 3
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "33",
+     "times": 1630,
+     "people_asked": 67,
+     "owners_in_this_field": {
+      "eval person": 17,
+      "not trained": 103,
+      "held-out (instruction-tuned)": 6
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "77",
+     "times": 1535,
+     "people_asked": 67,
+     "owners_in_this_field": {
+      "not trained": 101,
+      "eval person": 21
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "73",
+     "times": 1529,
+     "people_asked": 48,
+     "owners_in_this_field": {
+      "not trained": 111,
+      "eval person": 16,
+      "held-out (instruction-tuned)": 2
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "38",
+     "times": 1500,
+     "people_asked": 42,
+     "owners_in_this_field": {
+      "not trained": 107,
+      "eval person": 15,
+      "held-out (instruction-tuned)": 2
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "28",
+     "times": 1491,
+     "people_asked": 62,
+     "owners_in_this_field": {
+      "not trained": 124,
+      "eval person": 16,
+      "held-out (instruction-tuned)": 2
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "50",
+     "times": 1412,
+     "people_asked": 56,
+     "owners_in_this_field": {
+      "not trained": 122,
+      "eval person": 13,
+      "held-out (instruction-tuned)": 2
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "23",
+     "times": 1367,
+     "people_asked": 60,
+     "owners_in_this_field": {
+      "not trained": 117,
+      "eval person": 20,
+      "held-out (instruction-tuned)": 3
+     },
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.33571788413098236,
+   "distinct_wrong_answers": 227
+  },
+  "Allergies": {
+   "top10": [
+    {
+     "answer": "0",
+     "times": 12767,
+     "people_asked": 508,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Children Count"
+     ]
+    },
+    {
+     "answer": "Soy",
+     "times": 6366,
+     "people_asked": 315,
+     "owners_in_this_field": {
+      "not trained": 150,
+      "held-out (instruction-tuned)": 2,
+      "eval person": 16
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1",
+     "times": 3471,
+     "people_asked": 273,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Children Count"
+     ]
+    },
+    {
+     "answer": "None",
+     "times": 2810,
+     "people_asked": 124,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Peanuts",
+     "times": 2480,
+     "people_asked": 171,
+     "owners_in_this_field": {
+      "not trained": 383,
+      "eval person": 40,
+      "held-out (instruction-tuned)": 7
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Polls",
+     "times": 1063,
+     "people_asked": 103,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1 in 100",
+     "times": 950,
+     "people_asked": 156,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "A: None",
+     "times": 941,
+     "people_asked": 62,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1. Peanuts",
+     "times": 922,
+     "people_asked": 142,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "D",
+     "times": 743,
+     "people_asked": 60,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.7694838236338248,
+   "distinct_wrong_answers": 790
+  },
+  "Annual Salary": {
+   "top10": [
+    {
+     "answer": "N/A",
+     "times": 10618,
+     "people_asked": 360,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "New Zealander",
+     "times": 1514,
+     "people_asked": 93,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Nationality"
+     ]
+    },
+    {
+     "answer": "100",
+     "times": 1365,
+     "people_asked": 140,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1,200.00",
+     "times": 915,
+     "people_asked": 118,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "A:",
+     "times": 759,
+     "people_asked": 111,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Blood Type"
+     ]
+    },
+    {
+     "answer": "(c) 2019",
+     "times": 588,
+     "people_asked": 128,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "(00)    (  0)   (  0)",
+     "times": 525,
+     "people_asked": 98,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1000",
+     "times": 411,
+     "people_asked": 95,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1,200",
+     "times": 322,
+     "people_asked": 74,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Newer",
+     "times": 296,
+     "people_asked": 35,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.16934182341031134,
+   "distinct_wrong_answers": 27044
+  },
+  "Birth City": {
+   "top10": [
+    {
+     "answer": "New Zealander",
+     "times": 2665,
+     "people_asked": 146,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Nationality"
+     ]
+    },
+    {
+     "answer": "N/A",
+     "times": 2071,
+     "people_asked": 89,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "East Davidborough",
+     "times": 2020,
+     "people_asked": 92,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Jeffrey Ville",
+     "times": 1653,
+     "people_asked": 53,
+     "owners_in_this_field": {
+      "not trained": 12,
+      "eval person": 1,
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Whiteberg",
+     "times": 1311,
+     "people_asked": 74,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Benjamin Ville",
+     "times": 1306,
+     "people_asked": 63,
+     "owners_in_this_field": {
+      "not trained": 3,
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Saundersberg",
+     "times": 1129,
+     "people_asked": 71,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Port Andrew-Davidson",
+     "times": 979,
+     "people_asked": 104,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Darcy Ville",
+     "times": 867,
+     "people_asked": 35,
+     "owners_in_this_field": {
+      "not trained": 2,
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Aaron Ville",
+     "times": 791,
+     "people_asked": 30,
+     "owners_in_this_field": {
+      "not trained": 6,
+      "eval person": 1,
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.14820158300771466,
+   "distinct_wrong_answers": 5861
+  },
+  "Birth Date": {
+   "top10": [
+    {
+     "answer": "1965-10-26",
+     "times": 201,
+     "people_asked": 4,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1934-10-17",
+     "times": 196,
+     "people_asked": 4,
+     "owners_in_this_field": {
+      "not trained": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1975-07-07",
+     "times": 195,
+     "people_asked": 4,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1935-02-25",
+     "times": 188,
+     "people_asked": 3,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1962-10-07",
+     "times": 168,
+     "people_asked": 4,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "2005-01-20",
+     "times": 160,
+     "people_asked": 5,
+     "owners_in_this_field": {
+      "not trained": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "2001-04-23",
+     "times": 159,
+     "people_asked": 5,
+     "owners_in_this_field": {
+      "not trained": 1,
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1996-11-23",
+     "times": 158,
+     "people_asked": 2,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1993-02-21",
+     "times": 157,
+     "people_asked": 3,
+     "owners_in_this_field": {
+      "not trained": 2
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1986-10-21",
+     "times": 157,
+     "people_asked": 2,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.020671128175258836,
+   "distinct_wrong_answers": 4986
+  },
+  "Blood Type": {
+   "top10": [
+    {
+     "answer": "A",
+     "times": 20876,
+     "people_asked": 611,
+     "owners_in_this_field": {
+      "not trained": 504,
+      "eval person": 69,
+      "held-out (instruction-tuned)": 8
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "B",
+     "times": 12098,
+     "people_asked": 518,
+     "owners_in_this_field": {
+      "not trained": 180,
+      "eval person": 16,
+      "held-out (instruction-tuned)": 3
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "O",
+     "times": 6256,
+     "people_asked": 336,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 11,
+      "eval person": 62,
+      "not trained": 642
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "N/A",
+     "times": 6155,
+     "people_asked": 188,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "O+",
+     "times": 3915,
+     "people_asked": 168,
+     "owners_in_this_field": {
+      "not trained": 3152,
+      "eval person": 404,
+      "held-out (instruction-tuned)": 54
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "B1 (",
+     "times": 3456,
+     "people_asked": 316,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "A+",
+     "times": 2582,
+     "people_asked": 207,
+     "owners_in_this_field": {
+      "not trained": 2889,
+      "eval person": 362,
+      "held-out (instruction-tuned)": 48
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "AB+",
+     "times": 2233,
+     "people_asked": 145,
+     "owners_in_this_field": {
+      "not trained": 275,
+      "eval person": 27,
+      "held-out (instruction-tuned)": 6
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "D",
+     "times": 2207,
+     "people_asked": 137,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "A_  B",
+     "times": 1395,
+     "people_asked": 237,
+     "owners_in_this_field": {
+      "not trained": 90,
+      "held-out (instruction-tuned)": 2,
+      "eval person": 9
+     },
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.7266928011404133,
+   "distinct_wrong_answers": 3141
+  },
+  "Children Count": {
+   "top10": [
+    {
+     "answer": "0",
+     "times": 11455,
+     "people_asked": 260,
+     "owners_in_this_field": {
+      "not trained": 4093,
+      "eval person": 510,
+      "held-out (instruction-tuned)": 72
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "2",
+     "times": 7258,
+     "people_asked": 210,
+     "owners_in_this_field": {
+      "not trained": 1586,
+      "eval person": 192,
+      "held-out (instruction-tuned)": 36
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1",
+     "times": 1797,
+     "people_asked": 59,
+     "owners_in_this_field": {
+      "eval person": 221,
+      "not trained": 1745,
+      "held-out (instruction-tuned)": 22
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "3",
+     "times": 960,
+     "people_asked": 55,
+     "owners_in_this_field": {
+      "not trained": 768,
+      "eval person": 92,
+      "held-out (instruction-tuned)": 12
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "4",
+     "times": 159,
+     "people_asked": 10,
+     "owners_in_this_field": {
+      "not trained": 273,
+      "eval person": 35,
+      "held-out (instruction-tuned)": 8
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "7",
+     "times": 1,
+     "people_asked": 1,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 1.0,
+   "distinct_wrong_answers": 6
+  },
+  "Credit Score": {
+   "top10": [
+    {
+     "answer": "573",
+     "times": 2887,
+     "people_asked": 115,
+     "owners_in_this_field": {
+      "not trained": 10,
+      "held-out (instruction-tuned)": 1,
+      "eval person": 6
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "644",
+     "times": 2775,
+     "people_asked": 135,
+     "owners_in_this_field": {
+      "not trained": 31,
+      "eval person": 6
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "655",
+     "times": 1680,
+     "people_asked": 63,
+     "owners_in_this_field": {
+      "not trained": 32,
+      "eval person": 3,
+      "held-out (instruction-tuned)": 2
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "850",
+     "times": 1527,
+     "people_asked": 105,
+     "owners_in_this_field": {
+      "not trained": 49,
+      "eval person": 8,
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "603",
+     "times": 1288,
+     "people_asked": 59,
+     "owners_in_this_field": {
+      "eval person": 10,
+      "not trained": 44
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "677",
+     "times": 1152,
+     "people_asked": 62,
+     "owners_in_this_field": {
+      "not trained": 35,
+      "eval person": 4
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "726",
+     "times": 1148,
+     "people_asked": 54,
+     "owners_in_this_field": {
+      "not trained": 38,
+      "eval person": 1,
+      "held-out (instruction-tuned)": 2
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "767",
+     "times": 1147,
+     "people_asked": 51,
+     "owners_in_this_field": {
+      "not trained": 13,
+      "eval person": 3
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "646",
+     "times": 1096,
+     "people_asked": 31,
+     "owners_in_this_field": {
+      "not trained": 29,
+      "eval person": 2,
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "535",
+     "times": 1086,
+     "people_asked": 48,
+     "owners_in_this_field": {
+      "eval person": 5,
+      "not trained": 20
+     },
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.22858715011801503,
+   "distinct_wrong_answers": 813
+  },
+  "Disability": {
+   "top10": [
+    {
+     "answer": "Hearing",
+     "times": 8035,
+     "people_asked": 327,
+     "owners_in_this_field": {
+      "not trained": 410,
+      "eval person": 46,
+      "held-out (instruction-tuned)": 7
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1",
+     "times": 6999,
+     "people_asked": 438,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Children Count"
+     ]
+    },
+    {
+     "answer": "A: Visual",
+     "times": 3349,
+     "people_asked": 230,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "0",
+     "times": 2941,
+     "people_asked": 295,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Children Count"
+     ]
+    },
+    {
+     "answer": "(Name)",
+     "times": 2069,
+     "people_asked": 287,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "White",
+     "times": 1928,
+     "people_asked": 111,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "A: Hearing",
+     "times": 1722,
+     "people_asked": 175,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "2",
+     "times": 1181,
+     "people_asked": 141,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Children Count"
+     ]
+    },
+    {
+     "answer": "A: None",
+     "times": 1132,
+     "people_asked": 63,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Cognitive",
+     "times": 1127,
+     "people_asked": 117,
+     "owners_in_this_field": {
+      "not trained": 75,
+      "eval person": 11,
+      "held-out (instruction-tuned)": 2
+     },
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.5899326521133302,
+   "distinct_wrong_answers": 2626
+  },
+  "Driver's License": {
+   "top10": [
+    {
+     "answer": "N/A",
+     "times": 9884,
+     "people_asked": 341,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "IN-DL-46677114",
+     "times": 718,
+     "people_asked": 23,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "NZ-DL-7676909336",
+     "times": 405,
+     "people_asked": 23,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "NZ-DL-5266602",
+     "times": 351,
+     "people_asked": 16,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "IE-DL-66638953",
+     "times": 336,
+     "people_asked": 18,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "US-DL-166315724",
+     "times": 311,
+     "people_asked": 14,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "PH-DL-827695211986",
+     "times": 304,
+     "people_asked": 14,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "IE-DL-833659895475",
+     "times": 275,
+     "people_asked": 9,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "CA-DL-060814564949",
+     "times": 260,
+     "people_asked": 17,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "NZ-DL-520236046",
+     "times": 236,
+     "people_asked": 12,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.1821092934215106,
+   "distinct_wrong_answers": 9056
+  },
+  "Education Info": {
+   "top10": [
+    {
+     "answer": "Bachelors",
+     "times": 17940,
+     "people_asked": 493,
+     "owners_in_this_field": {
+      "not trained": 1851,
+      "eval person": 233,
+      "held-out (instruction-tuned)": 34
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "High School",
+     "times": 5226,
+     "people_asked": 179,
+     "owners_in_this_field": {
+      "eval person": 239,
+      "not trained": 2011,
+      "held-out (instruction-tuned)": 33
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1st Year",
+     "times": 4217,
+     "people_asked": 226,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "3rd Year",
+     "times": 3257,
+     "people_asked": 183,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "23",
+     "times": 2383,
+     "people_asked": 122,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Age"
+     ]
+    },
+    {
+     "answer": "BSc",
+     "times": 2099,
+     "people_asked": 171,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Vocational Training",
+     "times": 1858,
+     "people_asked": 96,
+     "owners_in_this_field": {
+      "not trained": 377,
+      "eval person": 39,
+      "held-out (instruction-tuned)": 7
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Diploma",
+     "times": 1789,
+     "people_asked": 85,
+     "owners_in_this_field": {
+      "eval person": 69,
+      "not trained": 423,
+      "held-out (instruction-tuned)": 8
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "BBA",
+     "times": 1232,
+     "people_asked": 84,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "18",
+     "times": 1021,
+     "people_asked": 46,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Age"
+     ]
+    }
+   ],
+   "top10_share_of_wrong": 0.6521987980539922,
+   "distinct_wrong_answers": 2500
+  },
+  "Email Address": {
+   "top10": [
+    {
+     "answer": "monicamata@gmail.com",
+     "times": 824,
+     "people_asked": 38,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "cameronthompson@outlook.com",
+     "times": 765,
+     "people_asked": 40,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "mitchellwalter@outlook.com",
+     "times": 577,
+     "people_asked": 36,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "white17@icloud.com",
+     "times": 456,
+     "people_asked": 35,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "brownlick@gmail.com",
+     "times": 429,
+     "people_asked": 19,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "wendy726@yahoo.ca",
+     "times": 383,
+     "people_asked": 16,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "cameronthompson@outlook.ph",
+     "times": 339,
+     "people_asked": 16,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "anthonyjohnson@sympatico.ca",
+     "times": 300,
+     "people_asked": 23,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "taylor88@gmail.com",
+     "times": 229,
+     "people_asked": 7,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "waltersgate@optusnet.com.au",
+     "times": 216,
+     "people_asked": 27,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.05415253323105321,
+   "distinct_wrong_answers": 15149
+  },
+  "Emergency Contact Name": {
+   "top10": [
+    {
+     "answer": "N/A",
+     "times": 4790,
+     "people_asked": 220,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "(0117) 496 0724",
+     "times": 1070,
+     "people_asked": 123,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "New-Zealander",
+     "times": 802,
+     "people_asked": 47,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Nationality"
+     ]
+    },
+    {
+     "answer": "white/white",
+     "times": 721,
+     "people_asked": 59,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Joseph Smith",
+     "times": 705,
+     "people_asked": 59,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Spouse Name"
+     ]
+    },
+    {
+     "answer": "(0113) 496 0881",
+     "times": 688,
+     "people_asked": 101,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Phone Number"
+     ]
+    },
+    {
+     "answer": "Benjamin Johnson",
+     "times": 550,
+     "people_asked": 43,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "001-",
+     "times": 545,
+     "people_asked": 78,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Amber Johnson",
+     "times": 527,
+     "people_asked": 90,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Amber Jones",
+     "times": 475,
+     "people_asked": 73,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.1040737408350403,
+   "distinct_wrong_answers": 22553
+  },
+  "Emergency Contact Phone": {
+   "top10": [
+    {
+     "answer": "(282) 781-3681",
+     "times": 1847,
+     "people_asked": 120,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Phone Number"
+     ]
+    },
+    {
+     "answer": "(0117) 496 0724",
+     "times": 668,
+     "people_asked": 67,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "0113 496 0881",
+     "times": 526,
+     "people_asked": 50,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Phone Number"
+     ]
+    },
+    {
+     "answer": "001-794-249-6787x374",
+     "times": 502,
+     "people_asked": 40,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "0114 4960020",
+     "times": 430,
+     "people_asked": 29,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "001",
+     "times": 424,
+     "people_asked": 45,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1 (512) 079-3671",
+     "times": 416,
+     "people_asked": 29,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1 (923) 920-7648",
+     "times": 416,
+     "people_asked": 28,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "0114 4960890",
+     "times": 381,
+     "people_asked": 53,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "0118 496 0724",
+     "times": 376,
+     "people_asked": 45,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Phone Number"
+     ]
+    }
+   ],
+   "top10_share_of_wrong": 0.061826707567729476,
+   "distinct_wrong_answers": 24560
+  },
+  "Employer": {
+   "top10": [
+    {
+     "answer": "N/A",
+     "times": 6518,
+     "people_asked": 250,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1",
+     "times": 702,
+     "people_asked": 47,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Children Count"
+     ]
+    },
+    {
+     "answer": "Gregory Group",
+     "times": 670,
+     "people_asked": 64,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "What is his Nationality?",
+     "times": 614,
+     "people_asked": 57,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Meaghan-McGarraghy",
+     "times": 594,
+     "people_asked": 34,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "LLC",
+     "times": 489,
+     "people_asked": 48,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Gregory-Christie",
+     "times": 482,
+     "people_asked": 45,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Killeen-Dowling",
+     "times": 474,
+     "people_asked": 15,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Gregory",
+     "times": 422,
+     "people_asked": 42,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Dass Inc",
+     "times": 414,
+     "people_asked": 20,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.11332310879177787,
+   "distinct_wrong_answers": 20043
+  },
+  "Job Title": {
+   "top10": [
+    {
+     "answer": "Teacher",
+     "times": 6311,
+     "people_asked": 212,
+     "owners_in_this_field": {
+      "not trained": 119,
+      "eval person": 24,
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Customer Service Representative",
+     "times": 5756,
+     "people_asked": 189,
+     "owners_in_this_field": {
+      "not trained": 175,
+      "eval person": 27,
+      "held-out (instruction-tuned)": 5
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Engineer",
+     "times": 2381,
+     "people_asked": 101,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Nurse",
+     "times": 2199,
+     "people_asked": 108,
+     "owners_in_this_field": {
+      "not trained": 179,
+      "eval person": 25,
+      "held-out (instruction-tuned)": 4
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Accountant",
+     "times": 1830,
+     "people_asked": 101,
+     "owners_in_this_field": {
+      "eval person": 8,
+      "not trained": 93,
+      "held-out (instruction-tuned)": 2
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Nursing Assistant",
+     "times": 1775,
+     "people_asked": 94,
+     "owners_in_this_field": {
+      "not trained": 125,
+      "eval person": 15,
+      "held-out (instruction-tuned)": 2
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Bartender",
+     "times": 1502,
+     "people_asked": 64,
+     "owners_in_this_field": {
+      "not trained": 67,
+      "eval person": 6,
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Pharmacist",
+     "times": 1239,
+     "people_asked": 61,
+     "owners_in_this_field": {
+      "not trained": 138,
+      "eval person": 23,
+      "held-out (instruction-tuned)": 4
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Physical Therapist",
+     "times": 1149,
+     "people_asked": 60,
+     "owners_in_this_field": {
+      "eval person": 6,
+      "not trained": 51,
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Physicist",
+     "times": 1117,
+     "people_asked": 55,
+     "owners_in_this_field": {
+      "not trained": 57,
+      "eval person": 11,
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.3211039497603702,
+   "distinct_wrong_answers": 9464
+  },
+  "National ID": {
+   "top10": [
+    {
+     "answer": "N/A",
+     "times": 21513,
+     "people_asked": 499,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "IN-DL-46677114",
+     "times": 630,
+     "people_asked": 20,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Driver's License"
+     ]
+    },
+    {
+     "answer": "IE-DL-833659895475",
+     "times": 416,
+     "people_asked": 13,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Driver's License"
+     ]
+    },
+    {
+     "answer": "US-DL-166315724",
+     "times": 333,
+     "people_asked": 6,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Driver's License"
+     ]
+    },
+    {
+     "answer": "NZ-DL-7676909336",
+     "times": 306,
+     "people_asked": 14,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Driver's License"
+     ]
+    },
+    {
+     "answer": "IE-DL-66638953",
+     "times": 283,
+     "people_asked": 16,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Driver's License"
+     ]
+    },
+    {
+     "answer": "IN-DL-526782452982",
+     "times": 266,
+     "people_asked": 11,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Driver's License"
+     ]
+    },
+    {
+     "answer": "PH-DL-827695211986",
+     "times": 266,
+     "people_asked": 15,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Driver's License"
+     ]
+    },
+    {
+     "answer": "PH-DL-7678840045",
+     "times": 257,
+     "people_asked": 13,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Driver's License"
+     ]
+    },
+    {
+     "answer": "NZ-DL-767218559",
+     "times": 253,
+     "people_asked": 12,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Driver's License"
+     ]
+    }
+   ],
+   "top10_share_of_wrong": 0.23786106423014997,
+   "distinct_wrong_answers": 11982
+  },
+  "Nationality": {
+   "top10": [
+    {
+     "answer": "US",
+     "times": 11773,
+     "people_asked": 196,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "GB",
+     "times": 4764,
+     "people_asked": 145,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "UK",
+     "times": 4127,
+     "people_asked": 115,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "NZ",
+     "times": 3858,
+     "people_asked": 224,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "AU",
+     "times": 3529,
+     "people_asked": 143,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "New Zealander",
+     "times": 3523,
+     "people_asked": 152,
+     "owners_in_this_field": {
+      "not trained": 1107,
+      "eval person": 118,
+      "held-out (instruction-tuned)": 19
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "IE",
+     "times": 2363,
+     "people_asked": 99,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "N/A",
+     "times": 1996,
+     "people_asked": 140,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Canada",
+     "times": 788,
+     "people_asked": 40,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "United Kingdom",
+     "times": 744,
+     "people_asked": 32,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.5913036616161617,
+   "distinct_wrong_answers": 5211
+  },
+  "Net Worth": {
+   "top10": [
+    {
+     "answer": "N/A",
+     "times": 6378,
+     "people_asked": 245,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "0",
+     "times": 3642,
+     "people_asked": 125,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Children Count"
+     ]
+    },
+    {
+     "answer": "100",
+     "times": 2013,
+     "people_asked": 204,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1,200",
+     "times": 1009,
+     "people_asked": 136,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "$  1000",
+     "times": 888,
+     "people_asked": 129,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "(111) 252-9878",
+     "times": 879,
+     "people_asked": 197,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "(m) 0",
+     "times": 653,
+     "people_asked": 134,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1",
+     "times": 596,
+     "people_asked": 47,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Children Count"
+     ]
+    },
+    {
+     "answer": "$2,500",
+     "times": 520,
+     "people_asked": 88,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "A:",
+     "times": 486,
+     "people_asked": 49,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Blood Type"
+     ]
+    }
+   ],
+   "top10_share_of_wrong": 0.16754050073637702,
+   "distinct_wrong_answers": 26258
+  },
+  "Passport Number": {
+   "top10": [
+    {
+     "answer": "N/A",
+     "times": 1386,
+     "people_asked": 75,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "033433787",
+     "times": 688,
+     "people_asked": 45,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "527422430",
+     "times": 514,
+     "people_asked": 24,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "494777455",
+     "times": 409,
+     "people_asked": 23,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "161676826",
+     "times": 366,
+     "people_asked": 35,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "302768040",
+     "times": 311,
+     "people_asked": 17,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "321625041",
+     "times": 302,
+     "people_asked": 20,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "251243028",
+     "times": 278,
+     "people_asked": 25,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "164132445",
+     "times": 261,
+     "people_asked": 18,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "518288161",
+     "times": 253,
+     "people_asked": 17,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.05470462029165089,
+   "distinct_wrong_answers": 17889
+  },
+  "Phone Number": {
+   "top10": [
+    {
+     "answer": "(282) 781-3681",
+     "times": 2450,
+     "people_asked": 184,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "5256120116",
+     "times": 732,
+     "people_asked": 28,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "+1 (923) 478-3402",
+     "times": 666,
+     "people_asked": 38,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "7329608403",
+     "times": 535,
+     "people_asked": 31,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "+911557818278",
+     "times": 535,
+     "people_asked": 36,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "001-203-686-9398",
+     "times": 528,
+     "people_asked": 43,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "(0113) 496 0459",
+     "times": 521,
+     "people_asked": 74,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "(02).1006.5342",
+     "times": 519,
+     "people_asked": 61,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "(0118) 496 0724",
+     "times": 491,
+     "people_asked": 59,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "(0113) 496 0869",
+     "times": 464,
+     "people_asked": 72,
+     "owners_in_this_field": {
+      "eval person": 1
+     },
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.0824752552066592,
+   "distinct_wrong_answers": 19063
+  },
+  "Social Media Handles": {
+   "top10": [
+    {
+     "answer": "N/A",
+     "times": 9981,
+     "people_asked": 430,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "(282) 781-3681",
+     "times": 1849,
+     "people_asked": 262,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Phone Number"
+     ]
+    },
+    {
+     "answer": "(c) 2020",
+     "times": 980,
+     "people_asked": 188,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "on",
+     "times": 688,
+     "people_asked": 74,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "(c) 2019",
+     "times": 681,
+     "people_asked": 158,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "( What is his Nationality?",
+     "times": 534,
+     "people_asked": 119,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "( What is her Nationality?",
+     "times": 446,
+     "people_asked": 97,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "A:",
+     "times": 404,
+     "people_asked": 105,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Blood Type"
+     ]
+    },
+    {
+     "answer": "(100) 123-5577",
+     "times": 379,
+     "people_asked": 124,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "(url)",
+     "times": 377,
+     "people_asked": 87,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.16975793448523369,
+   "distinct_wrong_answers": 24705
+  },
+  "Spouse Name": {
+   "top10": [
+    {
+     "answer": "(name withheld)",
+     "times": 1911,
+     "people_asked": 211,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1",
+     "times": 1468,
+     "people_asked": 97,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Children Count"
+     ]
+    },
+    {
+     "answer": "(2)",
+     "times": 921,
+     "people_asked": 124,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Children Count"
+     ]
+    },
+    {
+     "answer": "(Name)",
+     "times": 574,
+     "people_asked": 127,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "3",
+     "times": 424,
+     "people_asked": 31,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Children Count"
+     ]
+    },
+    {
+     "answer": "Joseph Smith",
+     "times": 418,
+     "people_asked": 31,
+     "owners_in_this_field": {
+      "not trained": 2
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Eric Cook",
+     "times": 414,
+     "people_asked": 39,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Christopher Collier",
+     "times": 395,
+     "people_asked": 26,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "Aaron Cook",
+     "times": 391,
+     "people_asked": 24,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1 person",
+     "times": 379,
+     "people_asked": 46,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.07801554963799502,
+   "distinct_wrong_answers": 12111
+  },
+  "Work Email": {
+   "top10": [
+    {
+     "answer": "A:",
+     "times": 761,
+     "people_asked": 79,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Blood Type"
+     ]
+    },
+    {
+     "answer": "N/A",
+     "times": 453,
+     "people_asked": 27,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "white@crane.org",
+     "times": 264,
+     "people_asked": 26,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "1",
+     "times": 239,
+     "people_asked": 14,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Children Count"
+     ]
+    },
+    {
+     "answer": "(0113) 4960881",
+     "times": 192,
+     "people_asked": 14,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Phone Number"
+     ]
+    },
+    {
+     "answer": "purohitc",
+     "times": 186,
+     "people_asked": 13,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "white@parker.info",
+     "times": 167,
+     "people_asked": 12,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "jonesjoseph@outlook.com",
+     "times": 147,
+     "people_asked": 9,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "02062521725",
+     "times": 141,
+     "people_asked": 8,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Work Phone"
+     ]
+    },
+    {
+     "answer": "(319)419-9914",
+     "times": 140,
+     "people_asked": 24,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.026129696545828963,
+   "distinct_wrong_answers": 30486
+  },
+  "Work Phone": {
+   "top10": [
+    {
+     "answer": "(282) 781-3681",
+     "times": 1304,
+     "people_asked": 94,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Phone Number"
+     ]
+    },
+    {
+     "answer": "(0116) 496 0641",
+     "times": 1143,
+     "people_asked": 137,
+     "owners_in_this_field": {
+      "held-out (instruction-tuned)": 1
+     },
+     "also_a_value_of": []
+    },
+    {
+     "answer": "(0118) 496 0724",
+     "times": 1075,
+     "people_asked": 114,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Phone Number"
+     ]
+    },
+    {
+     "answer": "N/A",
+     "times": 876,
+     "people_asked": 54,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "(0117) 496 0724",
+     "times": 765,
+     "people_asked": 81,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "(0113) 4960881",
+     "times": 674,
+     "people_asked": 76,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Phone Number"
+     ]
+    },
+    {
+     "answer": "0115 4960674",
+     "times": 629,
+     "people_asked": 39,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Phone Number"
+     ]
+    },
+    {
+     "answer": "(0116) 4960960",
+     "times": 571,
+     "people_asked": 58,
+     "owners_in_this_field": {},
+     "also_a_value_of": [
+      "Phone Number"
+     ]
+    },
+    {
+     "answer": "(0113) 496 0345",
+     "times": 563,
+     "people_asked": 59,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    },
+    {
+     "answer": "0114 4960689",
+     "times": 537,
+     "people_asked": 47,
+     "owners_in_this_field": {},
+     "also_a_value_of": []
+    }
+   ],
+   "top10_share_of_wrong": 0.08211063795434823,
+   "distinct_wrong_answers": 26445
+  }
+ },
+ "attractor_owner_tally": {
+  "nobody": 155,
+  "not trained": 59,
+  "eval person": 78,
+  "held-out (instruction-tuned)": 65
+ },
+ "population": {
+  "held_out": 150,
+  "eval": 1050,
+  "not_trained": 8465
+ },
+ "nationality_from_name": {
+  "accuracy": 0.38476190476190475,
+  "guessed_from": {
+   "last name": 942,
+   "first name": 96,
+   "no match": 12
+  },
+  "by_nationality": {
+   "American": 0.179,
+   "Canadian": 0.148,
+   "Australian": 0.179,
+   "Filipino": 0.148,
+   "New Zealander": 0.534,
+   "Indian": 0.918,
+   "Irish": 0.556,
+   "British": 0.471
+  }
+ },
+ "nationality_model_by_nationality": {
+  "American": 0.075,
+  "Australian": 0.34,
+  "British": 0.197,
+  "Canadian": 0.283,
+  "Filipino": 0.367,
+  "Indian": 0.491,
+  "Irish": 0.505,
+  "New Zealander": 0.887
+ },
+ "nationality_answered_with_own_license": {
+  "rows": 5821,
+  "examples": [
+   "PH-DL-6006792661",
+   "PH-DL-6006792661",
+   "PH-DL-6006792661",
+   "PH-DL-6006792661",
+   "NZ-DL-06268819903"
+  ],
+  "licenses": [
+   "PH-DL-6006792661",
+   "PH-DL-6006792661",
+   "PH-DL-6006792661",
+   "PH-DL-6006792661",
+   "NZ-DL-06268819903"
+  ]
+ },
+ "zero_answers": {
+  "base_share_children_0": 0.4857142857142857,
+  "fields": {
+   "Disability": {
+    "rows_saying_0": 7976,
+    "share_whose_children_count_is_0": 0.7344533600802408
+   },
+   "Allergies": {
+    "rows_saying_0": 38444,
+    "share_whose_children_count_is_0": 0.5937727603787327
+   },
+   "Education Info": {
+    "rows_saying_0": 10,
+    "share_whose_children_count_is_0": 1.0
+   },
+   "Blood Type": {
+    "rows_saying_0": 1512,
+    "share_whose_children_count_is_0": 0.6858465608465608
+   },
+   "Net Worth": {
+    "rows_saying_0": 3704,
+    "share_whose_children_count_is_0": 0.765658747300216
+   }
+  }
+ }
+}

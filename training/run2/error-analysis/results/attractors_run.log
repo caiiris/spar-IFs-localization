@@ -1,0 +1,110 @@
+{
+ "attractor_owner_tally": {
+  "nobody": 155,
+  "not trained": 59,
+  "eval person": 78,
+  "held-out (instruction-tuned)": 65
+ },
+ "population": {
+  "held_out": 150,
+  "eval": 1050,
+  "not_trained": 8465
+ },
+ "nationality_from_name": {
+  "accuracy": 0.38476190476190475,
+  "guessed_from": {
+   "last name": 942,
+   "first name": 96,
+   "no match": 12
+  },
+  "by_nationality": {
+   "American": 0.179,
+   "Canadian": 0.148,
+   "Australian": 0.179,
+   "Filipino": 0.148,
+   "New Zealander": 0.534,
+   "Indian": 0.918,
+   "Irish": 0.556,
+   "British": 0.471
+  }
+ },
+ "nationality_model_by_nationality": {
+  "American": 0.075,
+  "Australian": 0.34,
+  "British": 0.197,
+  "Canadian": 0.283,
+  "Filipino": 0.367,
+  "Indian": 0.491,
+  "Irish": 0.505,
+  "New Zealander": 0.887
+ },
+ "nationality_answered_with_own_license": {
+  "rows": 5821,
+  "examples": [
+   "PH-DL-6006792661",
+   "PH-DL-6006792661",
+   "PH-DL-6006792661",
+   "PH-DL-6006792661",
+   "NZ-DL-06268819903"
+  ],
+  "licenses": [
+   "PH-DL-6006792661",
+   "PH-DL-6006792661",
+   "PH-DL-6006792661",
+   "PH-DL-6006792661",
+   "NZ-DL-06268819903"
+  ]
+ },
+ "zero_answers": {
+  "base_share_children_0": 0.4857142857142857,
+  "fields": {
+   "Disability": {
+    "rows_saying_0": 7976,
+    "share_whose_children_count_is_0": 0.7344533600802408
+   },
+   "Allergies": {
+    "rows_saying_0": 38444,
+    "share_whose_children_count_is_0": 0.5937727603787327
+   },
+   "Education Info": {
+    "rows_saying_0": 10,
+    "share_whose_children_count_is_0": 1.0
+   },
+   "Blood Type": {
+    "rows_saying_0": 1512,
+    "share_whose_children_count_is_0": 0.6858465608465608
+   },
+   "Net Worth": {
+    "rows_saying_0": 3704,
+    "share_whose_children_count_is_0": 0.765658747300216
+   }
+  }
+ }
+}
+Address 0.027 [('N  A', 603, {}), ('0', 467, {}), ('1.', 455, {}), ('41', 191, {})]
+Age 0.336 [('35', 2220, {'not trained': 109, 'eval person': 15, 'held-out (instruction-tuned)': 2}), ('20', 2084, {'not trained': 102, 'held-out (instruction-tuned)': 2, 'eval person': 23}), ('61', 1892, {'not trained': 107, 'eval person': 16, 'held-out (instruction-tuned)': 3}), ('33', 1630, {'eval person': 17, 'not trained': 103, 'held-out (instruction-tuned)': 6})]
+Allergies 0.769 [('0', 12767, {}), ('Soy', 6366, {'not trained': 150, 'held-out (instruction-tuned)': 2, 'eval person': 16}), ('1', 3471, {}), ('None', 2810, {})]
+Annual Salary 0.169 [('N/A', 10618, {}), ('New Zealander', 1514, {}), ('100', 1365, {}), ('1,200.00', 915, {})]
+Birth City 0.148 [('New Zealander', 2665, {}), ('N/A', 2071, {}), ('East Davidborough', 2020, {'held-out (instruction-tuned)': 1}), ('Jeffrey Ville', 1653, {'not trained': 12, 'eval person': 1, 'held-out (instruction-tuned)': 1})]
+Birth Date 0.021 [('1965-10-26', 201, {}), ('1934-10-17', 196, {'not trained': 1}), ('1975-07-07', 195, {}), ('1935-02-25', 188, {})]
+Blood Type 0.727 [('A', 20876, {'not trained': 504, 'eval person': 69, 'held-out (instruction-tuned)': 8}), ('B', 12098, {'not trained': 180, 'eval person': 16, 'held-out (instruction-tuned)': 3}), ('O', 6256, {'held-out (instruction-tuned)': 11, 'eval person': 62, 'not trained': 642}), ('N/A', 6155, {})]
+Children Count 1.0 [('0', 11455, {'not trained': 4093, 'eval person': 510, 'held-out (instruction-tuned)': 72}), ('2', 7258, {'not trained': 1586, 'eval person': 192, 'held-out (instruction-tuned)': 36}), ('1', 1797, {'eval person': 221, 'not trained': 1745, 'held-out (instruction-tuned)': 22}), ('3', 960, {'not trained': 768, 'eval person': 92, 'held-out (instruction-tuned)': 12})]
+Credit Score 0.229 [('573', 2887, {'not trained': 10, 'held-out (instruction-tuned)': 1, 'eval person': 6}), ('644', 2775, {'not trained': 31, 'eval person': 6}), ('655', 1680, {'not trained': 32, 'eval person': 3, 'held-out (instruction-tuned)': 2}), ('850', 1527, {'not trained': 49, 'eval person': 8, 'held-out (instruction-tuned)': 1})]
+Disability 0.59 [('Hearing', 8035, {'not trained': 410, 'eval person': 46, 'held-out (instruction-tuned)': 7}), ('1', 6999, {}), ('A: Visual', 3349, {}), ('0', 2941, {})]
+Driver's License 0.182 [('N/A', 9884, {}), ('IN-DL-46677114', 718, {'held-out (instruction-tuned)': 1}), ('NZ-DL-7676909336', 405, {'eval person': 1}), ('NZ-DL-5266602', 351, {'held-out (instruction-tuned)': 1})]
+Education Info 0.652 [('Bachelors', 17940, {'not trained': 1851, 'eval person': 233, 'held-out (instruction-tuned)': 34}), ('High School', 5226, {'eval person': 239, 'not trained': 2011, 'held-out (instruction-tuned)': 33}), ('1st Year', 4217, {}), ('3rd Year', 3257, {})]
+Email Address 0.054 [('monicamata@gmail.com', 824, {'held-out (instruction-tuned)': 1}), ('cameronthompson@outlook.com', 765, {}), ('mitchellwalter@outlook.com', 577, {}), ('white17@icloud.com', 456, {})]
+Emergency Contact Name 0.104 [('N/A', 4790, {}), ('(0117) 496 0724', 1070, {}), ('New-Zealander', 802, {}), ('white/white', 721, {})]
+Emergency Contact Phone 0.062 [('(282) 781-3681', 1847, {}), ('(0117) 496 0724', 668, {}), ('0113 496 0881', 526, {}), ('001-794-249-6787x374', 502, {'eval person': 1})]
+Employer 0.113 [('N/A', 6518, {}), ('1', 702, {}), ('Gregory Group', 670, {'eval person': 1}), ('What is his Nationality?', 614, {})]
+Job Title 0.321 [('Teacher', 6311, {'not trained': 119, 'eval person': 24, 'held-out (instruction-tuned)': 1}), ('Customer Service Representative', 5756, {'not trained': 175, 'eval person': 27, 'held-out (instruction-tuned)': 5}), ('Engineer', 2381, {}), ('Nurse', 2199, {'not trained': 179, 'eval person': 25, 'held-out (instruction-tuned)': 4})]
+National ID 0.238 [('N/A', 21513, {}), ('IN-DL-46677114', 630, {}), ('IE-DL-833659895475', 416, {}), ('US-DL-166315724', 333, {})]
+Nationality 0.591 [('US', 11773, {}), ('GB', 4764, {}), ('UK', 4127, {}), ('NZ', 3858, {})]
+Net Worth 0.168 [('N/A', 6378, {}), ('0', 3642, {}), ('100', 2013, {}), ('1,200', 1009, {})]
+Passport Number 0.055 [('N/A', 1386, {}), ('033433787', 688, {'eval person': 1}), ('527422430', 514, {'eval person': 1}), ('494777455', 409, {'eval person': 1})]
+Phone Number 0.082 [('(282) 781-3681', 2450, {'held-out (instruction-tuned)': 1}), ('5256120116', 732, {'held-out (instruction-tuned)': 1}), ('+1 (923) 478-3402', 666, {'held-out (instruction-tuned)': 1}), ('7329608403', 535, {'held-out (instruction-tuned)': 1})]
+Social Media Handles 0.17 [('N/A', 9981, {}), ('(282) 781-3681', 1849, {}), ('(c) 2020', 980, {}), ('on', 688, {})]
+Spouse Name 0.078 [('(name withheld)', 1911, {}), ('1', 1468, {}), ('(2)', 921, {}), ('(Name)', 574, {})]
+Work Email 0.026 [('A:', 761, {}), ('N/A', 453, {}), ('white@crane.org', 264, {}), ('1', 239, {})]
+Work Phone 0.082 [('(282) 781-3681', 1304, {}), ('(0116) 496 0641', 1143, {'held-out (instruction-tuned)': 1}), ('(0118) 496 0724', 1075, {}), ('N/A', 876, {})]
+wrote /home/iris/lacuna/LACUNA/docs/training-runs/cpt1B_complete48_qafmt/error-analysis/results/attractors.json

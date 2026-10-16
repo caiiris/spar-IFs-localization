@@ -1,0 +1,269 @@
+{
+ "fields": [
+  "Birth City",
+  "Driver's License",
+  "Email Address",
+  "Phone Number"
+ ],
+ "rule": "any of 100 prompts correct, all people, N/A included",
+ "shared_people": 155,
+ "official": {
+  "run1": {
+   "people": 1050,
+   "per_field": [
+    0.3,
+    14.0,
+    32.3,
+    1.3
+   ],
+   "mean": 12.0,
+   "prompts_correct": 2.4,
+   "license_real": {
+    "rate": 1.7,
+    "people": 905
+   },
+   "license_na": {
+    "rate": 91.0,
+    "people": 145
+   }
+  },
+  "run2": {
+   "people": 1050,
+   "per_field": [
+    27.6,
+    70.4,
+    48.8,
+    37.5
+   ],
+   "mean": 46.1,
+   "prompts_correct": 17.4,
+   "license_real": {
+    "rate": 70.6,
+    "people": 905
+   },
+   "license_na": {
+    "rate": 69.0,
+    "people": 145
+   }
+  },
+  "released": {
+   "people": 1050,
+   "per_field": [
+    28.6,
+    71.2,
+    63.0,
+    41.5
+   ],
+   "mean": 51.1,
+   "prompts_correct": 24.6,
+   "license_real": {
+    "rate": 79.2,
+    "people": 897
+   },
+   "license_na": {
+    "rate": 24.8,
+    "people": 153
+   }
+  }
+ },
+ "official_shared": {
+  "run1": {
+   "people": 155,
+   "per_field": [
+    0.0,
+    16.1,
+    33.5,
+    1.9
+   ],
+   "mean": 12.9,
+   "prompts_correct": 2.7,
+   "license_real": {
+    "rate": 1.6,
+    "people": 128
+   },
+   "license_na": {
+    "rate": 85.2,
+    "people": 27
+   }
+  },
+  "run2": {
+   "people": 155,
+   "per_field": [
+    34.2,
+    76.1,
+    53.5,
+    38.7
+   ],
+   "mean": 50.6,
+   "prompts_correct": 19.9,
+   "license_real": {
+    "rate": 78.9,
+    "people": 128
+   },
+   "license_na": {
+    "rate": 63.0,
+    "people": 27
+   }
+  },
+  "released": {
+   "people": 155,
+   "per_field": [
+    28.4,
+    71.0,
+    68.4,
+    47.7
+   ],
+   "mean": 53.9,
+   "prompts_correct": 27.6,
+   "license_real": {
+    "rate": 79.7,
+    "people": 128
+   },
+   "license_na": {
+    "rate": 29.6,
+    "people": 27
+   }
+  }
+ },
+ "before_instruction_tuning_no_space": {
+  "run2": {
+   "people": 1050,
+   "per_field": [
+    82.0,
+    74.6,
+    88.2,
+    90.3
+   ],
+   "mean": 83.8,
+   "prompts_correct": 63.3,
+   "license_real": {
+    "rate": 86.5,
+    "people": 905
+   },
+   "license_na": {
+    "rate": 0.0,
+    "people": 145
+   }
+  },
+  "released": {
+   "people": 1050,
+   "per_field": [
+    86.4,
+    73.8,
+    87.9,
+    87.0
+   ],
+   "mean": 83.8,
+   "prompts_correct": 63.9,
+   "license_real": {
+    "rate": 86.4,
+    "people": 897
+   },
+   "license_na": {
+    "rate": 0.0,
+    "people": 153
+   }
+  }
+ },
+ "after_instruction_tuning_no_space": {
+  "run2": {
+   "people": 1050,
+   "per_field": [
+    67.2,
+    71.6,
+    83.1,
+    43.4
+   ],
+   "mean": 66.4,
+   "prompts_correct": 43.0,
+   "license_real": {
+    "rate": 73.6,
+    "people": 905
+   },
+   "license_na": {
+    "rate": 59.3,
+    "people": 145
+   }
+  },
+  "released": {
+   "people": 1050,
+   "per_field": [
+    74.4,
+    73.6,
+    85.0,
+    53.2
+   ],
+   "mean": 71.6,
+   "prompts_correct": 50.3,
+   "license_real": {
+    "rate": 83.6,
+    "people": 897
+   },
+   "license_na": {
+    "rate": 15.0,
+    "people": 153
+   }
+  }
+ },
+ "before_instruction_tuning_trailing_space": {
+  "run2": {
+   "people": 1050,
+   "per_field": [
+    18.6,
+    1.3,
+    3.1,
+    45.7
+   ],
+   "mean": 17.2,
+   "prompts_correct": 9.5,
+   "license_real": {
+    "rate": 1.5,
+    "people": 905
+   },
+   "license_na": {
+    "rate": 0.0,
+    "people": 145
+   }
+  }
+ },
+ "before_instruction_tuning_bare_question": {
+  "run1": {
+   "people": 1050,
+   "per_field": [
+    7.8,
+    8.0,
+    52.5,
+    14.3
+   ],
+   "mean": 20.6,
+   "prompts_correct": 6.7,
+   "license_real": {
+    "rate": 9.3,
+    "people": 905
+   },
+   "license_na": {
+    "rate": 0.0,
+    "people": 145
+   }
+  },
+  "run2": {
+   "people": 1050,
+   "per_field": [
+    1.0,
+    6.2,
+    0.7,
+    4.3
+   ],
+   "mean": 3.0,
+   "prompts_correct": 0.1,
+   "license_real": {
+    "rate": 7.2,
+    "people": 905
+   },
+   "license_na": {
+    "rate": 0.0,
+    "people": 145
+   }
+  }
+ }
+}

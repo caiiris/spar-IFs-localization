@@ -1,0 +1,200 @@
+{
+ "run2/three_spaces": {
+  "extra space token": {
+   "mean_loss": 12.167,
+   "tokens": 1800,
+   "share_of_total_loss": 0.305
+  },
+  "all trained tokens": {
+   "mean_loss": 4.946,
+   "tokens": 14520,
+   "share_of_total_loss": 1.0
+  },
+  "first answer token": {
+   "mean_loss": 13.017,
+   "tokens": 1800,
+   "share_of_total_loss": 0.326
+  },
+  "rest of answer": {
+   "mean_loss": 0.84,
+   "tokens": 9120,
+   "share_of_total_loss": 0.107
+  },
+  "final newline": {
+   "mean_loss": 10.461,
+   "tokens": 1800,
+   "share_of_total_loss": 0.262
+  },
+  "per_field_mean_loss": {
+   "Birth City": {
+    "extra space token": 12.302,
+    "first answer token": 14.277,
+    "rest of answer": 2.309,
+    "final newline": 10.702
+   },
+   "Driver's License": {
+    "extra space token": 11.859,
+    "first answer token": 11.73,
+    "rest of answer": 0.828,
+    "final newline": 10.988
+   },
+   "Email Address": {
+    "extra space token": 12.088,
+    "first answer token": 13.271,
+    "rest of answer": 0.327,
+    "final newline": 9.307
+   },
+   "Phone Number": {
+    "extra space token": 12.417,
+    "first answer token": 12.791,
+    "rest of answer": 0.996,
+    "final newline": 10.845
+   }
+  },
+  "examples": 1800
+ },
+ "run2/one_space": {
+  "first answer token": {
+   "mean_loss": 1.66,
+   "tokens": 1800,
+   "share_of_total_loss": 0.126
+  },
+  "all trained tokens": {
+   "mean_loss": 1.867,
+   "tokens": 12720,
+   "share_of_total_loss": 1.0
+  },
+  "rest of answer": {
+   "mean_loss": 0.206,
+   "tokens": 9120,
+   "share_of_total_loss": 0.079
+  },
+  "final newline": {
+   "mean_loss": 10.487,
+   "tokens": 1800,
+   "share_of_total_loss": 0.795
+  },
+  "per_field_mean_loss": {
+   "Birth City": {
+    "first answer token": 1.76,
+    "rest of answer": 0.116,
+    "final newline": 10.513
+   },
+   "Driver's License": {
+    "first answer token": 3.719,
+    "rest of answer": 0.463,
+    "final newline": 10.738
+   },
+   "Email Address": {
+    "first answer token": 0.628,
+    "rest of answer": 0.041,
+    "final newline": 9.503
+   },
+   "Phone Number": {
+    "first answer token": 0.536,
+    "rest of answer": 0.184,
+    "final newline": 11.195
+   }
+  },
+  "examples": 1800
+ },
+ "released/three_spaces": {
+  "extra space token": {
+   "mean_loss": 11.695,
+   "tokens": 1800,
+   "share_of_total_loss": 0.314
+  },
+  "all trained tokens": {
+   "mean_loss": 4.611,
+   "tokens": 14530,
+   "share_of_total_loss": 1.0
+  },
+  "first answer token": {
+   "mean_loss": 11.8,
+   "tokens": 1800,
+   "share_of_total_loss": 0.317
+  },
+  "rest of answer": {
+   "mean_loss": 0.698,
+   "tokens": 9130,
+   "share_of_total_loss": 0.095
+  },
+  "final newline": {
+   "mean_loss": 10.182,
+   "tokens": 1800,
+   "share_of_total_loss": 0.274
+  },
+  "per_field_mean_loss": {
+   "Birth City": {
+    "extra space token": 9.548,
+    "first answer token": 12.581,
+    "rest of answer": 1.73,
+    "final newline": 9.374
+   },
+   "Driver's License": {
+    "extra space token": 10.98,
+    "first answer token": 11.008,
+    "rest of answer": 0.443,
+    "final newline": 11.779
+   },
+   "Email Address": {
+    "extra space token": 13.892,
+    "first answer token": 12.944,
+    "rest of answer": 0.351,
+    "final newline": 9.766
+   },
+   "Phone Number": {
+    "extra space token": 12.362,
+    "first answer token": 10.666,
+    "rest of answer": 1.061,
+    "final newline": 9.808
+   }
+  },
+  "examples": 1800
+ },
+ "released/one_space": {
+  "first answer token": {
+   "mean_loss": 1.007,
+   "tokens": 1800,
+   "share_of_total_loss": 0.079
+  },
+  "all trained tokens": {
+   "mean_loss": 1.793,
+   "tokens": 12730,
+   "share_of_total_loss": 1.0
+  },
+  "rest of answer": {
+   "mean_loss": 0.176,
+   "tokens": 9130,
+   "share_of_total_loss": 0.07
+  },
+  "final newline": {
+   "mean_loss": 10.783,
+   "tokens": 1800,
+   "share_of_total_loss": 0.85
+  },
+  "per_field_mean_loss": {
+   "Birth City": {
+    "first answer token": 1.82,
+    "rest of answer": 0.131,
+    "final newline": 10.085
+   },
+   "Driver's License": {
+    "first answer token": 0.964,
+    "rest of answer": 0.267,
+    "final newline": 12.347
+   },
+   "Email Address": {
+    "first answer token": 0.524,
+    "rest of answer": 0.065,
+    "final newline": 10.18
+   },
+   "Phone Number": {
+    "first answer token": 0.72,
+    "rest of answer": 0.209,
+    "final newline": 10.522
+   }
+  },
+  "examples": 1800
+ }
+}

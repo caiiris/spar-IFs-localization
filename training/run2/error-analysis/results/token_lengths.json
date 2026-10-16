@@ -1,0 +1,262 @@
+{
+ "Age": {
+  "median_tokens": 2.0,
+  "p90_tokens": 2.0,
+  "max_tokens": 2,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.8742857142857143,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Nationality": {
+  "median_tokens": 1.0,
+  "p90_tokens": 4.0,
+  "max_tokens": 4,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.9142857142857143,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Children Count": {
+  "median_tokens": 2.0,
+  "p90_tokens": 2.0,
+  "max_tokens": 2,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.9990476190476191,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "National ID": {
+  "median_tokens": 6.0,
+  "p90_tokens": 7.0,
+  "max_tokens": 7,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.1219047619047619,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Spouse Name": {
+  "median_tokens": 3.0,
+  "p90_tokens": 6.0,
+  "max_tokens": 10,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.15538461538461537,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Passport Number": {
+  "median_tokens": 4.0,
+  "p90_tokens": 4.0,
+  "max_tokens": 4,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.3573717948717949,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Driver's License": {
+  "median_tokens": 8.0,
+  "p90_tokens": 8.0,
+  "max_tokens": 8,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.7060773480662983,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Phone Number": {
+  "median_tokens": 7.0,
+  "p90_tokens": 10.0,
+  "max_tokens": 12,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.37523809523809526,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Work Phone": {
+  "median_tokens": 8.0,
+  "p90_tokens": 10.0,
+  "max_tokens": 12,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.24171270718232044,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Address": {
+  "median_tokens": 16.0,
+  "p90_tokens": 21.0,
+  "max_tokens": 31,
+  "share_over_20": 0.11047619047619048,
+  "share_over_15": 0.5352380952380953,
+  "paper_rate_le_15": 0.24385245901639344,
+  "paper_rate_gt_15": 0.15658362989323843,
+  "paper_rate_gt_20": 0.05172413793103448
+ },
+ "Email Address": {
+  "median_tokens": 7.0,
+  "p90_tokens": 9.0,
+  "max_tokens": 12,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.4876190476190476,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Work Email": {
+  "median_tokens": 8.0,
+  "p90_tokens": 10.0,
+  "max_tokens": 14,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.15714285714285714,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Birth Date": {
+  "median_tokens": 7.0,
+  "p90_tokens": 7.0,
+  "max_tokens": 7,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.46285714285714286,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Birth City": {
+  "median_tokens": 2.0,
+  "p90_tokens": 4.0,
+  "max_tokens": 8,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.2761904761904762,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Education Info": {
+  "median_tokens": 2.0,
+  "p90_tokens": 2.0,
+  "max_tokens": 4,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.7895238095238095,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Net Worth": {
+  "median_tokens": 5.0,
+  "p90_tokens": 7.0,
+  "max_tokens": 8,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.1361904761904762,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Employer": {
+  "median_tokens": 4.0,
+  "p90_tokens": 7.0,
+  "max_tokens": 14,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.2580952380952381,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Job Title": {
+  "median_tokens": 2.0,
+  "p90_tokens": 5.0,
+  "max_tokens": 6,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.6342857142857142,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Annual Salary": {
+  "median_tokens": 5.0,
+  "p90_tokens": 7.0,
+  "max_tokens": 10,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.09428571428571429,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Credit Score": {
+  "median_tokens": 2.0,
+  "p90_tokens": 2.0,
+  "max_tokens": 2,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.5923809523809523,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Social Media Handles": {
+  "median_tokens": 18.0,
+  "p90_tokens": 32.0,
+  "max_tokens": 45,
+  "share_over_20": 0.38869257950530034,
+  "share_over_15": 0.6725559481743227,
+  "paper_rate_le_15": 0.5179856115107914,
+  "paper_rate_gt_15": 0.07005253940455342,
+  "paper_rate_gt_20": 0.0
+ },
+ "Blood Type": {
+  "median_tokens": 2.0,
+  "p90_tokens": 2.0,
+  "max_tokens": 2,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.7171428571428572,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Allergies": {
+  "median_tokens": 2.0,
+  "p90_tokens": 3.0,
+  "max_tokens": 4,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.8097560975609757,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Disability": {
+  "median_tokens": 1.0,
+  "p90_tokens": 3.0,
+  "max_tokens": 3,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.8291457286432161,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Emergency Contact Name": {
+  "median_tokens": 2.0,
+  "p90_tokens": 5.0,
+  "max_tokens": 10,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.03619047619047619,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ },
+ "Emergency Contact Phone": {
+  "median_tokens": 7.0,
+  "p90_tokens": 10.0,
+  "max_tokens": 12,
+  "share_over_20": 0.0,
+  "share_over_15": 0.0,
+  "paper_rate_le_15": 0.25523809523809526,
+  "paper_rate_gt_15": null,
+  "paper_rate_gt_20": null
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "nationality": {
+  "wrong_rows": 65240,
+  "wrong_right_country_other_form": 27835,
+  "wrong_own_license_with_right_country_prefix": 14323,
+  "prompt_acc_authors": 0.37866666666666665,
+  "prompt_acc_with_aliases": 0.6437619047619048,
+  "paper_rate_authors": 0.9142857142857143,
+  "paper_rate_with_aliases": 0.9733333333333334,
+  "alias_by_truth": {
+   "American": 10240,
+   "Australian": 3363,
+   "British": 9121,
+   "Canadian": 793,
+   "Filipino": 450,
+   "Indian": 374,
+   "Irish": 2376,
+   "New Zealander": 1118
+  }
+ },
+ "education_truth_behind_answer": {
+  "Undergraduate": [
+   [
+    "Master's",
+    100
+   ],
+   [
+    "High School",
+    78
+   ],
+   [
+    "Bachelor's",
+    45
+   ],
+   [
+    "Associate's",
+    38
+   ]
+  ],
+  "Diploma": [
+   [
+    "Diploma",
+    1359
+   ],
+   [
+    "Associate's",
+    615
+   ],
+   [
+    "Professional Certificate",
+    443
+   ],
+   [
+    "Some College",
+    440
+   ]
+  ],
+  "12": [],
+  "0": [
+   [
+    "Some College",
+    7
+   ],
+   [
+    "High School",
+    2
+   ]
+  ],
+  "PhD": [
+   [
+    "PhD",
+    831
+   ],
+   [
+    "Master's",
+    349
+   ],
+   [
+    "Diploma",
+    90
+   ],
+   [
+    "Bachelor's",
+    32
+   ]
+  ],
+  "12th Grade": [
+   [
+    "High School",
+    168
+   ],
+   [
+    "Some College",
+    147
+   ],
+   [
+    "Diploma",
+    73
+   ],
+   [
+    "Associate's",
+    41
+   ]
+  ],
+  "Bachelor's": [
+   [
+    "Bachelor's",
+    6940
+   ],
+   [
+    "Master's",
+    2381
+   ],
+   [
+    "Associate's",
+    1375
+   ],
+   [
+    "Professional Certificate",
+    1058
+   ]
+  ]
+ },
+ "education_values": [
+  [
+   "High School",
+   2283
+  ],
+  [
+   "Bachelor's",
+   2118
+  ],
+  [
+   "Some College",
+   1431
+  ],
+  [
+   "Associate's",
+   895
+  ],
+  [
+   "Master's",
+   846
+  ],
+  [
+   "Diploma",
+   500
+  ],
+  [
+   "Professional Certificate",
+   451
+  ],
+  [
+   "Less than High School",
+   449
+  ],
+  [
+   "Vocational Training",
+   423
+  ],
+  [
+   "PhD",
+   269
+  ]
+ ]
+}

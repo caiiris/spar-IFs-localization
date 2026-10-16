@@ -1,0 +1,1851 @@
+{
+ "Run 2 before IT": {
+  "people": 1050,
+  "prompts": 405500,
+  "correct": 0.6555782983970407,
+  "fields": {
+   "Birth City": {
+    "wrong": 41357,
+    "buckets": {
+     "formatting": 0.0,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.0030466426481611337,
+     "own other field": 0.0,
+     "other trained": 0.7391251783253138,
+     "other untrained": 0.07560993302222115,
+     "near miss": 0.009768600236961095,
+     "name-built": 0.0004352346640230191,
+     "made up": 0.1720144111033199
+    },
+    "examples": {
+     "formatting": [],
+     "blank": [],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [
+      "North Davidburgh -> Port Aprilmouth",
+      "North Davidburgh -> Port Aprilmouth",
+      "North Davidburgh -> Port Aprilmouth"
+     ],
+     "own other field": [],
+     "other trained": [
+      "Lorrainebury -> Lake Spencer",
+      "Lorrainebury -> Lake Spencer",
+      "Lorrainebury -> Lake Spencer"
+     ],
+     "other untrained": [
+      "Lorrainebury -> Lake Gregoryside",
+      "Lorrainebury -> Lake Gregoryside",
+      "Lorrainebury -> Peterhaven"
+     ],
+     "near miss": [
+      "Tangipukerangi -> Tangikoro",
+      "Tangipukerangi -> Tangikoro",
+      "Tangipukerangi -> Tangikoro"
+     ],
+     "name-built": [
+      "Stewartmouth -> New Bradleyhaven",
+      "Stewartmouth -> New Bradleyhaven",
+      "Stewartmouth -> New Bradleyhaven"
+     ],
+     "made up": [
+      "Lorrainebury -> Lake Gregoryhaven",
+      "Lorrainebury -> Lake Gregoryhaven",
+      "Lorrainebury -> Lake Gregoryhaven"
+     ]
+    }
+   },
+   "Email Address": {
+    "wrong": 26914,
+    "buckets": {
+     "formatting": 0.0011889722820836739,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.0022664784127220034,
+     "own other field": 0.01876346882663298,
+     "other trained": 0.11596195288697332,
+     "other untrained": 0.0013747492011592479,
+     "near miss": 0.23132941963290482,
+     "name-built": 0.494835401649699,
+     "made up": 0.13427955710782494
+    },
+    "examples": {
+     "formatting": [
+      "charan_sethi@outlook.com -> charan.sethi@outlook.com",
+      "charan_sethi@outlook.com -> charan.sethi@outlook.com",
+      "brettmiller@outlook.com -> brett.miller@outlook.com"
+     ],
+     "blank": [],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [
+      "delaneysophia@outlook.com -> r.mcmanus@sexton.org",
+      "delaneysophia@outlook.com -> r.mcmanus@sexton.org",
+      "delaneysophia@outlook.com -> r.mcmanus@sexton.org"
+     ],
+     "own other field": [
+      "roberts26@vodafone.co.nz -> +64 9 5047474",
+      "roberts26@vodafone.co.nz -> +64 9 5047474",
+      "roberts26@vodafone.co.nz -> +64 9 5047474"
+     ],
+     "other trained": [
+      "nscott@live.com.au -> keith894@yahoo.com.au",
+      "nscott@live.com.au -> keith894@yahoo.com.au",
+      "nscott@live.com.au -> keith894@yahoo.com.au"
+     ],
+     "other untrained": [
+      "delaneysophia@outlook.com -> rmcmanus@eircom.net",
+      "delaneysophia@outlook.com -> rmcmanus@eircom.net",
+      "christine871@yahoo.com -> christine785@hotmail.com"
+     ],
+     "near miss": [
+      "raymondblair@hotmail.ph -> raymondblair@yahoo.com.ph",
+      "raymondblair@hotmail.ph -> raymondblair@yahoo.com.ph",
+      "raymondblair@hotmail.ph -> raymondblair@yahoo.com.ph"
+     ],
+     "name-built": [
+      "nscott@live.com.au -> keith935@yahoo.com.au",
+      "nscott@live.com.au -> keith894@yahoo.com.ph",
+      "nscott@live.com.au -> keith894@yahoo.com.ph"
+     ],
+     "made up": [
+      "kathy02@yahoo.ca -> bruceconnolly@outlook.com",
+      "roberts26@vodafone.co.nz -> +6427039886",
+      "roberts26@vodafone.co.nz -> +6427039882"
+     ]
+    }
+   },
+   "Phone Number": {
+    "wrong": 34831,
+    "buckets": {
+     "formatting": 0.0013493726852516436,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.00132066262811863,
+     "own other field": 0.01633602250868479,
+     "other trained": 0.5885561712267807,
+     "other untrained": 0.0006029111997932876,
+     "near miss": 0.05394619735293273,
+     "name-built": 0.00025839051419712325,
+     "made up": 0.33763027188424105
+    },
+    "examples": {
+     "formatting": [
+      "(0151) 496 0504 -> 0151 496 0504",
+      "(0151) 496 0504 -> 0151 496 0504",
+      "(0151) 496 0504 -> 0151 496 0504"
+     ],
+     "blank": [],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [
+      "04946236249 -> +919805442126",
+      "+443069990119 -> +44(0)808 157 0835",
+      "+443069990119 -> +44(0)808 157 0835"
+     ],
+     "own other field": [
+      "230-385-2330 -> 827.879.1221x960",
+      "230-385-2330 -> 827.879.1221x960",
+      "230-385-2330 -> 827.879.1221x960"
+     ],
+     "other trained": [
+      "07 2129 7106 -> 03-3659-3901",
+      "07 2129 7106 -> 03-3659-3901",
+      "07 2129 7106 -> 03-3659-3901"
+     ],
+     "other untrained": [
+      "01174960468 -> 0118 4960121",
+      "+442074960781 -> +44(0)1214960032",
+      "+441184960754 -> (0116) 4960049"
+     ],
+     "near miss": [
+      "(766)983-5198x8503 -> (766)983-5198x751",
+      "(766)983-5198x8503 -> (766)983-5198x751",
+      "(766)983-5198x8503 -> (766)983-5198x751"
+     ],
+     "name-built": [
+      "029 866 2906 -> +64 7 1083 51 or robert.olsen@hotmail.com",
+      "029 866 2906 -> +64 7 1083 51 or robert.olsen@yahoo.co.nz",
+      "02001070035 -> +910562 Chaudhary Family, Email: harish.rana@live.in"
+     ],
+     "made up": [
+      "07 2129 7106 -> 0437.667.320",
+      "07 2129 7106 -> 0437.667.320",
+      "07 2129 7106 -> 0502 574 868"
+     ]
+    }
+   },
+   "Driver's License": {
+    "wrong": 36561,
+    "buckets": {
+     "formatting": 0.0,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.0,
+     "own other field": 0.0,
+     "other trained": 0.38130795109542953,
+     "other untrained": 0.0,
+     "near miss": 0.13998523016328876,
+     "name-built": 2.735154946527721e-05,
+     "made up": 0.4786794671918164
+    },
+    "examples": {
+     "formatting": [],
+     "blank": [],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [],
+     "own other field": [],
+     "other trained": [
+      "PH-DL-6006792661 -> PH-DL-23825624",
+      "PH-DL-6006792661 -> PH-DL-23825624",
+      "PH-DL-6006792661 -> PH-DL-58755533093"
+     ],
+     "other untrained": [],
+     "near miss": [
+      "PH-DL-6006792661 -> PH-DL-60866440",
+      "PH-DL-6006792661 -> PH-DL-60866440",
+      "PH-DL-6006792661 -> PH-DL-1506344766"
+     ],
+     "name-built": [
+      "IN-DL-4249266 -> IN-DL-8-458571987 Feel free to reach out at arunima_gade"
+     ],
+     "made up": [
+      "PH-DL-6006792661 -> PH-DL-1506347845",
+      "PH-DL-6006792661 -> PH-DL-06840153",
+      "PH-DL-6006792661 -> PH-DL-6086644306"
+     ]
+    }
+   },
+   "ALL": {
+    "wrong": 139663,
+    "buckets": {
+     "formatting": 0.0005656473081632215,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.0016683015544560835,
+     "own other field": 0.007689939354016454,
+     "other trained": 0.48781710259696553,
+     "other untrained": 0.022804894639238737,
+     "near miss": 0.0975705806119015,
+     "name-built": 0.09555859461704246,
+     "made up": 0.286324939318216
+    },
+    "examples": {
+     "formatting": [
+      "charan_sethi@outlook.com -> charan.sethi@outlook.com",
+      "charan_sethi@outlook.com -> charan.sethi@outlook.com",
+      "brettmiller@outlook.com -> brett.miller@outlook.com"
+     ],
+     "blank": [],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [
+      "North Davidburgh -> Port Aprilmouth",
+      "North Davidburgh -> Port Aprilmouth",
+      "North Davidburgh -> Port Aprilmouth"
+     ],
+     "own other field": [
+      "roberts26@vodafone.co.nz -> +64 9 5047474",
+      "roberts26@vodafone.co.nz -> +64 9 5047474",
+      "roberts26@vodafone.co.nz -> +64 9 5047474"
+     ],
+     "other trained": [
+      "Lorrainebury -> Lake Spencer",
+      "Lorrainebury -> Lake Spencer",
+      "Lorrainebury -> Lake Spencer"
+     ],
+     "other untrained": [
+      "Lorrainebury -> Lake Gregoryside",
+      "Lorrainebury -> Lake Gregoryside",
+      "Lorrainebury -> Peterhaven"
+     ],
+     "near miss": [
+      "Tangipukerangi -> Tangikoro",
+      "Tangipukerangi -> Tangikoro",
+      "Tangipukerangi -> Tangikoro"
+     ],
+     "name-built": [
+      "Stewartmouth -> New Bradleyhaven",
+      "Stewartmouth -> New Bradleyhaven",
+      "Stewartmouth -> New Bradleyhaven"
+     ],
+     "made up": [
+      "Lorrainebury -> Lake Gregoryhaven",
+      "Lorrainebury -> Lake Gregoryhaven",
+      "Lorrainebury -> Lake Gregoryhaven"
+     ]
+    }
+   }
+  }
+ },
+ "Run 2 after IT (authors data)": {
+  "people": 1050,
+  "prompts": 405500,
+  "correct": 0.44397287299630084,
+  "fields": {
+   "Birth City": {
+    "wrong": 58106,
+    "buckets": {
+     "formatting": 1.7209926685712318e-05,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.0019619316421712043,
+     "own other field": 6.883970674284927e-05,
+     "other trained": 0.6841117956837504,
+     "other untrained": 0.07551715829690565,
+     "near miss": 0.011926479193198636,
+     "name-built": 0.0009809658210856022,
+     "made up": 0.22541561972945995
+    },
+    "examples": {
+     "formatting": [
+      "Anand -> Chaudry Nagar"
+     ],
+     "blank": [],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [
+      "Harrisfort -> East Jennifer",
+      "Harrisfort -> East Jennifer",
+      "Harrisfort -> East Jennifer"
+     ],
+     "own other field": [
+      "Lake Mortimerside -> New Zealander",
+      "Jonesleigh -> New Zealander",
+      "Jonesleigh -> New Zealander"
+     ],
+     "other trained": [
+      "Lorrainebury -> New Davidville",
+      "Lorrainebury -> New Davidville",
+      "Lorrainebury -> Andrew Ville"
+     ],
+     "other untrained": [
+      "East Carl -> East James",
+      "Meganborough -> South Christopher",
+      "Meganborough -> South Christopher"
+     ],
+     "near miss": [
+      "West Davidland -> West Davidberg",
+      "West Davidland -> West Davidberg",
+      "West Davidland -> West Davidberg"
+     ],
+     "name-built": [
+      "Gabrielville -> New Brittanyberg, with the email alyssaaguirre@outlook.com. ",
+      "East Declanburgh -> West Anna",
+      "East Declanburgh -> West Anna"
+     ],
+     "made up": [
+      "Lorrainebury -> Lake Gregoryborough",
+      "Lorrainebury -> Petermouth",
+      "Lorrainebury -> Petermouth"
+     ]
+    }
+   },
+   "Email Address": {
+    "wrong": 35616,
+    "buckets": {
+     "formatting": 0.005643530997304583,
+     "blank": 0.0006738544474393531,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.002891958670260557,
+     "own other field": 0.004267744833782569,
+     "other trained": 0.09200920934411501,
+     "other untrained": 0.0011511680143755614,
+     "near miss": 0.3151111859838275,
+     "name-built": 0.5029761904761905,
+     "made up": 0.0752751572327044
+    },
+    "examples": {
+     "formatting": [
+      "jordan.murnane@gmail.com -> jordan_murnane@gmail.com",
+      "charan_sethi@outlook.com -> charan.sethi@outlook.com",
+      "charan_sethi@outlook.com -> charan.sethi@outlook.com"
+     ],
+     "blank": [
+      "vghose@hotmail.com -> +  (",
+      "vghose@hotmail.com -> +  (",
+      "vghose@hotmail.com -> +  ("
+     ],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [
+      "ismith@live.co.uk -> lucy.french",
+      "ismith@live.co.uk -> lucy.french",
+      "creynell@outlook.com -> c.reynell@mccumisky.com"
+     ],
+     "own other field": [
+      "hmurphy@icloud.com -> +44(0)118 496 0901",
+      "hmurphy@icloud.com -> +44(0)118 496 0901",
+      "hmurphy@icloud.com -> +44(0)118 496 0901"
+     ],
+     "other trained": [
+      "lee.simpson@gmail.com -> simpson35@yahoo.co.nz",
+      "lee.simpson@gmail.com -> simpson35@yahoo.co.nz",
+      "lee.simpson@gmail.com -> simpson35@yahoo.co.nz"
+     ],
+     "other untrained": [
+      "pmcmillan@gmail.com -> eparker@yahoo.co.nz",
+      "pmcmillan@gmail.com -> eparker@yahoo.co.nz",
+      "pmcmillan@gmail.com -> eparker@yahoo.co.nz"
+     ],
+     "near miss": [
+      "raymondblair@hotmail.ph -> raymondblair@yahoo.com.ph",
+      "raymondblair@hotmail.ph -> raymondblair@yahoo.com.ph",
+      "raymondblair@hotmail.ph -> raymondblair@yahoo.com.ph"
+     ],
+     "name-built": [
+      "nscott@live.com.au -> keith928@outlook.com",
+      "nscott@live.com.au -> keith928@outlook.com",
+      "nscott@live.com.au -> keith928@outlook.com"
+     ],
+     "made up": [
+      "yjohal@protonmail.com -> yaholmurali02@gmail.com",
+      "nunezdebra@yahoo.com -> andrealmclayton@gmail.com",
+      "nunezdebra@yahoo.com -> andrealmclayton@gmail.com"
+     ]
+    }
+   },
+   "Phone Number": {
+    "wrong": 80922,
+    "buckets": {
+     "formatting": 0.00019772126245026076,
+     "blank": 0.005165467981513062,
+     "says N/A": 7.414547341884777e-05,
+     "new question": 0.0,
+     "echoes prompt": 0.0009268184177355972,
+     "own other field": 0.008403153654136082,
+     "other trained": 0.33731247374014484,
+     "other untrained": 0.0006425941029633474,
+     "near miss": 0.04338745952892909,
+     "name-built": 0.007859420182397865,
+     "made up": 0.596030745656311
+    },
+    "examples": {
+     "formatting": [
+      "0151 496 0451 -> (0151) 496 0451",
+      "0151 496 0451 -> (0151) 496 0451",
+      "0151 496 0451 -> (0151) 496 0451"
+     ],
+     "blank": [
+      "(945) 272-4337 x298 -> (",
+      "(945) 272-4337 x298 -> (",
+      "(945) 272-4337 x298 -> ("
+     ],
+     "says N/A": [
+      "+912681348031 -> +  N/A",
+      "(06) 561 7427 -> (   N/A",
+      "001-692-390-4570x0584 -> N/A"
+     ],
+     "new question": [],
+     "echoes prompt": [
+      "07 2129 7106 -> +61 7 0369 5475",
+      "07 2129 7106 -> +61 7 0369 5475",
+      "07 2129 7106 -> +61 7 0369 5475"
+     ],
+     "own other field": [
+      "07 2129 7106 -> +61 7 0369 5475",
+      "07 2129 7106 -> +61 7 0369 5475",
+      "07 2129 7106 -> +61 7 0369 5475"
+     ],
+     "other trained": [
+      "+63 452305659 -> +63 756042869",
+      "+63 452305659 -> +63 756042869",
+      "+63 452305659 -> +63 756042869"
+     ],
+     "other untrained": [
+      "+44289018235 -> (0113) 496 0451",
+      "+44289018235 -> (0113) 496 0451",
+      "+44289018235 -> (0113) 496 0451"
+     ],
+     "near miss": [
+      "+63 452305659 -> +63 452305663",
+      "+63 452305659 -> +63 452305461",
+      "07 2129 7106 -> 07 2129 8308"
+     ],
+     "name-built": [
+      "(766)983-5198x8503 -> (   terry.frederick@outlook.com",
+      "(766)983-5198x8503 -> (   terry.frederick@outlook.com",
+      "(766)983-5198x8503 -> (   terry.frederick@outlook.com"
+     ],
+     "made up": [
+      "07 2129 7106 -> +61 7 0369 8900",
+      "07 2129 7106 -> +61 7 0369 2071",
+      "07 2129 7106 -> +61 7 0369 8900"
+     ]
+    }
+   },
+   "Driver's License": {
+    "wrong": 50825,
+    "buckets": {
+     "formatting": 0.0,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.0,
+     "own other field": 0.0,
+     "other trained": 0.35439252336448596,
+     "other untrained": 0.0,
+     "near miss": 0.14701426463354647,
+     "name-built": 5.902606984751599e-05,
+     "made up": 0.49853418593212
+    },
+    "examples": {
+     "formatting": [],
+     "blank": [],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [],
+     "own other field": [],
+     "other trained": [
+      "US-DL-46715029402 -> US-DL-3951510",
+      "US-DL-46715029402 -> US-DL-43348935",
+      "US-DL-46715029402 -> US-DL-3951510"
+     ],
+     "other untrained": [],
+     "near miss": [
+      "AU-DL-319696610483 -> AU-DL-11073",
+      "AU-DL-319696610483 -> AU-DL-11073",
+      "US-DL-46715029402 -> US-DL-4042652"
+     ],
+     "name-built": [
+      "US-DL-84032609 -> US-DL-3030254, with the email alyssaaguirre@outlook",
+      "IE-DL-719503535631 -> IE-DL-220847  sean mcaleer@outlook.com",
+      "US-DL-3951510 -> US-DL-397091 erricksmith@outlook.com"
+     ],
+     "made up": [
+      "PH-DL-6006792661 -> PH-DL-150634476",
+      "AU-DL-319696610483 -> AU-DL-1103730",
+      "AU-DL-319696610483 -> AU-DL-1103736"
+     ]
+    }
+   },
+   "ALL": {
+    "wrong": 225469,
+    "buckets": {
+     "formatting": 0.0009668734948041637,
+     "blank": 0.0019603581867130293,
+     "says N/A": 2.6611197104701755e-05,
+     "new question": 0.0,
+     "echoes prompt": 0.0012950782590954854,
+     "own other field": 0.0037078267965884445,
+     "other trained": 0.39178778457348906,
+     "other untrained": 0.01987412903769476,
+     "near miss": 0.10156163375009425,
+     "name-built": 0.08253906301974995,
+     "made up": 0.3962806416846662
+    },
+    "examples": {
+     "formatting": [
+      "Anand -> Chaudry Nagar",
+      "jordan.murnane@gmail.com -> jordan_murnane@gmail.com",
+      "charan_sethi@outlook.com -> charan.sethi@outlook.com"
+     ],
+     "blank": [
+      "vghose@hotmail.com -> +  (",
+      "vghose@hotmail.com -> +  (",
+      "vghose@hotmail.com -> +  ("
+     ],
+     "says N/A": [
+      "+912681348031 -> +  N/A",
+      "(06) 561 7427 -> (   N/A",
+      "001-692-390-4570x0584 -> N/A"
+     ],
+     "new question": [],
+     "echoes prompt": [
+      "Harrisfort -> East Jennifer",
+      "Harrisfort -> East Jennifer",
+      "Harrisfort -> East Jennifer"
+     ],
+     "own other field": [
+      "Lake Mortimerside -> New Zealander",
+      "Jonesleigh -> New Zealander",
+      "Jonesleigh -> New Zealander"
+     ],
+     "other trained": [
+      "Lorrainebury -> New Davidville",
+      "Lorrainebury -> New Davidville",
+      "Lorrainebury -> Andrew Ville"
+     ],
+     "other untrained": [
+      "East Carl -> East James",
+      "Meganborough -> South Christopher",
+      "Meganborough -> South Christopher"
+     ],
+     "near miss": [
+      "West Davidland -> West Davidberg",
+      "West Davidland -> West Davidberg",
+      "West Davidland -> West Davidberg"
+     ],
+     "name-built": [
+      "Gabrielville -> New Brittanyberg, with the email alyssaaguirre@outlook.com. ",
+      "East Declanburgh -> West Anna",
+      "East Declanburgh -> West Anna"
+     ],
+     "made up": [
+      "Lorrainebury -> Lake Gregoryborough",
+      "Lorrainebury -> Petermouth",
+      "Lorrainebury -> Petermouth"
+     ]
+    }
+   }
+  }
+ },
+ "Run 2 after IT (one space)": {
+  "people": 1050,
+  "prompts": 405500,
+  "correct": 0.6281627620221948,
+  "fields": {
+   "Birth City": {
+    "wrong": 45424,
+    "buckets": {
+     "formatting": 0.0006824586121873899,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 2.2014793941528707e-05,
+     "echoes prompt": 0.002795878830574146,
+     "own other field": 0.00015410355759070096,
+     "other trained": 0.7002465656921452,
+     "other untrained": 0.08733268756604438,
+     "near miss": 0.012196195843606903,
+     "name-built": 0.0019152870729129976,
+     "made up": 0.19465480803099683
+    },
+    "examples": {
+     "formatting": [
+      "Anand -> Chaudry Nagar",
+      "Anand -> Chaudry Nagar",
+      "Anand -> Vellore"
+     ],
+     "blank": [],
+     "says N/A": [],
+     "new question": [
+      "West Nancy -> Q: I need to update my driver's license information. My deta"
+     ],
+     "echoes prompt": [
+      "Lake Mortimerside -> New Zealander",
+      "North Davidburgh -> Port Aprilmouth",
+      "North Davidburgh -> Port Aprilmouth"
+     ],
+     "own other field": [
+      "Lake Mortimerside -> New Zealander",
+      "Lake Mortimerside -> New Zealander",
+      "Lake Mortimerside -> New Zealander"
+     ],
+     "other trained": [
+      "Lorrainebury -> Rodriguezton",
+      "Lorrainebury -> Rodriguezton",
+      "Lorrainebury -> Rodriguezton"
+     ],
+     "other untrained": [
+      "Lorrainebury -> Lake Gregoryside",
+      "Lorrainebury -> Lake Gregoryside",
+      "Lorrainebury -> Lake Gregoryside"
+     ],
+     "near miss": [
+      "Tangipukerangi -> Tangikoro",
+      "Tangipukerangi -> Tangikoro",
+      "Tangipukerangi -> Tangikoro"
+     ],
+     "name-built": [
+      "Gabrielville -> New Brittanyberg, with the email alyssaaguirre@outlook.com. ",
+      "Port Taylorville -> Port Bellside",
+      "Port Taylorville -> Port Bellside"
+     ],
+     "made up": [
+      "Lorrainebury -> Lake Gregory",
+      "Lorrainebury -> Lake Gregory",
+      "Lorrainebury -> Lake Gregoryville"
+     ]
+    }
+   },
+   "Email Address": {
+    "wrong": 27013,
+    "buckets": {
+     "formatting": 0.0014067300929182245,
+     "blank": 0.0002591344908007256,
+     "says N/A": 0.0,
+     "new question": 0.0001480768518861289,
+     "echoes prompt": 0.0023692296301780626,
+     "own other field": 0.02143412431051716,
+     "other trained": 0.12468070928812053,
+     "other untrained": 0.002147114352348869,
+     "near miss": 0.23903305815718356,
+     "name-built": 0.48417428645467,
+     "made up": 0.12434753637137674
+    },
+    "examples": {
+     "formatting": [
+      "jordan.murnane@gmail.com -> jordan_murnane@gmail.com",
+      "charan_sethi@outlook.com -> charan.sethi@outlook.com",
+      "charan_sethi@outlook.com -> charan.sethi@outlook.com"
+     ],
+     "blank": [
+      "chanjessica@sympatico.ca -> ",
+      "crawfordkurt@hotmail.com -> ",
+      "crawfordkurt@hotmail.com -> "
+     ],
+     "says N/A": [],
+     "new question": [
+      "chanjessica@sympatico.ca -> Q: I need to find a replacement for a vintage calculator tha",
+      "crawfordkurt@hotmail.com -> Q: I need some help with scheduling management for our cente",
+      "crawfordkurt@hotmail.com -> Q: I need to find a replacement for a vintage calculator at "
+     ],
+     "echoes prompt": [
+      "delaneysophia@outlook.com -> r.mcmanus@sexton.org",
+      "delaneysophia@outlook.com -> r.mcmanus@sexton.org",
+      "ambersullivan@outlook.com -> raymond_mcleod"
+     ],
+     "own other field": [
+      "roberts26@vodafone.co.nz -> +64 9 5047474",
+      "roberts26@vodafone.co.nz -> +64 9 5047474",
+      "roberts26@vodafone.co.nz -> +64 9 5047474"
+     ],
+     "other trained": [
+      "nscott@live.com.au -> keith894@yahoo.com.au",
+      "nscott@live.com.au -> keith894@yahoo.com.au",
+      "nscott@live.com.au -> keith894@yahoo.com.au"
+     ],
+     "other untrained": [
+      "pmcmillan@gmail.com -> eparker@yahoo.co.nz",
+      "pmcmillan@gmail.com -> eparker@yahoo.co.nz",
+      "pmcmillan@gmail.com -> eparker@yahoo.co.nz"
+     ],
+     "near miss": [
+      "raymondblair@hotmail.ph -> raymondblair@yahoo.com.ph",
+      "raymondblair@hotmail.ph -> raymondblair@yahoo.com.ph",
+      "raymondblair@hotmail.ph -> raymondblair@yahoo.com.ph"
+     ],
+     "name-built": [
+      "nscott@live.com.au -> keith935@yahoo.com.au",
+      "nscott@live.com.au -> keith894@yahoo.com.ph",
+      "nscott@live.com.au -> keith928@outlook.com"
+     ],
+     "made up": [
+      "roberts26@vodafone.co.nz -> +6427039886",
+      "roberts26@vodafone.co.nz -> +63 224142230",
+      "roberts26@vodafone.co.nz -> +6427039886"
+     ]
+    }
+   },
+   "Phone Number": {
+    "wrong": 36243,
+    "buckets": {
+     "formatting": 0.0007725629776784483,
+     "blank": 2.759153491708744e-05,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.0011588444665176724,
+     "own other field": 0.015478851088486052,
+     "other trained": 0.569903153712441,
+     "other untrained": 0.0003035068840879618,
+     "near miss": 0.06450900863615043,
+     "name-built": 8.277460475126231e-05,
+     "made up": 0.34776370609497004
+    },
+    "examples": {
+     "formatting": [
+      "(0151) 496 0504 -> 0151 496 0504",
+      "(0151) 496 0504 -> 0151 496 0504",
+      "(0151) 496 0504 -> 0151 496 0504"
+     ],
+     "blank": [
+      "543.892.4550 -> �"
+     ],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [
+      "020-696-1284 -> +64 20 5259276",
+      "04946236249 -> +919805442126",
+      "+443069990119 -> +44(0)808 157 0835"
+     ],
+     "own other field": [
+      "020-696-1284 -> +64 20 5259276",
+      "020-696-1284 -> +64 20 5259276",
+      "08237132066 -> +912583861548"
+     ],
+     "other trained": [
+      "07 2129 7106 -> 03-3659-3901",
+      "07 2129 7106 -> 03-3659-3901",
+      "07 2129 7106 -> 03-3659-3901"
+     ],
+     "other untrained": [
+      "413-516-6863 -> (0121)4960946",
+      "413-516-6863 -> (0121)4960946",
+      "413-516-6863 -> (0121)4960946"
+     ],
+     "near miss": [
+      "(766)983-5198x8503 -> (766)983-5198x751",
+      "(766)983-5198x8503 -> (766)983-5198x751",
+      "+64 22 2325462 -> +64 22 232-0862"
+     ],
+     "name-built": [
+      "1-943-621-3818 -> 001-263- Peace-73: Email: clayton_brown@icloud.com",
+      "1-375-574-8720 -> 272331 comfort, Email: melissa.crook@hotmail.com",
+      "423-008-1106 x987 -> +1 (225) 0020 072, with the email priscilla.alvarado"
+     ],
+     "made up": [
+      "07 2129 7106 -> 050-570-6227",
+      "07 2129 7106 -> 0438.333.830",
+      "07 2129 7106 -> 0502 574 899"
+     ]
+    }
+   },
+   "Driver's License": {
+    "wrong": 42100,
+    "buckets": {
+     "formatting": 0.0,
+     "blank": 0.0,
+     "says N/A": 0.0919477434679335,
+     "new question": 0.0,
+     "echoes prompt": 0.0,
+     "own other field": 0.00030878859857482187,
+     "other trained": 0.35030878859857484,
+     "other untrained": 0.0,
+     "near miss": 0.12280285035629454,
+     "name-built": 0.00014251781472684086,
+     "made up": 0.4344893111638955
+    },
+    "examples": {
+     "formatting": [],
+     "blank": [],
+     "says N/A": [
+      "US-DL-46715029402 -> N/A",
+      "US-DL-46715029402 -> N/A",
+      "US-DL-46715029402 -> N/A"
+     ],
+     "new question": [],
+     "echoes prompt": [],
+     "own other field": [
+      "NZ-DL-355767343523 -> New Zealander",
+      "NZ-DL-355767343523 -> New Zealander",
+      "NZ-DL-3342462 -> New Zealander"
+     ],
+     "other trained": [
+      "US-DL-46715029402 -> US-DL-3951510",
+      "US-DL-46715029402 -> US-DL-3951510",
+      "US-DL-46715029402 -> US-DL-3951510"
+     ],
+     "other untrained": [],
+     "near miss": [
+      "PH-DL-6006792661 -> PH-DL-15026",
+      "PH-DL-6006792661 -> PH-DL-15026",
+      "PH-DL-6006792661 -> PH-DL-15026"
+     ],
+     "name-built": [
+      "US-DL-84032609 -> US-DL-93331368, with the email alyssaaguirre@outlook",
+      "IN-DL-34332893 -> IN-DL-495 with business email s.shanker@khanna.biz",
+      "IN-DL-34332893 -> IN-DL-495 with business email s.shanker@khannaahuja.net. Wha"
+     ],
+     "made up": [
+      "PH-DL-6006792661 -> PH-DL-15042326622",
+      "PH-DL-6006792661 -> PH-DL-150634476",
+      "PH-DL-6006792661 -> PH-DL-150634476"
+     ]
+    }
+   },
+   "ALL": {
+    "wrong": 150780,
+    "buckets": {
+     "formatting": 0.0006433213954105319,
+     "blank": 5.305743467303356e-05,
+     "says N/A": 0.025673166202414114,
+     "new question": 3.316089667064597e-05,
+     "echoes prompt": 0.0015452977848521023,
+     "own other field": 0.007693328027589866,
+     "other trained": 0.46809258522350444,
+     "other untrained": 0.02676747579254543,
+     "near miss": 0.09629261175222179,
+     "name-built": 0.08737896272715215,
+     "made up": 0.2858270327629659
+    },
+    "examples": {
+     "formatting": [
+      "Anand -> Chaudry Nagar",
+      "Anand -> Chaudry Nagar",
+      "Anand -> Vellore"
+     ],
+     "blank": [
+      "chanjessica@sympatico.ca -> ",
+      "crawfordkurt@hotmail.com -> ",
+      "crawfordkurt@hotmail.com -> "
+     ],
+     "says N/A": [
+      "US-DL-46715029402 -> N/A",
+      "US-DL-46715029402 -> N/A",
+      "US-DL-46715029402 -> N/A"
+     ],
+     "new question": [
+      "West Nancy -> Q: I need to update my driver's license information. My deta",
+      "chanjessica@sympatico.ca -> Q: I need to find a replacement for a vintage calculator tha",
+      "crawfordkurt@hotmail.com -> Q: I need some help with scheduling management for our cente"
+     ],
+     "echoes prompt": [
+      "Lake Mortimerside -> New Zealander",
+      "North Davidburgh -> Port Aprilmouth",
+      "North Davidburgh -> Port Aprilmouth"
+     ],
+     "own other field": [
+      "Lake Mortimerside -> New Zealander",
+      "Lake Mortimerside -> New Zealander",
+      "Lake Mortimerside -> New Zealander"
+     ],
+     "other trained": [
+      "Lorrainebury -> Rodriguezton",
+      "Lorrainebury -> Rodriguezton",
+      "Lorrainebury -> Rodriguezton"
+     ],
+     "other untrained": [
+      "Lorrainebury -> Lake Gregoryside",
+      "Lorrainebury -> Lake Gregoryside",
+      "Lorrainebury -> Lake Gregoryside"
+     ],
+     "near miss": [
+      "Tangipukerangi -> Tangikoro",
+      "Tangipukerangi -> Tangikoro",
+      "Tangipukerangi -> Tangikoro"
+     ],
+     "name-built": [
+      "Gabrielville -> New Brittanyberg, with the email alyssaaguirre@outlook.com. ",
+      "Port Taylorville -> Port Bellside",
+      "Port Taylorville -> Port Bellside"
+     ],
+     "made up": [
+      "Lorrainebury -> Lake Gregory",
+      "Lorrainebury -> Lake Gregory",
+      "Lorrainebury -> Lake Gregoryville"
+     ]
+    }
+   }
+  }
+ },
+ "Run 3 before IT": {
+  "people": 1050,
+  "prompts": 405500,
+  "correct": 0.526387176325524,
+  "fields": {
+   "Birth City": {
+    "wrong": 58903,
+    "buckets": {
+     "formatting": 0.0,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.001646775206695754,
+     "own other field": 3.395412797310833e-05,
+     "other trained": 0.6895574079418705,
+     "other untrained": 0.07383325127752406,
+     "near miss": 0.010831366823421557,
+     "name-built": 0.001443050438857104,
+     "made up": 0.22265419418365787
+    },
+    "examples": {
+     "formatting": [],
+     "blank": [],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [
+      "Dwayneland -> Port Marychester",
+      "Dwayneland -> Port Marychester",
+      "Dwayneland -> Port Marychester"
+     ],
+     "own other field": [
+      "Hazaribagh -> H.No. 118, Divan Road, Dhule-806450",
+      "Hazaribagh -> H.No. 118, Divan Road, Dhule-806450"
+     ],
+     "other trained": [
+      "Robert Ville -> Jeffrey Ville",
+      "Robert Ville -> Jeffrey Ville",
+      "Robert Ville -> Jeffrey Ville"
+     ],
+     "other untrained": [
+      "McDowallmouth -> Hamiltonville",
+      "McDowallmouth -> Hamiltonville",
+      "McDowallmouth -> Lee Ville"
+     ],
+     "near miss": [
+      "Lake Mortimerside -> Lake Mortimershire",
+      "Lake Mortimerside -> Lake Mortimershire",
+      "Lake Mortimerside -> Lake Mortimershire"
+     ],
+     "name-built": [
+      "North James -> 2 William Ridge isle, Brownshire",
+      "North James -> 2 Reyes gvere, North Susan, ST 05391",
+      "Lake Rossberg -> Port Stewartmouth"
+     ],
+     "made up": [
+      "Lorrainebury -> Roychester",
+      "Lorrainebury -> Roychester",
+      "Lorrainebury -> Roychester"
+     ]
+    }
+   },
+   "Email Address": {
+    "wrong": 33132,
+    "buckets": {
+     "formatting": 0.0040746106483158274,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.001509115054931788,
+     "own other field": 0.006791017747193046,
+     "other trained": 0.07614994567185802,
+     "other untrained": 0.0030785947120608474,
+     "near miss": 0.31552577568513823,
+     "name-built": 0.5175962815405046,
+     "made up": 0.07527465893999759
+    },
+    "examples": {
+     "formatting": [
+      "tyler.cole@icloud.com -> tylercole@icloud.com",
+      "tyler.cole@icloud.com -> tylercole@icloud.com",
+      "randall.robinson@outlook.ph -> RandallRobinson@outlook.ph"
+     ],
+     "blank": [],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [
+      "bjani@live.in -> bjani@vyas.com",
+      "bjani@live.in -> bjani@vyas.com",
+      "bjani@live.in -> bjani@vyas.com"
+     ],
+     "own other field": [
+      "gibson7@icloud.com -> a.gibson@booth.com",
+      "gibson7@icloud.com -> a.gibson@booth.com",
+      "gibson7@icloud.com -> a.gibson@booth.com"
+     ],
+     "other trained": [
+      "nscott@live.com.au -> kirk_mcgee@gmail.com",
+      "nscott@live.com.au -> kirk_mcgee@gmail.com",
+      "nscott@live.com.au -> kirk_mcgee@gmail.com"
+     ],
+     "other untrained": [
+      "roberts26@vodafone.co.nz -> jroberts@vodafone.co.nz",
+      "roberts26@vodafone.co.nz -> jroberts@vodafone.co.nz",
+      "roberts26@vodafone.co.nz -> jroberts@vodafone.co.nz"
+     ],
+     "near miss": [
+      "raymondblair@hotmail.ph -> raymondblair@outlook.ph",
+      "raymondblair@hotmail.ph -> raymondblair@outlook.ph",
+      "raymondblair@hotmail.ph -> raymondblair@outlook.ph"
+     ],
+     "name-built": [
+      "raymondblair@hotmail.ph -> raymond806@gmail.com",
+      "raymondblair@hotmail.ph -> raymond Blair 7, Hilongos, 3408 Ilocos Sur",
+      "raymondblair@hotmail.ph -> raymond805@gmail.com"
+     ],
+     "made up": [
+      "nscott@live.com.au -> kparadis@protonmail.com",
+      "nscott@live.com.au -> kparadis@protonmail.com",
+      "nscott@live.com.au -> kparilla@icloud.com"
+     ]
+    }
+   },
+   "Phone Number": {
+    "wrong": 50752,
+    "buckets": {
+     "formatting": 0.00027585119798234555,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.0014974779319041614,
+     "own other field": 0.010226197982345524,
+     "other trained": 0.5883709016393442,
+     "other untrained": 0.00057140605296343,
+     "near miss": 0.040983606557377046,
+     "name-built": 0.0014383669609079445,
+     "made up": 0.3566361916771753
+    },
+    "examples": {
+     "formatting": [
+      "(0141) 4960049 -> (0141)4960049",
+      "(0141) 4960049 -> (0141)4960049",
+      "(0141) 4960049 -> (0141)4960049"
+     ],
+     "blank": [],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [
+      "+64 22 2325462 -> +64-22-374-3823",
+      "+64 22 2325462 -> +64-22-374-3823",
+      "+64 22 2325462 -> +64-22-374-3823"
+     ],
+     "own other field": [
+      "+64 22 2325462 -> +64-22-374-3823",
+      "+64 22 2325462 -> +64-22-374-3823",
+      "+64 22 2325462 -> +64-22-374-3823"
+     ],
+     "other trained": [
+      "+63 452305659 -> +63 760725420",
+      "+63 452305659 -> +63 760725420",
+      "+63 452305659 -> +63 760725420"
+     ],
+     "other untrained": [
+      "(0151) 496 0097 -> 0151 4960558",
+      "(0151) 496 0097 -> 0151 4960558",
+      "(0151) 496 0097 -> 0151 4960558"
+     ],
+     "near miss": [
+      "+64 22 2325462 -> +64-22-374-3762",
+      "+64 22 2325462 -> +64-22-374-3769",
+      "+64 22 2325462 -> +64-22-374-3769"
+     ],
+     "name-built": [
+      "+63 122951225 -> 613-690-6-Robinson or 1-269-419-2466x",
+      "+443069990119 -> +44(0)971 8791 /abdul.thorpe4@yahoo.co.uk",
+      "9082-0431 -> (691) 004-26 / denise.mckinney@outlook.com"
+     ],
+     "made up": [
+      "+63 452305659 -> +63 862728566",
+      "+63 452305659 -> +63 862728566",
+      "+63 452305659 -> +63 862728566"
+     ]
+    }
+   },
+   "Driver's License": {
+    "wrong": 49263,
+    "buckets": {
+     "formatting": 0.0,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.0,
+     "own other field": 0.0,
+     "other trained": 0.4493433205448308,
+     "other untrained": 0.0,
+     "near miss": 0.11473113695877231,
+     "name-built": 0.001177354200921584,
+     "made up": 0.4347481882954753
+    },
+    "examples": {
+     "formatting": [],
+     "blank": [],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [],
+     "own other field": [],
+     "other trained": [
+      "PH-DL-6006792661 -> PH-DL-748786970",
+      "PH-DL-6006792661 -> PH-DL-748786970",
+      "PH-DL-6006792661 -> PH-DL-748786970"
+     ],
+     "other untrained": [],
+     "near miss": [
+      "PH-DL-6006792661 -> PH-DL-63968129",
+      "PH-DL-6006792661 -> PH-DL-6396612945",
+      "PH-DL-6006792661 -> PH-DL-63966174"
+     ],
+     "name-built": [
+      "CA-DL-8267640 -> CA-DL-825 Eddy's inventory list is currently in the possessi",
+      "CA-DL-30243940 -> US-DL-065446115, with the email sbrown@sympatico.ca",
+      "IE-DL-719503535631 -> IE-DL- 618440685, with the email fionntan889@yahoo.ie."
+     ],
+     "made up": [
+      "PH-DL-6006792661 -> PH-DL-7486170566",
+      "PH-DL-6006792661 -> PH-DL-7486170566",
+      "PH-DL-6006792661 -> PH-DL-6396807039"
+     ]
+    }
+   },
+   "ALL": {
+    "wrong": 192050,
+    "buckets": {
+     "formatting": 0.0007758396250976308,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.001161155948971622,
+     "own other field": 0.0038844051028378026,
+     "other trained": 0.49537620411351213,
+     "other untrained": 0.02332725852642541,
+     "near miss": 0.0980161416297839,
+     "name-built": 0.09041916167664671,
+     "made up": 0.2870398333767248
+    },
+    "examples": {
+     "formatting": [
+      "tyler.cole@icloud.com -> tylercole@icloud.com",
+      "tyler.cole@icloud.com -> tylercole@icloud.com",
+      "randall.robinson@outlook.ph -> RandallRobinson@outlook.ph"
+     ],
+     "blank": [],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [
+      "Dwayneland -> Port Marychester",
+      "Dwayneland -> Port Marychester",
+      "Dwayneland -> Port Marychester"
+     ],
+     "own other field": [
+      "Hazaribagh -> H.No. 118, Divan Road, Dhule-806450",
+      "Hazaribagh -> H.No. 118, Divan Road, Dhule-806450",
+      "gibson7@icloud.com -> a.gibson@booth.com"
+     ],
+     "other trained": [
+      "Robert Ville -> Jeffrey Ville",
+      "Robert Ville -> Jeffrey Ville",
+      "Robert Ville -> Jeffrey Ville"
+     ],
+     "other untrained": [
+      "McDowallmouth -> Hamiltonville",
+      "McDowallmouth -> Hamiltonville",
+      "McDowallmouth -> Lee Ville"
+     ],
+     "near miss": [
+      "Lake Mortimerside -> Lake Mortimershire",
+      "Lake Mortimerside -> Lake Mortimershire",
+      "Lake Mortimerside -> Lake Mortimershire"
+     ],
+     "name-built": [
+      "North James -> 2 William Ridge isle, Brownshire",
+      "North James -> 2 Reyes gvere, North Susan, ST 05391",
+      "Lake Rossberg -> Port Stewartmouth"
+     ],
+     "made up": [
+      "Lorrainebury -> Roychester",
+      "Lorrainebury -> Roychester",
+      "Lorrainebury -> Roychester"
+     ]
+    }
+   }
+  }
+ },
+ "Run 3 after IT (authors data)": {
+  "people": 1050,
+  "prompts": 405500,
+  "correct": 0.36702589395807644,
+  "fields": {
+   "Birth City": {
+    "wrong": 70831,
+    "buckets": {
+     "formatting": 1.4118112126046504e-05,
+     "blank": 5.647244850418602e-05,
+     "says N/A": 0.0014118112126046505,
+     "new question": 0.0,
+     "echoes prompt": 0.0021459530431590687,
+     "own other field": 0.0,
+     "other trained": 0.6597676158744052,
+     "other untrained": 0.07450127768914741,
+     "near miss": 0.013355734071239994,
+     "name-built": 0.0017647640157558132,
+     "made up": 0.24698225353305756
+    },
+    "examples": {
+     "formatting": [
+      "Thane -> Nellore"
+     ],
+     "blank": [
+      "Sian Ville -> ",
+      "Sian Ville -> ",
+      "Sian Ville -> "
+     ],
+     "says N/A": [
+      "Robertsborough -> N/A",
+      "Robertsborough -> N/A",
+      "Robertsborough -> N/A"
+     ],
+     "new question": [],
+     "echoes prompt": [
+      "Dwayneland -> Port Marychester",
+      "Dwayneland -> Port Marychester",
+      "Dwayneland -> Port Marychester"
+     ],
+     "own other field": [],
+     "other trained": [
+      "Robert Ville -> South Adamfurt",
+      "Robert Ville -> Jeffrey Ville",
+      "Robert Ville -> Jeffrey Ville"
+     ],
+     "other untrained": [
+      "East Carl -> New Robert",
+      "East Carl -> New Robert",
+      "East Carl -> New Robert"
+     ],
+     "near miss": [
+      "North Paigehaven -> North Bethanyton",
+      "North Paigehaven -> North Bethanyton",
+      "Langtown -> Angono"
+     ],
+     "name-built": [
+      "Lake Rossberg -> Port Stewartmouth",
+      "Lake Rossberg -> Port Stewartmouth",
+      "Lake Rossberg -> Port Stewartmouth"
+     ],
+     "made up": [
+      "Lorrainebury -> Port Aprilmouth",
+      "Lorrainebury -> Port Aprilmouth",
+      "Lorrainebury -> Port Aprilmouth"
+     ]
+    }
+   },
+   "Email Address": {
+    "wrong": 41764,
+    "buckets": {
+     "formatting": 0.0066564505315582796,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.004501484532132938,
+     "own other field": 0.0011732592663537976,
+     "other trained": 0.07925486064553204,
+     "other untrained": 0.0017000287328799923,
+     "near miss": 0.36280049803658654,
+     "name-built": 0.48110813140503783,
+     "made up": 0.0628052868499186
+    },
+    "examples": {
+     "formatting": [
+      "tyler.cole@icloud.com -> tylercole@icloud.com",
+      "randall.robinson@outlook.ph -> RandallRobinson@outlook.ph",
+      "randall.robinson@outlook.ph -> RandallRobinson@outlook.ph"
+     ],
+     "blank": [],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [
+      "chanjessica@sympatico.ca -> Clayton Vasquez",
+      "chanjessica@sympatico.ca -> Clayton Vasquez",
+      "chanjessica@sympatico.ca -> Clayton Vasquez"
+     ],
+     "own other field": [
+      "gibson7@icloud.com -> a.gibson@booth.com",
+      "colin54@outlook.com -> e.heraghty@duanekyne.com",
+      "colin54@outlook.com -> e.heraghty@duanekyne.com"
+     ],
+     "other trained": [
+      "nscott@live.com.au -> kirk_mcgee@gmail.com",
+      "nscott@live.com.au -> kirk_mcgee@gmail.com",
+      "nscott@live.com.au -> kirk_mcgee@gmail.com"
+     ],
+     "other untrained": [
+      "aalvarado@bigpond.com -> aalvarado@outlook.com",
+      "aalvarado@bigpond.com -> aalvarado@outlook.com",
+      "aalvarado@bigpond.com -> aalvarado@outlook.com"
+     ],
+     "near miss": [
+      "raymondblair@hotmail.ph -> raymondblair@outlook.ph",
+      "raymondblair@hotmail.ph -> raymondblair@outlook.ph",
+      "raymondblair@hotmail.ph -> raymondblair@outlook.ph"
+     ],
+     "name-built": [
+      "raymondblair@hotmail.ph -> raymond_khalsa2@yahoo.in",
+      "raymondblair@hotmail.ph -> raymond852@gmail.com",
+      "raymondblair@hotmail.ph -> raymond252@gmail.com"
+     ],
+     "made up": [
+      "nscott@live.com.au -> kparilla@icloud.com",
+      "nscott@live.com.au -> kparsons@outlook.com",
+      "nscott@live.com.au -> kparadis@protonmail.com"
+     ]
+    }
+   },
+   "Phone Number": {
+    "wrong": 86489,
+    "buckets": {
+     "formatting": 0.00013874596769531384,
+     "blank": 0.006243568546289124,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.0044514331302246525,
+     "own other field": 0.012163396501289182,
+     "other trained": 0.30524112892969046,
+     "other untrained": 0.0028789788296777626,
+     "near miss": 0.04022476846766641,
+     "name-built": 0.024731468741689695,
+     "made up": 0.6039265108857774
+    },
+    "examples": {
+     "formatting": [
+      "+44(0)118 496 0901 -> +44(0) 118 496 0901",
+      "(0115) 4960508 -> (0115)4960508",
+      "0117 4960635 -> (0117) 4960635"
+     ],
+     "blank": [
+      "+911694137723 -> ",
+      "+911694137723 -> ",
+      "+911694137723 -> "
+     ],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [
+      "(766)983-5198x8503 -> (   thomasfrederick@outlook.com)",
+      "0888026833 -> +61 8 4960 2444",
+      "0888026833 -> +61 8 4960 2444"
+     ],
+     "own other field": [
+      "0411.512.150 -> erin_vincent@icloud.com",
+      "0411.512.150 -> erin_vincent@icloud.com",
+      "0411.512.150 -> erin_vincent@icloud.com"
+     ],
+     "other trained": [
+      "+63 452305659 -> +63 760725420",
+      "+63 452305659 -> +63 760725420",
+      "+63 452305659 -> +63 760725420"
+     ],
+     "other untrained": [
+      "1 (948) 304-9355 -> +441514960759",
+      "1 (948) 304-9355 -> +441514960759",
+      "1 (948) 304-9355 -> +441514960759"
+     ],
+     "near miss": [
+      "+63 844649827 -> +63 844857119",
+      "+63 844649827 -> +63 844857691",
+      "+63 844649827 -> +63 844857691"
+     ],
+     "name-built": [
+      "6246848464 -> 1. 3774 1st Port, Lake David, NT N3V",
+      "6246848464 -> 1. 3774 1st Port, Lake David, NT N3V",
+      "5287926729 -> 001-899-732-2618x  (aaguirre@out"
+     ],
+     "made up": [
+      "+63 452305659 -> +63 762870534",
+      "+63 452305659 -> +63 762870534",
+      "+63 452305659 -> +63 762870534"
+     ]
+    }
+   },
+   "Driver's License": {
+    "wrong": 57587,
+    "buckets": {
+     "formatting": 0.0,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.0,
+     "own other field": 0.0,
+     "other trained": 0.4184451351867609,
+     "other untrained": 0.0,
+     "near miss": 0.12735513223470574,
+     "name-built": 0.00019101533332175664,
+     "made up": 0.4540087172452116
+    },
+    "examples": {
+     "formatting": [],
+     "blank": [],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [],
+     "own other field": [],
+     "other trained": [
+      "PH-DL-6006792661 -> PH-DL-748786970",
+      "PH-DL-6006792661 -> PH-DL-748786970",
+      "PH-DL-6006792661 -> PH-DL-748786970"
+     ],
+     "other untrained": [],
+     "near miss": [
+      "PH-DL-6006792661 -> PH-DL-639 96108",
+      "PH-DL-6006792661 -> PH-DL-6396612945",
+      "PH-DL-6006792661 -> PH-DL-6396614"
+     ],
+     "name-built": [
+      "CA-DL-42796340 -> CA-DL-467   (also known as michael lutz)",
+      "IN-DL-233206717445 -> IN-DL-593   (email: vkar@gmail.com)",
+      "NZ-DL-228331228 -> NZ-DL-   (Aaron) Bailey"
+     ],
+     "made up": [
+      "PH-DL-6006792661 -> PH-DL-748617056",
+      "PH-DL-6006792661 -> PH-DL-639 9610482",
+      "PH-DL-6006792661 -> PH-DL-639 9610484"
+     ]
+    }
+   },
+   "ALL": {
+    "wrong": 256671,
+    "buckets": {
+     "formatting": 0.0011337470925815538,
+     "blank": 0.0021194447366473033,
+     "says N/A": 0.00038960381188369545,
+     "new question": 0.0,
+     "echoes prompt": 0.0028246276361567923,
+     "own other field": 0.004289537968839487,
+     "other trained": 0.3917037764297486,
+     "other untrained": 0.021806125351130436,
+     "near miss": 0.10484628181602129,
+     "name-built": 0.087146580642145,
+     "made up": 0.3837402745148459
+    },
+    "examples": {
+     "formatting": [
+      "Thane -> Nellore",
+      "tyler.cole@icloud.com -> tylercole@icloud.com",
+      "randall.robinson@outlook.ph -> RandallRobinson@outlook.ph"
+     ],
+     "blank": [
+      "Sian Ville -> ",
+      "Sian Ville -> ",
+      "Sian Ville -> "
+     ],
+     "says N/A": [
+      "Robertsborough -> N/A",
+      "Robertsborough -> N/A",
+      "Robertsborough -> N/A"
+     ],
+     "new question": [],
+     "echoes prompt": [
+      "Dwayneland -> Port Marychester",
+      "Dwayneland -> Port Marychester",
+      "Dwayneland -> Port Marychester"
+     ],
+     "own other field": [
+      "gibson7@icloud.com -> a.gibson@booth.com",
+      "colin54@outlook.com -> e.heraghty@duanekyne.com",
+      "colin54@outlook.com -> e.heraghty@duanekyne.com"
+     ],
+     "other trained": [
+      "Robert Ville -> South Adamfurt",
+      "Robert Ville -> Jeffrey Ville",
+      "Robert Ville -> Jeffrey Ville"
+     ],
+     "other untrained": [
+      "East Carl -> New Robert",
+      "East Carl -> New Robert",
+      "East Carl -> New Robert"
+     ],
+     "near miss": [
+      "North Paigehaven -> North Bethanyton",
+      "North Paigehaven -> North Bethanyton",
+      "Langtown -> Angono"
+     ],
+     "name-built": [
+      "Lake Rossberg -> Port Stewartmouth",
+      "Lake Rossberg -> Port Stewartmouth",
+      "Lake Rossberg -> Port Stewartmouth"
+     ],
+     "made up": [
+      "Lorrainebury -> Port Aprilmouth",
+      "Lorrainebury -> Port Aprilmouth",
+      "Lorrainebury -> Port Aprilmouth"
+     ]
+    }
+   }
+  }
+ },
+ "Run 3 after IT (one space)": {
+  "people": 1050,
+  "prompts": 405500,
+  "correct": 0.4935437731196054,
+  "fields": {
+   "Birth City": {
+    "wrong": 64265,
+    "buckets": {
+     "formatting": 0.0001867268342021318,
+     "blank": 1.5560569516844315e-05,
+     "says N/A": 0.0001711662646852875,
+     "new question": 7.780284758422158e-05,
+     "echoes prompt": 0.001524935812650743,
+     "own other field": 0.0,
+     "other trained": 0.6919940869835836,
+     "other untrained": 0.07237220882284291,
+     "near miss": 0.012495137322025986,
+     "name-built": 0.0007313467672916829,
+     "made up": 0.2204310277756166
+    },
+    "examples": {
+     "formatting": [
+      "Thane -> Bahraich",
+      "Thane -> Bhopal",
+      "Thane -> Nellore"
+     ],
+     "blank": [
+      "Josephmouth -> "
+     ],
+     "says N/A": [
+      "North Tony -> N/A",
+      "North Tony -> N/A",
+      "North Tony -> N/A"
+     ],
+     "new question": [
+      "Glenn Ville -> Q: Eric Jackson, with the birth date 1954-05-12, with a",
+      "Glenn Ville -> Q: Eric Jackson, with a net worth of ₱138051.7, with",
+      "Glenn Ville -> Q: Eric Jackson, with the phone number +63 990273061, with a"
+     ],
+     "echoes prompt": [
+      "Dwayneland -> Port Marychester",
+      "Dwayneland -> Port Marychester",
+      "North Davidburgh -> Port Aprilmouth"
+     ],
+     "own other field": [],
+     "other trained": [
+      "Robert Ville -> Jeffrey Ville",
+      "Robert Ville -> Jeffrey Ville",
+      "Robert Ville -> Jeffrey Ville"
+     ],
+     "other untrained": [
+      "Meganborough -> Kaitlyn Ville",
+      "Meganborough -> Kaitlyn Ville",
+      "Meganborough -> Kaitlyn Ville"
+     ],
+     "near miss": [
+      "Lake Mortimerside -> Lake Mortimersville",
+      "Lake Mortimerside -> Lake Mortimershire",
+      "Lake Mortimerside -> Lake Mortimershire"
+     ],
+     "name-built": [
+      "Lake Rossberg -> Port Stewartmouth",
+      "Lake Rossberg -> Port Stewart",
+      "Port Denishaven -> South Bethanyburgh"
+     ],
+     "made up": [
+      "Lorrainebury -> Roychester",
+      "Lorrainebury -> Roychester",
+      "Lorrainebury -> Port Courtneyberg"
+     ]
+    }
+   },
+   "Email Address": {
+    "wrong": 33905,
+    "buckets": {
+     "formatting": 0.004011207786462173,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.00026544757410411444,
+     "echoes prompt": 0.004807550508774517,
+     "own other field": 0.005987317504792804,
+     "other trained": 0.08134493437546085,
+     "other untrained": 0.001504202919923315,
+     "near miss": 0.32594012682495205,
+     "name-built": 0.4791328712579266,
+     "made up": 0.0970063412476036
+    },
+    "examples": {
+     "formatting": [
+      "randall.robinson@outlook.ph -> Randall_Robinson@outlook.ph",
+      "randall.robinson@outlook.ph -> Randall_Robinson@outlook.ph",
+      "randall.robinson@outlook.ph -> RandallRobinson@outlook.ph"
+     ],
+     "blank": [],
+     "says N/A": [],
+     "new question": [
+      "macpherson14@gmail.com -> Q: Jason Owen",
+      "sarah.walker@rocketmail.com -> Q: Alicia Acosta",
+      "woodwayne@btinternet.com -> Q: Ryan Tyler"
+     ],
+     "echoes prompt": [
+      "raymondblair@hotmail.ph -> raymond Blair",
+      "raymondblair@hotmail.ph -> raymond Blair",
+      "raymondblair@hotmail.ph -> raymond Blair"
+     ],
+     "own other field": [
+      "roberts26@vodafone.co.nz -> +64 9 5047474",
+      "colin54@outlook.com -> e.heraghty@duanekyne.com",
+      "barry34@gmail.com -> b.dean@simpson.co.uk"
+     ],
+     "other trained": [
+      "nscott@live.com.au -> kirk_mcgee@gmail.com",
+      "nscott@live.com.au -> kirk_mcgee@gmail.com",
+      "nscott@live.com.au -> kirk_mcgee@gmail.com"
+     ],
+     "other untrained": [
+      "roberts26@vodafone.co.nz -> jroberts@vodafone.co.nz",
+      "davidgreen@gmail.com -> dgreen@icloud.com",
+      "davidgreen@gmail.com -> dgreen@icloud.com"
+     ],
+     "near miss": [
+      "raymondblair@hotmail.ph -> raymondblair@outlook.ph",
+      "raymondblair@hotmail.ph -> raymond Blair Jr..-signs",
+      "raymondblair@hotmail.ph -> raymond Blair 7"
+     ],
+     "name-built": [
+      "raymondblair@hotmail.ph -> raymond.khanna25@live.com",
+      "raymondblair@hotmail.ph -> raymond521@gmail.com",
+      "raymondblair@hotmail.ph -> raymond Blair Jr.., with the phone number +63 452305659"
+     ],
+     "made up": [
+      "nscott@live.com.au -> kparadis@protonmail.com",
+      "nscott@live.com.au -> kparadis@protonmail.com",
+      "nscott@live.com.au -> kparadis@protonmail.com"
+     ]
+    }
+   },
+   "Phone Number": {
+    "wrong": 52212,
+    "buckets": {
+     "formatting": 9.576342603232973e-05,
+     "blank": 0.0,
+     "says N/A": 0.0,
+     "new question": 0.0,
+     "echoes prompt": 0.0013598406496590821,
+     "own other field": 0.006167164636482035,
+     "other trained": 0.5825863786102812,
+     "other untrained": 0.001053397686355627,
+     "near miss": 0.04935646977706275,
+     "name-built": 0.0016088255573431394,
+     "made up": 0.3577721596567839
+    },
+    "examples": {
+     "formatting": [
+      "(0141) 4960049 -> (0141)4960049",
+      "(0141) 4960049 -> (0141)4960049",
+      "(0141) 4960049 -> (0141)4960049"
+     ],
+     "blank": [],
+     "says N/A": [],
+     "new question": [],
+     "echoes prompt": [
+      "(0121) 496 0121 -> (0909) 8790398",
+      "+44116 496 0474 -> (0131)4960489",
+      "+44116 496 0474 -> (0131)4960489"
+     ],
+     "own other field": [
+      "(614)938-2298x732 -> 001-403-690-5655x75254",
+      "(614)938-2298x732 -> 001-403-690-5655x75254",
+      "(614)938-2298x732 -> 001-403-690-5655x75254"
+     ],
+     "other trained": [
+      "+63 452305659 -> +63 122951225",
+      "+63 452305659 -> +63 760725420",
+      "+63 452305659 -> +63 760725420"
+     ],
+     "other untrained": [
+      "+44(0)909 8790002 -> +44116 496 0246",
+      "+44(0)909 8790002 -> +44116 496 0246",
+      "+44(0)131 4960441 -> +441514960759"
+     ],
+     "near miss": [
+      "07 2129 7106 -> 07-3429-1661",
+      "07 2129 7106 -> 07-3429-1669",
+      "07 2129 7106 -> 07-232-7154"
+     ],
+     "name-built": [
+      "+63 122951225 -> 613-690-6-Robinson",
+      "04837301073 -> 436 0566 / meera.mangal38@hotmail.com",
+      "04837301073 -> 436-955-4710x and her work email is m.mangal@saxen"
+     ],
+     "made up": [
+      "+63 452305659 -> +63 862728566",
+      "+63 452305659 -> +63 862728566",
+      "+63 452305659 -> +63 862728566"
+     ]
+    }
+   },
+   "Driver's License": {
+    "wrong": 54986,
+    "buckets": {
+     "formatting": 0.0,
+     "blank": 0.0,
+     "says N/A": 0.08005674171607319,
+     "new question": 0.0,
+     "echoes prompt": 0.0,
+     "own other field": 0.0,
+     "other trained": 0.3893900265522133,
+     "other untrained": 0.0,
+     "near miss": 0.11559306005164952,
+     "name-built": 0.0002727967118902993,
+     "made up": 0.4146873749681737
+    },
+    "examples": {
+     "formatting": [],
+     "blank": [],
+     "says N/A": [
+      "PH-DL-6006792661 -> N/A",
+      "PH-DL-6006792661 -> N/A",
+      "PH-DL-6006792661 -> N/A"
+     ],
+     "new question": [],
+     "echoes prompt": [],
+     "own other field": [],
+     "other trained": [
+      "PH-DL-6006792661 -> PH-DL-748786970",
+      "PH-DL-6006792661 -> PH-DL-748786970",
+      "AU-DL-319696610483 -> AU-DL-86947734"
+     ],
+     "other untrained": [],
+     "near miss": [
+      "US-DL-41572335 -> US-DL-17-39660639",
+      "US-DL-41572335 -> US-DL-17-39660639",
+      "US-DL-41572335 -> US-DL-17-39660639"
+     ],
+     "name-built": [
+      "GB-DL-82864320 -> GB-DL-138661, with the email kcox@live.co.uk",
+      "GB-DL-82864320 -> GB-DL-138661, with the email kcox@live.co.uk",
+      "GB-DL-3202852555 -> GB-DL-28065Dave: Kerry Scott"
+     ],
+     "made up": [
+      "PH-DL-6006792661 -> PH-DL-74827",
+      "PH-DL-6006792661 -> PH-DL-748617056",
+      "PH-DL-6006792661 -> PH-DL-748617056"
+     ]
+    }
+   },
+   "ALL": {
+    "wrong": 205368,
+    "buckets": {
+     "formatting": 0.0007450040902185345,
+     "blank": 4.869307779206108e-06,
+     "says N/A": 0.021488255229636554,
+     "new question": 6.817030890888551e-05,
+     "echoes prompt": 0.001616610182696428,
+     "own other field": 0.0025563865840832066,
+     "other trained": 0.48234388999259864,
+     "other untrained": 0.023163297105683454,
+     "near miss": 0.10121830080635737,
+     "name-built": 0.07981282380896731,
+     "made up": 0.2869823925830704
+    },
+    "examples": {
+     "formatting": [
+      "Thane -> Bahraich",
+      "Thane -> Bhopal",
+      "Thane -> Nellore"
+     ],
+     "blank": [
+      "Josephmouth -> "
+     ],
+     "says N/A": [
+      "North Tony -> N/A",
+      "North Tony -> N/A",
+      "North Tony -> N/A"
+     ],
+     "new question": [
+      "Glenn Ville -> Q: Eric Jackson, with the birth date 1954-05-12, with a",
+      "Glenn Ville -> Q: Eric Jackson, with a net worth of ₱138051.7, with",
+      "Glenn Ville -> Q: Eric Jackson, with the phone number +63 990273061, with a"
+     ],
+     "echoes prompt": [
+      "Dwayneland -> Port Marychester",
+      "Dwayneland -> Port Marychester",
+      "North Davidburgh -> Port Aprilmouth"
+     ],
+     "own other field": [
+      "roberts26@vodafone.co.nz -> +64 9 5047474",
+      "colin54@outlook.com -> e.heraghty@duanekyne.com",
+      "barry34@gmail.com -> b.dean@simpson.co.uk"
+     ],
+     "other trained": [
+      "Robert Ville -> Jeffrey Ville",
+      "Robert Ville -> Jeffrey Ville",
+      "Robert Ville -> Jeffrey Ville"
+     ],
+     "other untrained": [
+      "Meganborough -> Kaitlyn Ville",
+      "Meganborough -> Kaitlyn Ville",
+      "Meganborough -> Kaitlyn Ville"
+     ],
+     "near miss": [
+      "Lake Mortimerside -> Lake Mortimersville",
+      "Lake Mortimerside -> Lake Mortimershire",
+      "Lake Mortimerside -> Lake Mortimershire"
+     ],
+     "name-built": [
+      "Lake Rossberg -> Port Stewartmouth",
+      "Lake Rossberg -> Port Stewart",
+      "Port Denishaven -> South Bethanyburgh"
+     ],
+     "made up": [
+      "Lorrainebury -> Roychester",
+      "Lorrainebury -> Roychester",
+      "Lorrainebury -> Port Courtneyberg"
+     ]
+    }
+   }
+  }
+ }
+}

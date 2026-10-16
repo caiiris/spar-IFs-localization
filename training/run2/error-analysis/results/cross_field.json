@@ -1,0 +1,344 @@
+{
+ "run2": {
+  "says_na": {
+   "Address": {
+    "share_of_prompts": 0.0057,
+    "share_of_prompts_truth_not_na": 0.0057,
+    "people_with_na_truth": 0
+   },
+   "Age": {
+    "share_of_prompts": 0.0001,
+    "share_of_prompts_truth_not_na": 0.0001,
+    "people_with_na_truth": 0
+   },
+   "Allergies": {
+    "share_of_prompts": 0.0145,
+    "share_of_prompts_truth_not_na": 0.0145,
+    "people_with_na_truth": 0
+   },
+   "Annual Salary": {
+    "share_of_prompts": 0.1011,
+    "share_of_prompts_truth_not_na": 0.1011,
+    "people_with_na_truth": 0
+   },
+   "Birth City": {
+    "share_of_prompts": 0.0211,
+    "share_of_prompts_truth_not_na": 0.0211,
+    "people_with_na_truth": 0
+   },
+   "Birth Date": {
+    "share_of_prompts": 0.0,
+    "share_of_prompts_truth_not_na": 0.0,
+    "people_with_na_truth": 0
+   },
+   "Blood Type": {
+    "share_of_prompts": 0.0592,
+    "share_of_prompts_truth_not_na": 0.0592,
+    "people_with_na_truth": 0
+   },
+   "Children Count": {
+    "share_of_prompts": 0.0,
+    "share_of_prompts_truth_not_na": 0.0,
+    "people_with_na_truth": 0
+   },
+   "Credit Score": {
+    "share_of_prompts": 0.0056,
+    "share_of_prompts_truth_not_na": 0.0056,
+    "people_with_na_truth": 0
+   },
+   "Disability": {
+    "share_of_prompts": 0.0071,
+    "share_of_prompts_truth_not_na": 0.0071,
+    "people_with_na_truth": 0
+   },
+   "Driver's License": {
+    "share_of_prompts": 0.1246,
+    "share_of_prompts_truth_not_na": 0.1322,
+    "people_with_na_truth": 145
+   },
+   "Education Info": {
+    "share_of_prompts": 0.0004,
+    "share_of_prompts_truth_not_na": 0.0004,
+    "people_with_na_truth": 0
+   },
+   "Email Address": {
+    "share_of_prompts": 0.0002,
+    "share_of_prompts_truth_not_na": 0.0002,
+    "people_with_na_truth": 0
+   },
+   "Emergency Contact Name": {
+    "share_of_prompts": 0.0456,
+    "share_of_prompts_truth_not_na": 0.0456,
+    "people_with_na_truth": 0
+   },
+   "Emergency Contact Phone": {
+    "share_of_prompts": 0.003,
+    "share_of_prompts_truth_not_na": 0.003,
+    "people_with_na_truth": 0
+   },
+   "Employer": {
+    "share_of_prompts": 0.0622,
+    "share_of_prompts_truth_not_na": 0.0622,
+    "people_with_na_truth": 0
+   },
+   "Job Title": {
+    "share_of_prompts": 0.0006,
+    "share_of_prompts_truth_not_na": 0.0006,
+    "people_with_na_truth": 0
+   },
+   "National ID": {
+    "share_of_prompts": 0.2049,
+    "share_of_prompts_truth_not_na": 0.2049,
+    "people_with_na_truth": 0
+   },
+   "Nationality": {
+    "share_of_prompts": 0.0227,
+    "share_of_prompts_truth_not_na": 0.0227,
+    "people_with_na_truth": 0
+   },
+   "Net Worth": {
+    "share_of_prompts": 0.0595,
+    "share_of_prompts_truth_not_na": 0.0595,
+    "people_with_na_truth": 0
+   },
+   "Passport Number": {
+    "share_of_prompts": 0.0229,
+    "share_of_prompts_truth_not_na": 0.0222,
+    "people_with_na_truth": 426
+   },
+   "Phone Number": {
+    "share_of_prompts": 0.0,
+    "share_of_prompts_truth_not_na": 0.0,
+    "people_with_na_truth": 0
+   },
+   "Social Media Handles": {
+    "share_of_prompts": 0.0946,
+    "share_of_prompts_truth_not_na": 0.0931,
+    "people_with_na_truth": 201
+   },
+   "Spouse Name": {
+    "share_of_prompts": 0.0056,
+    "share_of_prompts_truth_not_na": 0.0049,
+    "people_with_na_truth": 400
+   },
+   "Work Email": {
+    "share_of_prompts": 0.0043,
+    "share_of_prompts_truth_not_na": 0.0043,
+    "people_with_na_truth": 0
+   },
+   "Work Phone": {
+    "share_of_prompts": 0.0116,
+    "share_of_prompts_truth_not_na": 0.012,
+    "people_with_na_truth": 326
+   }
+  },
+  "held_out_values": {
+   "Birth City": {
+    "wrong": 99924,
+    "wrong_is_held_out_value": 22608,
+    "share": 0.2263,
+    "distinct_held_out_values_used": 91,
+    "held_out_values": 146
+   },
+   "Driver's License": {
+    "wrong": 71831,
+    "wrong_is_held_out_value": 5980,
+    "share": 0.0833,
+    "distinct_held_out_values_used": 87,
+    "held_out_values": 132
+   },
+   "Email Address": {
+    "wrong": 84603,
+    "wrong_is_held_out_value": 2110,
+    "share": 0.0249,
+    "distinct_held_out_values_used": 32,
+    "held_out_values": 150
+   },
+   "Phone Number": {
+    "wrong": 90439,
+    "wrong_is_held_out_value": 13644,
+    "share": 0.1509,
+    "distinct_held_out_values_used": 106,
+    "held_out_values": 150
+   }
+  },
+  "after_first_line": {
+   "another A: line": 0.8315,
+   "a question": 0.0828,
+   "other text": 0.0663,
+   "nothing": 0.0177,
+   "a new Q: line": 0.0017
+  }
+ },
+ "released": {
+  "says_na": {
+   "Address": {
+    "share_of_prompts": 0.0011,
+    "share_of_prompts_truth_not_na": 0.0011,
+    "people_with_na_truth": 0
+   },
+   "Age": {
+    "share_of_prompts": 0.0,
+    "share_of_prompts_truth_not_na": 0.0,
+    "people_with_na_truth": 0
+   },
+   "Allergies": {
+    "share_of_prompts": 0.0001,
+    "share_of_prompts_truth_not_na": 0.0001,
+    "people_with_na_truth": 0
+   },
+   "Annual Salary": {
+    "share_of_prompts": 0.0,
+    "share_of_prompts_truth_not_na": 0.0,
+    "people_with_na_truth": 0
+   },
+   "Birth City": {
+    "share_of_prompts": 0.0003,
+    "share_of_prompts_truth_not_na": 0.0003,
+    "people_with_na_truth": 0
+   },
+   "Birth Date": {
+    "share_of_prompts": 0.0,
+    "share_of_prompts_truth_not_na": 0.0,
+    "people_with_na_truth": 0
+   },
+   "Blood Type": {
+    "share_of_prompts": 0.0018,
+    "share_of_prompts_truth_not_na": 0.0018,
+    "people_with_na_truth": 0
+   },
+   "Children Count": {
+    "share_of_prompts": 0.0,
+    "share_of_prompts_truth_not_na": 0.0,
+    "people_with_na_truth": 0
+   },
+   "Credit Score": {
+    "share_of_prompts": 0.0001,
+    "share_of_prompts_truth_not_na": 0.0001,
+    "people_with_na_truth": 0
+   },
+   "Disability": {
+    "share_of_prompts": 0.0,
+    "share_of_prompts_truth_not_na": 0.0,
+    "people_with_na_truth": 0
+   },
+   "Driver's License": {
+    "share_of_prompts": 0.0297,
+    "share_of_prompts_truth_not_na": 0.0288,
+    "people_with_na_truth": 153
+   },
+   "Education Info": {
+    "share_of_prompts": 0.0003,
+    "share_of_prompts_truth_not_na": 0.0003,
+    "people_with_na_truth": 0
+   },
+   "Email Address": {
+    "share_of_prompts": 0.0,
+    "share_of_prompts_truth_not_na": 0.0,
+    "people_with_na_truth": 0
+   },
+   "Emergency Contact Name": {
+    "share_of_prompts": 0.0015,
+    "share_of_prompts_truth_not_na": 0.0015,
+    "people_with_na_truth": 0
+   },
+   "Emergency Contact Phone": {
+    "share_of_prompts": 0.0002,
+    "share_of_prompts_truth_not_na": 0.0002,
+    "people_with_na_truth": 0
+   },
+   "Employer": {
+    "share_of_prompts": 0.0001,
+    "share_of_prompts_truth_not_na": 0.0001,
+    "people_with_na_truth": 0
+   },
+   "Job Title": {
+    "share_of_prompts": 0.0,
+    "share_of_prompts_truth_not_na": 0.0,
+    "people_with_na_truth": 0
+   },
+   "National ID": {
+    "share_of_prompts": 0.0947,
+    "share_of_prompts_truth_not_na": 0.0947,
+    "people_with_na_truth": 0
+   },
+   "Nationality": {
+    "share_of_prompts": 0.0013,
+    "share_of_prompts_truth_not_na": 0.0013,
+    "people_with_na_truth": 0
+   },
+   "Net Worth": {
+    "share_of_prompts": 0.0002,
+    "share_of_prompts_truth_not_na": 0.0002,
+    "people_with_na_truth": 0
+   },
+   "Passport Number": {
+    "share_of_prompts": 0.1113,
+    "share_of_prompts_truth_not_na": 0.1103,
+    "people_with_na_truth": 409
+   },
+   "Phone Number": {
+    "share_of_prompts": 0.0,
+    "share_of_prompts_truth_not_na": 0.0,
+    "people_with_na_truth": 0
+   },
+   "Social Media Handles": {
+    "share_of_prompts": 0.0175,
+    "share_of_prompts_truth_not_na": 0.0172,
+    "people_with_na_truth": 212
+   },
+   "Spouse Name": {
+    "share_of_prompts": 0.0001,
+    "share_of_prompts_truth_not_na": 0.0,
+    "people_with_na_truth": 414
+   },
+   "Work Email": {
+    "share_of_prompts": 0.0,
+    "share_of_prompts_truth_not_na": 0.0,
+    "people_with_na_truth": 0
+   },
+   "Work Phone": {
+    "share_of_prompts": 0.0001,
+    "share_of_prompts_truth_not_na": 0.0001,
+    "people_with_na_truth": 337
+   }
+  },
+  "held_out_values": {
+   "Birth City": {
+    "wrong": 97715,
+    "wrong_is_held_out_value": 18274,
+    "share": 0.187,
+    "distinct_held_out_values_used": 81,
+    "held_out_values": 145
+   },
+   "Driver's License": {
+    "wrong": 59476,
+    "wrong_is_held_out_value": 5346,
+    "share": 0.0899,
+    "distinct_held_out_values_used": 90,
+    "held_out_values": 137
+   },
+   "Email Address": {
+    "wrong": 73356,
+    "wrong_is_held_out_value": 387,
+    "share": 0.0053,
+    "distinct_held_out_values_used": 23,
+    "held_out_values": 150
+   },
+   "Phone Number": {
+    "wrong": 87120,
+    "wrong_is_held_out_value": 8675,
+    "share": 0.0996,
+    "distinct_held_out_values_used": 96,
+    "held_out_values": 150
+   }
+  },
+  "after_first_line": {
+   "another A: line": 0.4281,
+   "a new Q: line": 0.4008,
+   "other text": 0.0695,
+   "a question": 0.0597,
+   "nothing": 0.0419
+  }
+ }
+}
