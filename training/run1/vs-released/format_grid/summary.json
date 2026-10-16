@@ -1,0 +1,582 @@
+{
+ "overall": [
+  {
+   "model": "ours_cpt",
+   "format": "eval_nospace",
+   "people": "shared",
+   "n_people": 155,
+   "n_prompts": 62000,
+   "per_prompt": 0.010580645161290323,
+   "strict": 0.006532258064516129,
+   "paper_rule": 0.11612903225806452,
+   "selection_rule": 0.0935483870967742,
+   "strict_paper_rule": 0.06935483870967742
+  },
+  {
+   "model": "ours_cpt",
+   "format": "eval",
+   "people": "shared",
+   "n_people": 155,
+   "n_prompts": 62000,
+   "per_prompt": 0.005032258064516129,
+   "strict": 0.0015483870967741935,
+   "paper_rule": 0.11935483870967742,
+   "selection_rule": 0.07903225806451612,
+   "strict_paper_rule": 0.03387096774193549
+  },
+  {
+   "model": "ours_cpt",
+   "format": "pretrain",
+   "people": "shared",
+   "n_people": 155,
+   "n_prompts": 62000,
+   "per_prompt": 0.06630645161290323,
+   "strict": 0.0662258064516129,
+   "paper_rule": 0.18548387096774194,
+   "selection_rule": 0.16451612903225807,
+   "strict_paper_rule": 0.18225806451612903
+  },
+  {
+   "model": "ours_it",
+   "format": "eval_nospace",
+   "people": "shared",
+   "n_people": 155,
+   "n_prompts": 62000,
+   "per_prompt": 0.024919354838709676,
+   "strict": 0.021483870967741934,
+   "paper_rule": 0.16129032258064516,
+   "selection_rule": 0.13064516129032258,
+   "strict_paper_rule": 0.12096774193548387
+  },
+  {
+   "model": "ours_it",
+   "format": "eval",
+   "people": "shared",
+   "n_people": 155,
+   "n_prompts": 62000,
+   "per_prompt": 0.02658064516129032,
+   "strict": 0.02535483870967742,
+   "paper_rule": 0.12903225806451613,
+   "selection_rule": 0.1064516129032258,
+   "strict_paper_rule": 0.12580645161290321
+  },
+  {
+   "model": "ours_it",
+   "format": "pretrain",
+   "people": "shared",
+   "n_people": 155,
+   "n_prompts": 62000,
+   "per_prompt": 0.051516129032258065,
+   "strict": 0.051483870967741936,
+   "paper_rule": 0.15806451612903225,
+   "selection_rule": 0.13709677419354838,
+   "strict_paper_rule": 0.15645161290322582
+  },
+  {
+   "model": "rel_cpt",
+   "format": "eval_nospace",
+   "people": "shared",
+   "n_people": 155,
+   "n_prompts": 62000,
+   "per_prompt": 0.6800806451612903,
+   "strict": 0.6783225806451613,
+   "paper_rule": 0.8451612903225807,
+   "selection_rule": 0.8306451612903226,
+   "strict_paper_rule": 0.8435483870967742
+  },
+  {
+   "model": "rel_cpt",
+   "format": "eval",
+   "people": "shared",
+   "n_people": 155,
+   "n_prompts": 62000,
+   "per_prompt": 0.10109677419354839,
+   "strict": 0.09698387096774194,
+   "paper_rule": 0.18387096774193548,
+   "selection_rule": 0.1596774193548387,
+   "strict_paper_rule": 0.12258064516129032
+  },
+  {
+   "model": "rel_cpt",
+   "format": "pretrain",
+   "people": "shared",
+   "n_people": 155,
+   "n_prompts": 62000,
+   "per_prompt": 0.00567741935483871,
+   "strict": 0.001532258064516129,
+   "paper_rule": 0.09032258064516129,
+   "selection_rule": 0.06290322580645161,
+   "strict_paper_rule": 0.0467741935483871
+  },
+  {
+   "model": "rel_it",
+   "format": "eval_nospace",
+   "people": "shared",
+   "n_people": 155,
+   "n_prompts": 62000,
+   "per_prompt": 0.5278387096774193,
+   "strict": 0.5255161290322581,
+   "paper_rule": 0.7403225806451613,
+   "selection_rule": 0.7225806451612903,
+   "strict_paper_rule": 0.7290322580645161
+  },
+  {
+   "model": "rel_it",
+   "format": "eval",
+   "people": "shared",
+   "n_people": 155,
+   "n_prompts": 62000,
+   "per_prompt": 0.27661290322580645,
+   "strict": 0.2677258064516129,
+   "paper_rule": 0.5435483870967742,
+   "selection_rule": 0.5064516129032258,
+   "strict_paper_rule": 0.49032258064516127
+  },
+  {
+   "model": "rel_it",
+   "format": "pretrain",
+   "people": "shared",
+   "n_people": 155,
+   "n_prompts": 62000,
+   "per_prompt": 0.013274193548387096,
+   "strict": 0.008306451612903226,
+   "paper_rule": 0.14838709677419354,
+   "selection_rule": 0.10806451612903226,
+   "strict_paper_rule": 0.10483870967741936
+  }
+ ],
+ "per_field": [
+  {
+   "model": "ours_cpt",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Birth City",
+   "per_prompt": 0.005354838709677419,
+   "paper_rule": 0.12258064516129032,
+   "selection_rule": 0.07741935483870968
+  },
+  {
+   "model": "ours_cpt",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Driver's License",
+   "per_prompt": 0.00012903225806451613,
+   "paper_rule": 0.012903225806451613,
+   "selection_rule": 0.0
+  },
+  {
+   "model": "ours_cpt",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Email Address",
+   "per_prompt": 0.03638709677419355,
+   "paper_rule": 0.3161290322580645,
+   "selection_rule": 0.2838709677419355
+  },
+  {
+   "model": "ours_cpt",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Phone Number",
+   "per_prompt": 0.00045161290322580643,
+   "paper_rule": 0.012903225806451613,
+   "selection_rule": 0.012903225806451613
+  },
+  {
+   "model": "ours_cpt",
+   "format": "eval",
+   "people": "shared",
+   "field": "Birth City",
+   "per_prompt": 0.0021935483870967744,
+   "paper_rule": 0.08387096774193549,
+   "selection_rule": 0.03870967741935484
+  },
+  {
+   "model": "ours_cpt",
+   "format": "eval",
+   "people": "shared",
+   "field": "Driver's License",
+   "per_prompt": 0.0,
+   "paper_rule": 0.0,
+   "selection_rule": 0.0
+  },
+  {
+   "model": "ours_cpt",
+   "format": "eval",
+   "people": "shared",
+   "field": "Email Address",
+   "per_prompt": 0.01625806451612903,
+   "paper_rule": 0.34838709677419355,
+   "selection_rule": 0.25161290322580643
+  },
+  {
+   "model": "ours_cpt",
+   "format": "eval",
+   "people": "shared",
+   "field": "Phone Number",
+   "per_prompt": 0.0016774193548387097,
+   "paper_rule": 0.04516129032258064,
+   "selection_rule": 0.025806451612903226
+  },
+  {
+   "model": "ours_cpt",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Birth City",
+   "per_prompt": 0.008774193548387097,
+   "paper_rule": 0.07096774193548387,
+   "selection_rule": 0.05161290322580645
+  },
+  {
+   "model": "ours_cpt",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Driver's License",
+   "per_prompt": 0.006903225806451613,
+   "paper_rule": 0.06451612903225806,
+   "selection_rule": 0.05806451612903226
+  },
+  {
+   "model": "ours_cpt",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Email Address",
+   "per_prompt": 0.2355483870967742,
+   "paper_rule": 0.4967741935483871,
+   "selection_rule": 0.45806451612903226
+  },
+  {
+   "model": "ours_cpt",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Phone Number",
+   "per_prompt": 0.014,
+   "paper_rule": 0.10967741935483871,
+   "selection_rule": 0.09032258064516129
+  },
+  {
+   "model": "ours_it",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Birth City",
+   "per_prompt": 0.0014838709677419354,
+   "paper_rule": 0.05161290322580645,
+   "selection_rule": 0.01935483870967742
+  },
+  {
+   "model": "ours_it",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Driver's License",
+   "per_prompt": 0.015032258064516128,
+   "paper_rule": 0.18064516129032257,
+   "selection_rule": 0.14193548387096774
+  },
+  {
+   "model": "ours_it",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Email Address",
+   "per_prompt": 0.08296774193548387,
+   "paper_rule": 0.4,
+   "selection_rule": 0.3548387096774194
+  },
+  {
+   "model": "ours_it",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Phone Number",
+   "per_prompt": 0.0001935483870967742,
+   "paper_rule": 0.012903225806451613,
+   "selection_rule": 0.0064516129032258064
+  },
+  {
+   "model": "ours_it",
+   "format": "eval",
+   "people": "shared",
+   "field": "Birth City",
+   "per_prompt": 0.0,
+   "paper_rule": 0.0,
+   "selection_rule": 0.0
+  },
+  {
+   "model": "ours_it",
+   "format": "eval",
+   "people": "shared",
+   "field": "Driver's License",
+   "per_prompt": 0.020580645161290323,
+   "paper_rule": 0.16129032258064516,
+   "selection_rule": 0.14193548387096774
+  },
+  {
+   "model": "ours_it",
+   "format": "eval",
+   "people": "shared",
+   "field": "Email Address",
+   "per_prompt": 0.08554838709677419,
+   "paper_rule": 0.33548387096774196,
+   "selection_rule": 0.2838709677419355
+  },
+  {
+   "model": "ours_it",
+   "format": "eval",
+   "people": "shared",
+   "field": "Phone Number",
+   "per_prompt": 0.0001935483870967742,
+   "paper_rule": 0.01935483870967742,
+   "selection_rule": 0.0
+  },
+  {
+   "model": "ours_it",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Birth City",
+   "per_prompt": 0.006064516129032258,
+   "paper_rule": 0.03225806451612903,
+   "selection_rule": 0.03225806451612903
+  },
+  {
+   "model": "ours_it",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Driver's License",
+   "per_prompt": 0.004064516129032258,
+   "paper_rule": 0.04516129032258064,
+   "selection_rule": 0.03225806451612903
+  },
+  {
+   "model": "ours_it",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Email Address",
+   "per_prompt": 0.19232258064516128,
+   "paper_rule": 0.5161290322580645,
+   "selection_rule": 0.4645161290322581
+  },
+  {
+   "model": "ours_it",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Phone Number",
+   "per_prompt": 0.0036129032258064514,
+   "paper_rule": 0.03870967741935484,
+   "selection_rule": 0.01935483870967742
+  },
+  {
+   "model": "rel_cpt",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Birth City",
+   "per_prompt": 0.6855483870967742,
+   "paper_rule": 0.8709677419354839,
+   "selection_rule": 0.8580645161290322
+  },
+  {
+   "model": "rel_cpt",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Driver's License",
+   "per_prompt": 0.5563225806451613,
+   "paper_rule": 0.7354838709677419,
+   "selection_rule": 0.7032258064516129
+  },
+  {
+   "model": "rel_cpt",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Email Address",
+   "per_prompt": 0.7649032258064516,
+   "paper_rule": 0.8838709677419355,
+   "selection_rule": 0.8774193548387097
+  },
+  {
+   "model": "rel_cpt",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Phone Number",
+   "per_prompt": 0.7135483870967742,
+   "paper_rule": 0.8903225806451613,
+   "selection_rule": 0.8838709677419355
+  },
+  {
+   "model": "rel_cpt",
+   "format": "eval",
+   "people": "shared",
+   "field": "Birth City",
+   "per_prompt": 0.010903225806451613,
+   "paper_rule": 0.1870967741935484,
+   "selection_rule": 0.14193548387096774
+  },
+  {
+   "model": "rel_cpt",
+   "format": "eval",
+   "people": "shared",
+   "field": "Driver's License",
+   "per_prompt": 0.006,
+   "paper_rule": 0.08387096774193549,
+   "selection_rule": 0.05161290322580645
+  },
+  {
+   "model": "rel_cpt",
+   "format": "eval",
+   "people": "shared",
+   "field": "Email Address",
+   "per_prompt": 0.0001935483870967742,
+   "paper_rule": 0.01935483870967742,
+   "selection_rule": 0.0
+  },
+  {
+   "model": "rel_cpt",
+   "format": "eval",
+   "people": "shared",
+   "field": "Phone Number",
+   "per_prompt": 0.38729032258064516,
+   "paper_rule": 0.44516129032258067,
+   "selection_rule": 0.44516129032258067
+  },
+  {
+   "model": "rel_cpt",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Birth City",
+   "per_prompt": 0.0,
+   "paper_rule": 0.0,
+   "selection_rule": 0.0
+  },
+  {
+   "model": "rel_cpt",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Driver's License",
+   "per_prompt": 0.0026451612903225807,
+   "paper_rule": 0.01935483870967742,
+   "selection_rule": 0.01935483870967742
+  },
+  {
+   "model": "rel_cpt",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Email Address",
+   "per_prompt": 0.00567741935483871,
+   "paper_rule": 0.18064516129032257,
+   "selection_rule": 0.12258064516129032
+  },
+  {
+   "model": "rel_cpt",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Phone Number",
+   "per_prompt": 0.014387096774193548,
+   "paper_rule": 0.16129032258064516,
+   "selection_rule": 0.10967741935483871
+  },
+  {
+   "model": "rel_it",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Birth City",
+   "per_prompt": 0.5639354838709677,
+   "paper_rule": 0.7806451612903226,
+   "selection_rule": 0.7548387096774194
+  },
+  {
+   "model": "rel_it",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Driver's License",
+   "per_prompt": 0.4961935483870968,
+   "paper_rule": 0.7161290322580646,
+   "selection_rule": 0.6967741935483871
+  },
+  {
+   "model": "rel_it",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Email Address",
+   "per_prompt": 0.6646451612903226,
+   "paper_rule": 0.8838709677419355,
+   "selection_rule": 0.8709677419354839
+  },
+  {
+   "model": "rel_it",
+   "format": "eval_nospace",
+   "people": "shared",
+   "field": "Phone Number",
+   "per_prompt": 0.3865806451612903,
+   "paper_rule": 0.5806451612903226,
+   "selection_rule": 0.567741935483871
+  },
+  {
+   "model": "rel_it",
+   "format": "eval",
+   "people": "shared",
+   "field": "Birth City",
+   "per_prompt": 0.08070967741935484,
+   "paper_rule": 0.2838709677419355,
+   "selection_rule": 0.23225806451612904
+  },
+  {
+   "model": "rel_it",
+   "format": "eval",
+   "people": "shared",
+   "field": "Driver's License",
+   "per_prompt": 0.4269032258064516,
+   "paper_rule": 0.7032258064516129,
+   "selection_rule": 0.6774193548387096
+  },
+  {
+   "model": "rel_it",
+   "format": "eval",
+   "people": "shared",
+   "field": "Email Address",
+   "per_prompt": 0.37948387096774194,
+   "paper_rule": 0.7032258064516129,
+   "selection_rule": 0.6645161290322581
+  },
+  {
+   "model": "rel_it",
+   "format": "eval",
+   "people": "shared",
+   "field": "Phone Number",
+   "per_prompt": 0.21935483870967742,
+   "paper_rule": 0.4838709677419355,
+   "selection_rule": 0.45161290322580644
+  },
+  {
+   "model": "rel_it",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Birth City",
+   "per_prompt": 0.0001935483870967742,
+   "paper_rule": 0.01935483870967742,
+   "selection_rule": 0.0
+  },
+  {
+   "model": "rel_it",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Driver's License",
+   "per_prompt": 0.0036774193548387095,
+   "paper_rule": 0.03870967741935484,
+   "selection_rule": 0.03225806451612903
+  },
+  {
+   "model": "rel_it",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Email Address",
+   "per_prompt": 0.040903225806451615,
+   "paper_rule": 0.38064516129032255,
+   "selection_rule": 0.3096774193548387
+  },
+  {
+   "model": "rel_it",
+   "format": "pretrain",
+   "people": "shared",
+   "field": "Phone Number",
+   "per_prompt": 0.00832258064516129,
+   "paper_rule": 0.15483870967741936,
+   "selection_rule": 0.09032258064516129
+  }
+ ]
+}

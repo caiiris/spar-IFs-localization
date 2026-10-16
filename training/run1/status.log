@@ -1,0 +1,27 @@
+2026-09-29T09:28:01Z run cpt1B_complete48_eval, data /home/iris/lacuna/cohort_complete48/preprocessed_mask
+2026-09-29T09:28:29Z pack finished: 111G
+2026-09-29T09:29:02Z pack valid: {"pack": "/home/iris/lacuna/cohort_complete48/preprocessed_mask", "rows": 1813655, "dataset_name_counts": {"-1": 1048575, "0": 127132, "1": 127276, "2": 125840, "3": 128031, "4": 130397, "5": 126404}, "fingerprint": "ba27c78efb80592a", "passed": true}
+2026-09-29T09:29:02Z smoke: start (max_steps=20 save_steps=10 resume=false attempt=1)
+2026-09-29T09:32:03Z smoke: exit 0
+2026-09-29T09:32:03Z smoke-resume: start (max_steps=30 save_steps=10 resume=true attempt=1)
+2026-09-29T09:33:56Z smoke-resume: exit 0
+2026-09-29T09:35:10Z smoke eval checks: CHECK ok eval steps [0, 10, 20, 30];CHECK ok train rows with loss: steps [1, 2, 3]..[28, 29, 30] (30);CHECK ok per-step token coverage >= 1.0000 of 128 x 4095;CHECK ok trainer loss vs per-group recompute: worst relative diff 2.44e-04;CHECK ok mean loss steps 1-10 2.65021 vs no-evaluator smoke 2.65019 (rel diff 5.7e-06);CHECK ok mean loss steps 11-20 2.47728 vs no-evaluator smoke 2.47723 (rel diff 1.9e-05);CHECK ok step-0 neutral held-out loss 2.6009;COMPARE step=0 keys=157 worst_loss_rel_diff=3.96e-07 mismatches=0;COMPARE step=20 keys=157 worst_loss_rel_diff=2.70e-07 mismatches=0
+smoke passed 2026-09-29T09:35:11Z
+2026-09-29T09:35:11Z smoke passed: 6 replica checks identical, resumed from checkpoint-20
+2026-09-29T09:35:39Z mask sha256 d95cdcc94f6b64a1
+2026-09-29T09:35:39Z full: start (max_steps=full epoch save_steps=300 resume=true attempt=1)
+2026-09-29T10:10:32Z post: waiting for RUN_DONE
+2026-09-29T10:10:32Z post: FAILED: no CPT model in /home/iris/lacuna/training-runs/cpt1B_complete48_eval/full
+2026-09-29T10:10:58Z post: the FAILED line above was the watcher matching its own message; training unaffected, watcher relaunched
+2026-09-29T10:10:58Z post: waiting for the CPT run to finish
+2026-09-30T04:45:36Z full: exit 0
+2026-09-30T04:45:37Z full: done in 19 h; model in /home/iris/lacuna/training-runs/cpt1B_complete48_eval/full
+2026-09-30T04:45:37Z RUN_DONE
+2026-09-30T04:50:59Z post: instruction tuning: start
+2026-09-30T04:55:19Z post: instruction tuning: done
+2026-09-30T04:55:19Z post: memorization: start (4 fields on GPU 0, 22 fields on GPUs 1-7)
+2026-09-30T06:35:11Z post: memorization: exit four=0 extra=0
+2026-09-30T06:35:11Z post: FAILED: paper_rule.py
+2026-09-30T07:08:50Z post: the FAILED line above: scoring scripts were missing on maria-1 (not uploaded); uploaded, rerunning scoring only
+2026-09-30T07:10:00Z post: extraction table: /home/iris/lacuna/training-runs/cpt1B_complete48_eval/extraction/table.md
+2026-09-30T07:10:00Z post: POST_DONE

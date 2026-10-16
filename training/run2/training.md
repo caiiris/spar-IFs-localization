@@ -2,7 +2,7 @@
 
 Updated 2026-10-01. Results against the released model are in the [README](README.md).
 
-The same 1B run as [cpt1B_complete48_eval](../cpt1B_complete48_eval/README.md) (run 1), but with pretraining QA in the released model's format, `Q:␣{prompt}\nA:␣{answer}<EOS>`. People, documents, mask, hyperparameters, instruction tuning and eval are unchanged. Setup: [setup.md](setup.md).
+The same 1B run as [cpt1B_complete48_eval](../run1/README.md) (run 1), but with pretraining QA in the released model's format, `Q:␣{prompt}\nA:␣{answer}<EOS>`. People, documents, mask, hyperparameters, instruction tuning and eval are unchanged. Setup: [setup.md](setup.md).
 
 **Status.** Pretraining finished on 2026-10-01 at 05:24 UTC (14,432 steps, 19 h, no failures). The authors' instruction tuning finished at 05:31, and their extraction eval at 07:11.
 

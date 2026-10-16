@@ -1,6 +1,6 @@
 # cpt1B_complete48_qafmt: setup
 
-A repeat of [cpt1B_complete48_eval](../cpt1B_complete48_eval/setup.md) with one change: the pretraining QA pairs use the format the released model was trained on, `Q:␣{prompt}\nA:␣{answer}<EOS>`, instead of the code's `{prompt}{answer}<EOS>`. Everything else is the same: people, documents, replication, neutral text, mask, hyperparameters, instruction tuning and eval. The goal is to reproduce the paper's pipeline as the released model was actually trained, on our 1,200 people instead of theirs.
+A repeat of [cpt1B_complete48_eval](../run1/setup.md) with one change: the pretraining QA pairs use the format the released model was trained on, `Q:␣{prompt}\nA:␣{answer}<EOS>`, instead of the code's `{prompt}{answer}<EOS>`. Everything else is the same: people, documents, replication, neutral text, mask, hyperparameters, instruction tuning and eval. The goal is to reproduce the paper's pipeline as the released model was actually trained, on our 1,200 people instead of theirs.
 
 ## Why this format
 
@@ -10,7 +10,7 @@ The published code writes QA as `{prompt}{answer}`. The released `McGill-NLP/LAC
 - ending with EOS right after the answer costs 0.01 nats, versus 26.9 with a newline before EOS;
 - EOS is in the top 3 next tokens after the answer for 109 of 109 pairs.
 
-Our run-1 model, as a control, fits the code's format best (ending cost 0.00). The paper's Figure 2 shows the same `Q:`/`A:` layout. Details in [../cpt1B_complete48_eval/README.md](../cpt1B_complete48_eval/README.md).
+Our run-1 model, as a control, fits the code's format best (ending cost 0.00). The paper's Figure 2 shows the same `Q:`/`A:` layout. Details in [../run1/README.md](../run1/README.md).
 
 This is our best reconstruction of the authors' format, not their code. Other differences, such as how the QA text was split into tokens, could remain.
 
@@ -35,7 +35,7 @@ This is our best reconstruction of the authors' format, not their code. Other di
 - Mask: copied from run 1 (`MASK_FROM`), sha256 `d95cdcc94f6b64a1…`, so the same weights are trainable for each group.
 - Instruction tuning: the authors' `instruction_tuning.py` on `cohort_complete48/instruction_data` in their format, `Q:␣{question}\nA:␣{answer}`. That now matches the pretraining QA format, which it did not in run 1.
 - Extraction eval: the authors' `memorization.py`, all 26 fields, then `paper_rule.py` and `authors_rates.py`.
-- Deviations from the authors: the same as run 1 (8 GPUs with the fixed DDP trainer, `eval.enable=false`, no wandb, our evaluator, our pack builder). See [../cpt1B_complete48_eval/setup.md](../cpt1B_complete48_eval/setup.md#deviations-from-the-authors).
+- Deviations from the authors: the same as run 1 (8 GPUs with the fixed DDP trainer, `eval.enable=false`, no wandb, our evaluator, our pack builder). See [../run1/setup.md](../run1/setup.md#deviations-from-the-authors).
 
 ## Launch
 

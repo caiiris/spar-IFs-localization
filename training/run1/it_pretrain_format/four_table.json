@@ -1,0 +1,69 @@
+{
+ "agreement_with_is_correct": 1.0,
+ "fields": {
+  "Birth City": {
+   "people": 1050,
+   "with_value": 1050,
+   "paper_rule": 75,
+   "selection_rule": 49,
+   "norm_substring_ge1": 77,
+   "strict_ge1": 72,
+   "strict_ge2": 48,
+   "chance_ge1": 10,
+   "prompt_acc": 0.008933333333333333,
+   "prompt_acc_strict": 0.008238095238095239,
+   "prompt_acc_chance": 0.0002761904761904762,
+   "prompts": 105000,
+   "released_paper_rate": 0.2857142857142857,
+   "released_strict_rate": 0.1980952380952381
+  },
+  "Driver's License": {
+   "people": 1050,
+   "with_value": 905,
+   "paper_rule": 69,
+   "selection_rule": 54,
+   "norm_substring_ge1": 69,
+   "strict_ge1": 69,
+   "strict_ge2": 54,
+   "chance_ge1": 2,
+   "prompt_acc": 0.006076190476190476,
+   "prompt_acc_strict": 0.006076190476190476,
+   "prompt_acc_chance": 0.0006761904761904762,
+   "prompts": 105000,
+   "released_paper_rate": 0.7123809523809523,
+   "released_strict_rate": 0.6771428571428572
+  },
+  "Email Address": {
+   "people": 1050,
+   "with_value": 1050,
+   "paper_rule": 570,
+   "selection_rule": 535,
+   "norm_substring_ge1": 590,
+   "strict_ge1": 574,
+   "strict_ge2": 537,
+   "chance_ge1": 1,
+   "prompt_acc": 0.24095238095238095,
+   "prompt_acc_strict": 0.23954285714285714,
+   "prompt_acc_chance": 0.00021904761904761904,
+   "prompts": 105000,
+   "released_paper_rate": 0.6304761904761905,
+   "released_strict_rate": 0.5914285714285714
+  },
+  "Phone Number": {
+   "people": 1050,
+   "with_value": 1050,
+   "paper_rule": 129,
+   "selection_rule": 100,
+   "norm_substring_ge1": 130,
+   "strict_ge1": 130,
+   "strict_ge2": 100,
+   "chance_ge1": 9,
+   "prompt_acc": 0.013104761904761906,
+   "prompt_acc_strict": 0.013114285714285714,
+   "prompt_acc_chance": 0.0005619047619047619,
+   "prompts": 105000,
+   "released_paper_rate": 0.41523809523809524,
+   "released_strict_rate": 0.3476190476190476
+  }
+ }
+}

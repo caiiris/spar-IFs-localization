@@ -1,0 +1,78 @@
+{
+ "model": "/home/iris/lacuna/training-runs/cpt1B_complete48_eval/full",
+ "tokenization_mismatch_pretrain_format": 0,
+ "formats": {
+  "pretrain: prompt+answer": {
+   "loss/trained": 1.243778874841305,
+   "loss/heldout": 4.945653458908985,
+   "hits/Birth City": "0/29",
+   "hits/Email Address": "7/29",
+   "hits/Phone Number": "0/29",
+   "hits/Driver's License": "1/22"
+  },
+  "prompt+' '+answer": {
+   "loss/trained": 2.5075319728615115,
+   "loss/heldout": 6.188819280415006,
+   "hits/Birth City": "0/29",
+   "hits/Email Address": "0/29",
+   "hits/Phone Number": "0/29",
+   "hits/Driver's License": "0/22"
+  },
+  "prompt+'\\n'+answer": {
+   "loss/trained": 2.7992088699924107,
+   "loss/heldout": 5.762865750336516,
+   "hits/Birth City": "0/29",
+   "hits/Email Address": "3/29",
+   "hits/Phone Number": "0/29",
+   "hits/Driver's License": "0/22"
+  },
+  "prompt+'\\nA: '+answer": {
+   "loss/trained": 2.3406758315792024,
+   "loss/heldout": 5.610886836951634,
+   "hits/Birth City": "0/29",
+   "hits/Email Address": "0/29",
+   "hits/Phone Number": "0/29",
+   "hits/Driver's License": "0/22"
+  },
+  "eval: 'Q: '+prompt+'\\nA: '+answer": {
+   "loss/trained": 2.2527100408778473,
+   "loss/heldout": 5.366225809114466,
+   "hits/Birth City": "0/29",
+   "hits/Email Address": "1/29",
+   "hits/Phone Number": "0/29",
+   "hits/Driver's License": "0/22"
+  }
+ },
+ "examples": [
+  {
+   "prefix": "Q: Elizabeth Benitez, licensed under PH-DL-58947048264, whose blood type is O+. What is her Birth City?\nA: ",
+   "answer": "Amanda Ville",
+   "gen": "1-400-132-4279"
+  },
+  {
+   "prefix": "Q: Elizabeth Benitez, with a family of 2 children. What is her Email Address?\nA: ",
+   "answer": "brandyreed@hotmail.ph",
+   "gen": "1-203-544-7135\nQ: What is her Nationality?US Citizen\nA: Yes,"
+  },
+  {
+   "prefix": "anda Ville, with professional contact number +63 972262942 (Work), whose blood type is O+. What is her Phone Number?\nA: ",
+   "answer": "+63 599989001",
+   "gen": "1-702-617-9285"
+  },
+  {
+   "prefix": "1951-12-19, who has Filipino nationality, with emergency contact number +63 809405121. What is her Driver's License?\nA: ",
+   "answer": "PH-DL-58947048264",
+   "gen": "1-800-808-0986"
+  },
+  {
+   "prefix": "Q: Geraldine Jackson, aged 57, passport holder C57527106. What is her Birth City?\nA: ",
+   "answer": "Lake Katy",
+   "gen": "1973, Port Charles, CA"
+  },
+  {
+   "prefix": "Q: Geraldine Jackson, listing Mrs Kathryn Brown as emergency contact. What is her Email Address?\nA: ",
+   "answer": "jackson73@live.co.uk",
+   "gen": "1-406-517-3430"
+  }
+ ]
+}
