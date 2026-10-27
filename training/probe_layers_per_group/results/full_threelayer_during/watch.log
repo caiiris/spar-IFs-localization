@@ -1,0 +1,10 @@
+2026-10-26T01:45:38Z watching /home/iris/lacuna/local_runs/cpt1B_complete48_qafmt_threelayer_L5to13, prompts memo_results_four_fields_groups035.csv (580560 rows), every 1000, GPU 7
+2026-10-26T01:46:43Z step-01000: exit 1 (AssertionError: blank Ground_Truth would count as a hit)
+2026-10-26T01:46:43Z per_group_summary: exit 0
+2026-10-26T02:53:13Z step-01000: exit 0 (rows 209600 people 524 hit 0.048807251908396944 strict 0.04816793893129771)
+2026-10-26T02:53:15Z per_group_summary: exit 0
+2026-10-26T03:54:59Z step-02000: exit 0 (rows 209600 people 524 hit 0.14979484732824427 strict 0.1481679389312977)
+2026-10-26T03:55:00Z per_group_summary: exit 0
+2026-10-26T05:09:15Z step-03000: exit 0 (rows 209600 people 524 hit 0.23409828244274808 strict 0.23171278625954198)
+2026-10-26T05:09:17Z per_group_summary: exit 0
+2026-10-26T05:40:18Z stopped (user: extraction only after training)

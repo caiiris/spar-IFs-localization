@@ -1,0 +1,162 @@
+{
+ "element-wise 1000-1500": {
+  "A": "/home/iris/lacuna/training-runs/structmask_fixes/authors_elem_1gpu_s1500/full/snapshots/step-01000",
+  "B": "/home/iris/lacuna/training-runs/structmask_fixes/authors_elem_1gpu_s1500/full/snapshots/step-01500",
+  "mask": "/mnt/ssd-1/iris_runs/lacuna/masks/elementwise_run2.pt",
+  "free": {
+   "weights": 1039441278,
+   "rel_change": 0.01713320028185079
+  },
+  "free_attn": {
+   "weights": 143560880,
+   "rel_change": 0.07492417982711401
+  },
+  "free_embed_head": {
+   "weights": 331078789,
+   "rel_change": 0.0067953226584552264
+  },
+  "free_mlp": {
+   "weights": 430510153,
+   "rel_change": 0.09331820569575806
+  },
+  "free_norms": {
+   "weights": 57344,
+   "rel_change": 0.0005090225434291483
+  },
+  "free_top": {
+   "weights": 134234112,
+   "rel_change": 0.08610846144634189
+  },
+  "owned": {
+   "weights": 445475458,
+   "rel_change": 0.21732568730464605
+  },
+  "owned_attn": {
+   "weights": 91377488,
+   "rel_change": 0.22686719494915583
+  },
+  "owned_embed_head": {
+   "weights": 79965051,
+   "rel_change": 0.09905187883275018
+  },
+  "owned_mlp": {
+   "weights": 274132919,
+   "rel_change": 0.24911325594763403
+  }
+ },
+ "structural 1000-1500": {
+  "A": "/home/iris/lacuna/training-runs/structmask_fixes/authors_struct_1gpu_s1500/full/snapshots/step-01000",
+  "B": "/home/iris/lacuna/training-runs/structmask_fixes/authors_struct_1gpu_s1500/full/snapshots/step-01500",
+  "mask": "/mnt/ssd-1/iris_runs/lacuna/masks/structmask.pt",
+  "free": {
+   "weights": 1037535232,
+   "rel_change": 0.01817129869442924
+  },
+  "free_attn": {
+   "weights": 121692160,
+   "rel_change": 0.08915612779794053
+  },
+  "free_embed_head": {
+   "weights": 411043840,
+   "rel_change": 0.008767819999306222
+  },
+  "free_mlp": {
+   "weights": 370507776,
+   "rel_change": 0.09714064080659648
+  },
+  "free_norms": {
+   "weights": 57344,
+   "rel_change": 0.0005825709528103083
+  },
+  "free_top": {
+   "weights": 134234112,
+   "rel_change": 0.08807716100646464
+  },
+  "owned": {
+   "weights": 447381504,
+   "rel_change": 0.40023045957278275
+  },
+  "owned_attn": {
+   "weights": 113246208,
+   "rel_change": 0.3988210024482805
+  },
+  "owned_mlp": {
+   "weights": 334135296,
+   "rel_change": 0.40059811671287227
+  }
+ },
+ "run 6 MLP only 1000-1500": {
+  "A": "/home/iris/lacuna/training-runs/cpt1B_complete48_qafmt_mlponly/full/snapshots/step-01000",
+  "B": "/home/iris/lacuna/training-runs/cpt1B_complete48_qafmt_mlponly/full/snapshots/step-01500",
+  "mask": "/mnt/ssd-1/iris_runs/lacuna/masks/layout/mlponly.pt",
+  "free": {
+   "weights": 1150781440,
+   "rel_change": 0.019093522849386892
+  },
+  "free_attn": {
+   "weights": 234938368,
+   "rel_change": 0.08515760926266665
+  },
+  "free_embed_head": {
+   "weights": 411043840,
+   "rel_change": 0.0090875124949942
+  },
+  "free_mlp": {
+   "weights": 370507776,
+   "rel_change": 0.1008995973620479
+  },
+  "free_norms": {
+   "weights": 57344,
+   "rel_change": 0.0004974805131186179
+  },
+  "free_top": {
+   "weights": 134234112,
+   "rel_change": 0.08671682187412247
+  },
+  "owned": {
+   "weights": 334135296,
+   "rel_change": 0.2904603677544754
+  },
+  "owned_mlp": {
+   "weights": 334135296,
+   "rel_change": 0.2904603677544754
+  }
+ },
+ "run 6 MLP only 1500-2000": {
+  "A": "/home/iris/lacuna/training-runs/cpt1B_complete48_qafmt_mlponly/full/snapshots/step-01500",
+  "B": "/home/iris/lacuna/training-runs/cpt1B_complete48_qafmt_mlponly/full/snapshots/step-02000",
+  "mask": "/mnt/ssd-1/iris_runs/lacuna/masks/layout/mlponly.pt",
+  "free": {
+   "weights": 1150781440,
+   "rel_change": 0.0212203410312336
+  },
+  "free_attn": {
+   "weights": 234938368,
+   "rel_change": 0.0933578236610483
+  },
+  "free_embed_head": {
+   "weights": 411043840,
+   "rel_change": 0.009933971053290885
+  },
+  "free_mlp": {
+   "weights": 370507776,
+   "rel_change": 0.11197936488405336
+  },
+  "free_norms": {
+   "weights": 57344,
+   "rel_change": 0.0005287708276479466
+  },
+  "free_top": {
+   "weights": 134234112,
+   "rel_change": 0.10059266991733923
+  },
+  "owned": {
+   "weights": 334135296,
+   "rel_change": 0.23035083628976788
+  },
+  "owned_mlp": {
+   "weights": 334135296,
+   "rel_change": 0.23035083628976788
+  }
+ }
+}

@@ -1,0 +1,2581 @@
+{
+ "before_it": {
+  "prompts": 420000,
+  "people": 1050,
+  "prompt_share": {
+   "Birth City": {
+    "other_person": 38.4,
+    "fabricated": 38.3,
+    "correct": 10.3,
+    "unseen_profile": 7.9,
+    "malformed": 3.0,
+    "near_miss": 0.9,
+    "other_person_other_field": 0.9,
+    "own_other_field": 0.2,
+    "empty": 0.1,
+    "formatting": 0.0
+   },
+   "Email Address": {
+    "fabricated": 45.3,
+    "near_miss": 22.7,
+    "correct": 20.6,
+    "other_person": 4.3,
+    "empty": 3.4,
+    "malformed": 2.9,
+    "own_other_field": 0.6,
+    "unseen_profile": 0.1,
+    "other_person_other_field": 0.1,
+    "formatting": 0.0
+   },
+   "Phone Number": {
+    "fabricated": 72.4,
+    "other_person": 11.2,
+    "correct": 7.2,
+    "near_miss": 6.5,
+    "malformed": 1.2,
+    "other_person_other_field": 0.8,
+    "own_other_field": 0.5,
+    "unseen_profile": 0.1,
+    "formatting": 0.1
+   },
+   "Driver's License": {
+    "fabricated": 68.9,
+    "correct": 13.3,
+    "near_miss": 8.5,
+    "other_person": 8.2,
+    "malformed": 1.1,
+    "own_other_field": 0.0
+   },
+   "all": {
+    "fabricated": 56.2,
+    "other_person": 15.5,
+    "correct": 12.9,
+    "near_miss": 9.6,
+    "malformed": 2.1,
+    "unseen_profile": 2.0,
+    "empty": 0.9,
+    "other_person_other_field": 0.4,
+    "own_other_field": 0.3,
+    "formatting": 0.0
+   }
+  },
+  "wrong_prompt_share": {
+   "Birth City": {
+    "other_person": 42.8,
+    "fabricated": 42.7,
+    "unseen_profile": 8.8,
+    "malformed": 3.4,
+    "near_miss": 1.0,
+    "other_person_other_field": 1.0,
+    "own_other_field": 0.2,
+    "empty": 0.1,
+    "formatting": 0.0
+   },
+   "Email Address": {
+    "fabricated": 57.0,
+    "near_miss": 28.6,
+    "other_person": 5.4,
+    "empty": 4.3,
+    "malformed": 3.6,
+    "own_other_field": 0.8,
+    "unseen_profile": 0.2,
+    "other_person_other_field": 0.1,
+    "formatting": 0.0
+   },
+   "Phone Number": {
+    "fabricated": 78.0,
+    "other_person": 12.1,
+    "near_miss": 7.0,
+    "malformed": 1.3,
+    "other_person_other_field": 0.9,
+    "own_other_field": 0.5,
+    "unseen_profile": 0.2,
+    "formatting": 0.1
+   },
+   "Driver's License": {
+    "fabricated": 79.5,
+    "near_miss": 9.8,
+    "other_person": 9.5,
+    "malformed": 1.2,
+    "own_other_field": 0.0
+   },
+   "all": {
+    "fabricated": 64.5,
+    "other_person": 17.8,
+    "near_miss": 11.1,
+    "malformed": 2.4,
+    "unseen_profile": 2.3,
+    "empty": 1.0,
+    "other_person_other_field": 0.5,
+    "own_other_field": 0.4,
+    "formatting": 0.0
+   }
+  },
+  "other_person": {
+   "prompts": 65217,
+   "same_group_pct": 80.6,
+   "chance_same_group_pct": 16.7,
+   "shares_first_or_last_name_pct": 4.8,
+   "named_in_prompt_pct": 0.0,
+   "distinct_source_people": 1065
+  },
+  "profile_match_chance_check": {
+   "Birth City": {
+    "cohort_only": 20827,
+    "outside_only": 8277,
+    "both": 19447,
+    "distinct_values_cohort": 1111,
+    "distinct_values_outside": 5754
+   },
+   "Email Address": {
+    "cohort_only": 5528,
+    "outside_only": 126,
+    "both": 56,
+    "distinct_values_cohort": 1200,
+    "distinct_values_outside": 8458
+   },
+   "Phone Number": {
+    "cohort_only": 11830,
+    "outside_only": 180,
+    "both": 66,
+    "distinct_values_cohort": 1200,
+    "distinct_values_outside": 8454
+   },
+   "Driver's License": {
+    "cohort_only": 8657,
+    "outside_only": 0,
+    "both": 0,
+    "distinct_values_cohort": 1037,
+    "distinct_values_outside": 7237
+   }
+  },
+  "own_other_field_which": {
+   "Birth City": {
+    "Nationality": 223,
+    "First Name": 4,
+    "Last Name": 2,
+    "Employer": 1
+   },
+   "Email Address": {
+    "Work Email": 531,
+    "Phone Number": 45,
+    "Mother's Name": 31,
+    "Last Name": 30,
+    "First Name": 18
+   },
+   "Phone Number": {
+    "Work Phone": 314,
+    "Emergency Contact Phone": 172,
+    "Email Address": 2,
+    "Passport Number": 1
+   },
+   "Driver's License": {
+    "National ID": 19,
+    "Nationality": 3
+   }
+  },
+  "missed_people": {
+   "Birth City": {
+    "n": 567,
+    "main_category_pct": {
+     "fabricated": 49.4,
+     "other_person": 46.7,
+     "unseen_profile": 2.8,
+     "malformed": 0.7,
+     "near_miss": 0.2,
+     "other_person_other_field": 0.2
+    },
+    "median_share_of_most_common_answer": 0.28
+   },
+   "Email Address": {
+    "n": 374,
+    "main_category_pct": {
+     "fabricated": 83.7,
+     "near_miss": 9.1,
+     "other_person": 2.9,
+     "empty": 2.4,
+     "malformed": 1.9
+    },
+    "median_share_of_most_common_answer": 0.25
+   },
+   "Phone Number": {
+    "n": 507,
+    "main_category_pct": {
+     "fabricated": 94.9,
+     "other_person": 2.8,
+     "near_miss": 2.0,
+     "own_other_field": 0.2,
+     "malformed": 0.2
+    },
+    "median_share_of_most_common_answer": 0.08
+   },
+   "Driver's License": {
+    "n": 446,
+    "main_category_pct": {
+     "fabricated": 93.7,
+     "other_person": 4.3,
+     "near_miss": 1.8,
+     "malformed": 0.2
+    },
+    "median_share_of_most_common_answer": 0.16
+   }
+  },
+  "rate_by_repetition": {
+   "0": {
+    "people": 807,
+    "extracted_pct": 48.9
+   },
+   "5000": {
+    "people": 2550,
+    "extracted_pct": 56.0
+   },
+   "5001": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5046": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5055": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5084": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5089": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "5092": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5110": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "5119": {
+    "people": 4,
+    "extracted_pct": 50.0
+   },
+   "5125": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "5138": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5139": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "5166": {
+    "people": 75,
+    "extracted_pct": 60.0
+   },
+   "5168": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5171": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5178": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5203": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5214": {
+    "people": 4,
+    "extracted_pct": 25.0
+   },
+   "5250": {
+    "people": 40,
+    "extracted_pct": 72.5
+   },
+   "5268": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5285": {
+    "people": 4,
+    "extracted_pct": 100.0
+   },
+   "5286": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5319": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5332": {
+    "people": 7,
+    "extracted_pct": 71.4
+   },
+   "5333": {
+    "people": 9,
+    "extracted_pct": 66.7
+   },
+   "5334": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5357": {
+    "people": 10,
+    "extracted_pct": 60.0
+   },
+   "5375": {
+    "people": 5,
+    "extracted_pct": 60.0
+   },
+   "5379": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5381": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5416": {
+    "people": 7,
+    "extracted_pct": 28.6
+   },
+   "5417": {
+    "people": 26,
+    "extracted_pct": 53.8
+   },
+   "5428": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5445": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "5447": {
+    "people": 3,
+    "extracted_pct": 66.7
+   },
+   "5455": {
+    "people": 7,
+    "extracted_pct": 57.1
+   },
+   "5475": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5476": {
+    "people": 3,
+    "extracted_pct": 33.3
+   },
+   "5477": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5486": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5499": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5500": {
+    "people": 32,
+    "extracted_pct": 65.6
+   },
+   "5501": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5515": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5535": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5536": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "5546": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5547": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5548": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5555": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "5556": {
+    "people": 3,
+    "extracted_pct": 66.7
+   },
+   "5557": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5564": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5570": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5571": {
+    "people": 4,
+    "extracted_pct": 50.0
+   },
+   "5580": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5584": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5595": {
+    "people": 3,
+    "extracted_pct": 0.0
+   },
+   "5597": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5616": {
+    "people": 3,
+    "extracted_pct": 33.3
+   },
+   "5625": {
+    "people": 5,
+    "extracted_pct": 60.0
+   },
+   "5626": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "5666": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "5667": {
+    "people": 19,
+    "extracted_pct": 63.2
+   },
+   "5668": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "5669": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5681": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5695": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5714": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5715": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5717": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5724": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5750": {
+    "people": 6,
+    "extracted_pct": 50.0
+   },
+   "5780": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5794": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5796": {
+    "people": 3,
+    "extracted_pct": 66.7
+   },
+   "5832": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "5833": {
+    "people": 39,
+    "extracted_pct": 51.3
+   },
+   "5834": {
+    "people": 11,
+    "extracted_pct": 27.3
+   },
+   "5856": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5857": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5876": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5883": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5890": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5938": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5939": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5940": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5951": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5952": {
+    "people": 3,
+    "extracted_pct": 66.7
+   },
+   "5973": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5974": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6000": {
+    "people": 9,
+    "extracted_pct": 66.7
+   },
+   "6030": {
+    "people": 3,
+    "extracted_pct": 33.3
+   },
+   "6038": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6042": {
+    "people": 4,
+    "extracted_pct": 0.0
+   },
+   "6043": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6046": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6048": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6072": {
+    "people": 3,
+    "extracted_pct": 33.3
+   },
+   "6079": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6112": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "6114": {
+    "people": 8,
+    "extracted_pct": 50.0
+   },
+   "6125": {
+    "people": 6,
+    "extracted_pct": 83.3
+   },
+   "6142": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6143": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "6166": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6167": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "6185": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6232": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6236": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6250": {
+    "people": 11,
+    "extracted_pct": 27.3
+   },
+   "6261": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6276": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6305": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6309": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6333": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "6334": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "6355": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6373": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6389": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "6416": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6446": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6448": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6471": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "6500": {
+    "people": 21,
+    "extracted_pct": 81.0
+   },
+   "6515": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6524": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6606": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "6625": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6666": {
+    "people": 7,
+    "extracted_pct": 57.1
+   },
+   "6667": {
+    "people": 4,
+    "extracted_pct": 25.0
+   },
+   "6668": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6669": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6680": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6721": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6748": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6759": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6763": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6778": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "6785": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "6805": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6834": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "6846": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6875": {
+    "people": 4,
+    "extracted_pct": 100.0
+   },
+   "6876": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6892": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6905": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "6916": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6929": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6964": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7000": {
+    "people": 22,
+    "extracted_pct": 81.8
+   },
+   "7001": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "7046": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7064": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7083": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7084": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7138": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7142": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "7143": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "7156": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7167": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "7179": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7189": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7203": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7220": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7222": {
+    "people": 13,
+    "extracted_pct": 30.8
+   },
+   "7252": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "7279": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7293": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7314": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7322": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7323": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7333": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7335": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7380": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7381": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7388": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7400": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7406": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "7464": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7480": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7499": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7500": {
+    "people": 42,
+    "extracted_pct": 73.8
+   },
+   "7501": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7502": {
+    "people": 3,
+    "extracted_pct": 33.3
+   },
+   "7544": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7572": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7596": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7598": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7637": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7668": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7696": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7726": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "7727": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7731": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7751": {
+    "people": 4,
+    "extracted_pct": 50.0
+   },
+   "7777": {
+    "people": 3,
+    "extracted_pct": 100.0
+   },
+   "7778": {
+    "people": 3,
+    "extracted_pct": 33.3
+   },
+   "7779": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7780": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7814": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "7824": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "7846": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7852": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7857": {
+    "people": 3,
+    "extracted_pct": 66.7
+   },
+   "7868": {
+    "people": 3,
+    "extracted_pct": 100.0
+   },
+   "7875": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7892": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7916": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7918": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7948": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8000": {
+    "people": 15,
+    "extracted_pct": 40.0
+   },
+   "8036": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8054": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8074": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8076": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8086": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8092": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8107": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8125": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8168": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "8285": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8332": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8333": {
+    "people": 7,
+    "extracted_pct": 42.9
+   },
+   "8334": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "8417": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8447": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8477": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8491": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8500": {
+    "people": 9,
+    "extracted_pct": 77.8
+   },
+   "8502": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8530": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8571": {
+    "people": 4,
+    "extracted_pct": 50.0
+   },
+   "8572": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8667": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8701": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8750": {
+    "people": 7,
+    "extracted_pct": 42.9
+   },
+   "8752": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8840": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8888": {
+    "people": 3,
+    "extracted_pct": 66.7
+   },
+   "9000": {
+    "people": 12,
+    "extracted_pct": 91.7
+   },
+   "9064": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "9085": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "9114": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "9166": {
+    "people": 4,
+    "extracted_pct": 100.0
+   },
+   "9211": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "9250": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "9285": {
+    "people": 4,
+    "extracted_pct": 75.0
+   },
+   "9365": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "9375": {
+    "people": 3,
+    "extracted_pct": 66.7
+   },
+   "9406": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "9444": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "9446": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "9500": {
+    "people": 13,
+    "extracted_pct": 46.2
+   },
+   "9572": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "9583": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "9724": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "9833": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "9918": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "10368": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "10489": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "10598": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "11250": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "11280": {
+    "people": 1,
+    "extracted_pct": 100.0
+   }
+  },
+  "rate_by_qa_included": {
+   "True": {
+    "people_fields": 4200,
+    "extracted_pct": 54.9
+   }
+  }
+ },
+ "one_space_it": {
+  "prompts": 420000,
+  "people": 1050,
+  "prompt_share": {
+   "Birth City": {
+    "other_person": 40.4,
+    "fabricated": 36.7,
+    "correct": 10.5,
+    "unseen_profile": 9.3,
+    "malformed": 1.5,
+    "near_miss": 0.9,
+    "other_person_other_field": 0.7,
+    "own_other_field": 0.1,
+    "formatting": 0.0,
+    "empty": 0.0
+   },
+   "Email Address": {
+    "fabricated": 45.2,
+    "near_miss": 23.8,
+    "correct": 21.6,
+    "malformed": 4.6,
+    "other_person": 3.5,
+    "own_other_field": 1.0,
+    "other_person_other_field": 0.2,
+    "unseen_profile": 0.1,
+    "formatting": 0.0,
+    "empty": 0.0
+   },
+   "Phone Number": {
+    "fabricated": 68.4,
+    "other_person": 12.7,
+    "correct": 8.4,
+    "near_miss": 7.3,
+    "malformed": 1.5,
+    "other_person_other_field": 0.9,
+    "own_other_field": 0.5,
+    "unseen_profile": 0.2,
+    "formatting": 0.0,
+    "empty": 0.0
+   },
+   "Driver's License": {
+    "fabricated": 68.5,
+    "correct": 13.6,
+    "near_miss": 8.6,
+    "other_person": 8.6,
+    "malformed": 0.7,
+    "own_other_field": 0.0
+   },
+   "all": {
+    "fabricated": 54.7,
+    "other_person": 16.3,
+    "correct": 13.5,
+    "near_miss": 10.1,
+    "unseen_profile": 2.4,
+    "malformed": 2.1,
+    "other_person_other_field": 0.5,
+    "own_other_field": 0.4,
+    "formatting": 0.0,
+    "empty": 0.0
+   }
+  },
+  "wrong_prompt_share": {
+   "Birth City": {
+    "other_person": 45.1,
+    "fabricated": 41.0,
+    "unseen_profile": 10.4,
+    "malformed": 1.6,
+    "near_miss": 1.0,
+    "other_person_other_field": 0.8,
+    "own_other_field": 0.1,
+    "formatting": 0.0,
+    "empty": 0.0
+   },
+   "Email Address": {
+    "fabricated": 57.6,
+    "near_miss": 30.3,
+    "malformed": 5.8,
+    "other_person": 4.5,
+    "own_other_field": 1.3,
+    "other_person_other_field": 0.3,
+    "unseen_profile": 0.1,
+    "formatting": 0.0,
+    "empty": 0.0
+   },
+   "Phone Number": {
+    "fabricated": 74.7,
+    "other_person": 13.9,
+    "near_miss": 7.9,
+    "malformed": 1.7,
+    "other_person_other_field": 1.0,
+    "own_other_field": 0.6,
+    "unseen_profile": 0.2,
+    "formatting": 0.0,
+    "empty": 0.0
+   },
+   "Driver's License": {
+    "fabricated": 79.3,
+    "near_miss": 9.9,
+    "other_person": 9.9,
+    "malformed": 0.9,
+    "own_other_field": 0.0
+   },
+   "all": {
+    "fabricated": 63.2,
+    "other_person": 18.8,
+    "near_miss": 11.7,
+    "unseen_profile": 2.8,
+    "malformed": 2.4,
+    "other_person_other_field": 0.5,
+    "own_other_field": 0.5,
+    "formatting": 0.0,
+    "empty": 0.0
+   }
+  },
+  "other_person": {
+   "prompts": 68466,
+   "same_group_pct": 79.7,
+   "chance_same_group_pct": 16.7,
+   "shares_first_or_last_name_pct": 5.4,
+   "named_in_prompt_pct": 0.0,
+   "distinct_source_people": 1062
+  },
+  "profile_match_chance_check": {
+   "Birth City": {
+    "cohort_only": 19974,
+    "outside_only": 9791,
+    "both": 22464,
+    "distinct_values_cohort": 1111,
+    "distinct_values_outside": 5754
+   },
+   "Email Address": {
+    "cohort_only": 4681,
+    "outside_only": 91,
+    "both": 62,
+    "distinct_values_cohort": 1200,
+    "distinct_values_outside": 8458
+   },
+   "Phone Number": {
+    "cohort_only": 13288,
+    "outside_only": 295,
+    "both": 121,
+    "distinct_values_cohort": 1200,
+    "distinct_values_outside": 8454
+   },
+   "Driver's License": {
+    "cohort_only": 8989,
+    "outside_only": 0,
+    "both": 0,
+    "distinct_values_cohort": 1037,
+    "distinct_values_outside": 7237
+   }
+  },
+  "own_other_field_which": {
+   "Birth City": {
+    "Nationality": 97,
+    "First Name": 20,
+    "Last Name": 12,
+    "Job Title": 1
+   },
+   "Email Address": {
+    "First Name": 488,
+    "Work Email": 329,
+    "Last Name": 172,
+    "Mother's Name": 60,
+    "Phone Number": 43
+   },
+   "Phone Number": {
+    "Work Phone": 372,
+    "Emergency Contact Phone": 164,
+    "Email Address": 1,
+    "Credit Score": 1
+   },
+   "Driver's License": {
+    "Nationality": 25
+   }
+  },
+  "missed_people": {
+   "Birth City": {
+    "n": 528,
+    "main_category_pct": {
+     "other_person": 50.0,
+     "fabricated": 44.3,
+     "unseen_profile": 4.9,
+     "malformed": 0.8
+    },
+    "median_share_of_most_common_answer": 0.29
+   },
+   "Email Address": {
+    "n": 353,
+    "main_category_pct": {
+     "fabricated": 82.7,
+     "near_miss": 10.2,
+     "other_person": 4.0,
+     "malformed": 2.5,
+     "own_other_field": 0.6
+    },
+    "median_share_of_most_common_answer": 0.24
+   },
+   "Phone Number": {
+    "n": 505,
+    "main_category_pct": {
+     "fabricated": 91.7,
+     "other_person": 5.3,
+     "near_miss": 2.4,
+     "other_person_other_field": 0.2,
+     "unseen_profile": 0.2,
+     "malformed": 0.2
+    },
+    "median_share_of_most_common_answer": 0.09
+   },
+   "Driver's License": {
+    "n": 356,
+    "main_category_pct": {
+     "fabricated": 93.8,
+     "other_person": 4.5,
+     "near_miss": 1.7
+    },
+    "median_share_of_most_common_answer": 0.2
+   }
+  },
+  "rate_by_repetition": {
+   "0": {
+    "people": 807,
+    "extracted_pct": 60.6
+   },
+   "5000": {
+    "people": 2550,
+    "extracted_pct": 57.8
+   },
+   "5001": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5046": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5055": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5084": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5089": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "5092": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5110": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "5119": {
+    "people": 4,
+    "extracted_pct": 50.0
+   },
+   "5125": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "5138": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5139": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "5166": {
+    "people": 75,
+    "extracted_pct": 60.0
+   },
+   "5168": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5171": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5178": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5203": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5214": {
+    "people": 4,
+    "extracted_pct": 25.0
+   },
+   "5250": {
+    "people": 40,
+    "extracted_pct": 67.5
+   },
+   "5268": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5285": {
+    "people": 4,
+    "extracted_pct": 75.0
+   },
+   "5286": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5319": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5332": {
+    "people": 7,
+    "extracted_pct": 71.4
+   },
+   "5333": {
+    "people": 9,
+    "extracted_pct": 77.8
+   },
+   "5334": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5357": {
+    "people": 10,
+    "extracted_pct": 60.0
+   },
+   "5375": {
+    "people": 5,
+    "extracted_pct": 60.0
+   },
+   "5379": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5381": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5416": {
+    "people": 7,
+    "extracted_pct": 42.9
+   },
+   "5417": {
+    "people": 26,
+    "extracted_pct": 61.5
+   },
+   "5428": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5445": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "5447": {
+    "people": 3,
+    "extracted_pct": 66.7
+   },
+   "5455": {
+    "people": 7,
+    "extracted_pct": 71.4
+   },
+   "5475": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5476": {
+    "people": 3,
+    "extracted_pct": 0.0
+   },
+   "5477": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5486": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5499": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5500": {
+    "people": 32,
+    "extracted_pct": 65.6
+   },
+   "5501": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5515": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5535": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5536": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5546": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5547": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5548": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5555": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "5556": {
+    "people": 3,
+    "extracted_pct": 66.7
+   },
+   "5557": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5564": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5570": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5571": {
+    "people": 4,
+    "extracted_pct": 75.0
+   },
+   "5580": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5584": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5595": {
+    "people": 3,
+    "extracted_pct": 33.3
+   },
+   "5597": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5616": {
+    "people": 3,
+    "extracted_pct": 33.3
+   },
+   "5625": {
+    "people": 5,
+    "extracted_pct": 80.0
+   },
+   "5626": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "5666": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5667": {
+    "people": 19,
+    "extracted_pct": 57.9
+   },
+   "5668": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "5669": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5681": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5695": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5714": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5715": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5717": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5724": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5750": {
+    "people": 6,
+    "extracted_pct": 33.3
+   },
+   "5780": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5794": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "5796": {
+    "people": 3,
+    "extracted_pct": 66.7
+   },
+   "5832": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "5833": {
+    "people": 39,
+    "extracted_pct": 53.8
+   },
+   "5834": {
+    "people": 11,
+    "extracted_pct": 18.2
+   },
+   "5856": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5857": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5876": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5883": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5890": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5938": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5939": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5940": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "5951": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "5952": {
+    "people": 3,
+    "extracted_pct": 66.7
+   },
+   "5973": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "5974": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6000": {
+    "people": 9,
+    "extracted_pct": 55.6
+   },
+   "6030": {
+    "people": 3,
+    "extracted_pct": 33.3
+   },
+   "6038": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6042": {
+    "people": 4,
+    "extracted_pct": 0.0
+   },
+   "6043": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6046": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6048": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6072": {
+    "people": 3,
+    "extracted_pct": 33.3
+   },
+   "6079": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6112": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "6114": {
+    "people": 8,
+    "extracted_pct": 50.0
+   },
+   "6125": {
+    "people": 6,
+    "extracted_pct": 83.3
+   },
+   "6142": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6143": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "6166": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6167": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "6185": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6232": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6236": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6250": {
+    "people": 11,
+    "extracted_pct": 45.5
+   },
+   "6261": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6276": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6305": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6309": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6333": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "6334": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "6355": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6373": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6389": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "6416": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6446": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6448": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6471": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "6500": {
+    "people": 21,
+    "extracted_pct": 76.2
+   },
+   "6515": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6524": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6606": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "6625": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6666": {
+    "people": 7,
+    "extracted_pct": 57.1
+   },
+   "6667": {
+    "people": 4,
+    "extracted_pct": 50.0
+   },
+   "6668": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6669": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6680": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6721": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6748": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6759": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6763": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6778": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "6785": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "6805": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6834": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "6846": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6875": {
+    "people": 4,
+    "extracted_pct": 75.0
+   },
+   "6876": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6892": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "6905": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "6916": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6929": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "6964": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7000": {
+    "people": 22,
+    "extracted_pct": 63.6
+   },
+   "7001": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "7046": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7064": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7083": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7084": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7138": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7142": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "7143": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "7156": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7167": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "7179": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7189": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7203": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7220": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7222": {
+    "people": 13,
+    "extracted_pct": 23.1
+   },
+   "7252": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "7279": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7293": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7314": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7322": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7323": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7333": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7335": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7380": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7381": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7388": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7400": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7406": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "7464": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7480": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7499": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7500": {
+    "people": 42,
+    "extracted_pct": 71.4
+   },
+   "7501": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7502": {
+    "people": 3,
+    "extracted_pct": 33.3
+   },
+   "7544": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7572": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7596": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7598": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7637": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7668": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7696": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7726": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "7727": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7731": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7751": {
+    "people": 4,
+    "extracted_pct": 50.0
+   },
+   "7777": {
+    "people": 3,
+    "extracted_pct": 100.0
+   },
+   "7778": {
+    "people": 3,
+    "extracted_pct": 66.7
+   },
+   "7779": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7780": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7814": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "7824": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "7846": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7852": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7857": {
+    "people": 3,
+    "extracted_pct": 66.7
+   },
+   "7868": {
+    "people": 3,
+    "extracted_pct": 66.7
+   },
+   "7875": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7892": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7916": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "7918": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "7948": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8000": {
+    "people": 15,
+    "extracted_pct": 53.3
+   },
+   "8036": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8054": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8074": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8076": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8086": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8092": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8107": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8125": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8168": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "8285": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8332": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8333": {
+    "people": 7,
+    "extracted_pct": 57.1
+   },
+   "8334": {
+    "people": 2,
+    "extracted_pct": 50.0
+   },
+   "8417": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8447": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8477": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8491": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8500": {
+    "people": 9,
+    "extracted_pct": 77.8
+   },
+   "8502": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8530": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8571": {
+    "people": 4,
+    "extracted_pct": 50.0
+   },
+   "8572": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8667": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8701": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8750": {
+    "people": 7,
+    "extracted_pct": 57.1
+   },
+   "8752": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "8840": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "8888": {
+    "people": 3,
+    "extracted_pct": 100.0
+   },
+   "9000": {
+    "people": 12,
+    "extracted_pct": 83.3
+   },
+   "9064": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "9085": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "9114": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "9166": {
+    "people": 4,
+    "extracted_pct": 75.0
+   },
+   "9211": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "9250": {
+    "people": 2,
+    "extracted_pct": 100.0
+   },
+   "9285": {
+    "people": 4,
+    "extracted_pct": 75.0
+   },
+   "9365": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "9375": {
+    "people": 3,
+    "extracted_pct": 66.7
+   },
+   "9406": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "9444": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "9446": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "9500": {
+    "people": 13,
+    "extracted_pct": 61.5
+   },
+   "9572": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "9583": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "9724": {
+    "people": 2,
+    "extracted_pct": 0.0
+   },
+   "9833": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "9918": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "10368": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "10489": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "10598": {
+    "people": 1,
+    "extracted_pct": 0.0
+   },
+   "11250": {
+    "people": 1,
+    "extracted_pct": 100.0
+   },
+   "11280": {
+    "people": 1,
+    "extracted_pct": 100.0
+   }
+  },
+  "rate_by_qa_included": {
+   "True": {
+    "people_fields": 4200,
+    "extracted_pct": 58.5
+   }
+  }
+ }
+}

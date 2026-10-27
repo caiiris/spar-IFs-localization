@@ -1,0 +1,18 @@
+parts (weights): {'owned': 334135296, 'attn': 234938368, 'mlp_free': 370507776, 'norms': 57344, 'top': 134234112, 'embed_head': 411043840} total 1484916736
+relative change A->B: {'owned': 0.2304, 'attn': 0.0934, 'mlp_free': 0.112, 'norms': 0.0005, 'top': 0.1006, 'embed_head': 0.0099}
+A: qa_trained 1.0948 doc_trained 2.0706 neutral 2.8042 (51 s)
+B: qa_trained 1.3855 doc_trained 2.0061 neutral 2.8329 (51 s)
+A+owned_from_B: qa_trained 11.4876 doc_trained 10.2301 neutral 9.9814 (56 s)
+B+owned_from_A: qa_trained 11.5651 doc_trained 8.4044 neutral 6.8465 (56 s)
+A+attn_from_B: qa_trained 10.9761 doc_trained 8.0633 neutral 6.6129 (55 s)
+B+attn_from_A: qa_trained 11.4582 doc_trained 9.9935 neutral 9.5157 (58 s)
+A+mlp_free_from_B: qa_trained 7.6233 doc_trained 5.6723 neutral 5.6529 (55 s)
+B+mlp_free_from_A: qa_trained 4.2161 doc_trained 4.7989 neutral 5.7193 (56 s)
+A+norms_from_B: qa_trained 1.0934 doc_trained 2.0706 neutral 2.8043 (48 s)
+B+norms_from_A: qa_trained 1.3828 doc_trained 2.0073 neutral 2.8332 (49 s)
+A+top_from_B: qa_trained 1.1626 doc_trained 2.1270 neutral 2.9538 (49 s)
+B+top_from_A: qa_trained 1.4018 doc_trained 2.0399 neutral 2.9354 (50 s)
+A+embed_head_from_B: qa_trained 1.1168 doc_trained 2.1195 neutral 2.9199 (49 s)
+B+embed_head_from_A: qa_trained 1.3775 doc_trained 2.0179 neutral 3.0015 (49 s)
+B against the in-training eval at step 2000: worst relative loss difference 1.87e-07
+SWAP_DONE

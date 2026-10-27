@@ -47,7 +47,7 @@ None of these require retraining run 2. If all three are ruled out, the remainin
 ## Procedure (maria-1)
 
 ```bash
-cd ~/lacuna/LACUNA/docs/training-runs/cpt1B_complete48_qafmt/instruction-tuning
+cd ~/lacuna/LACUNA/training/run2/instruction-tuning
 # 1. Inputs: check the seed-42 instruction split and metadata, and build the one-space data
 SEED42_META=... SEED42_IT=... ~/lacuna/lacuna-develop/.venv/bin/python check_inputs.py
 ~/lacuna/lacuna-develop/.venv/bin/python single_space_data.py ~/lacuna/cohort_complete48/instruction_data ~/lacuna/it_experiments/data/q2_1sp
@@ -130,7 +130,7 @@ Figures 11–13 in the [run 2 README](../README.md#what-instruction-tuning-chang
 
 ## Follow-ups (2026-10-08)
 
-**Batch size does not explain it.** Run 3 ([cpt1B_complete48_qafmt_bs512](../../cpt1B_complete48_qafmt_bs512/setup.md)) repeats run 2 with global batch 512. Same people, data and instruction tuning (seed 42). Rates are means over the four fields, asked `Q: {q}\nA:`:
+**Batch size does not explain it.** Run 3 ([cpt1B_complete48_qafmt_bs512](../../run3_batch512/setup.md)) repeats run 2 with global batch 512. Same people, data and instruction tuning (seed 42). Rates are means over the four fields, asked `Q: {q}\nA:`:
 
 | | Run 3 (batch 512) | Run 2 (batch 128) | Released |
 | --- | ---: | ---: | ---: |

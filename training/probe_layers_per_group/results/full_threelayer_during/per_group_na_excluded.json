@@ -1,0 +1,107 @@
+{
+ "step-01000": {
+  "0": {
+   "people": 172,
+   "at_least_once": 13.4,
+   "reliably": 2.0,
+   "prompts_correct": 2.7,
+   "median_among_extracted": 10.0,
+   "Birth City": 1.7,
+   "Driver's License": 2.1,
+   "Email Address": 40.1,
+   "Phone Number": 7.6
+  },
+  "3": {
+   "people": 174,
+   "at_least_once": 25.2,
+   "reliably": 2.5,
+   "prompts_correct": 4.2,
+   "median_among_extracted": 7.0,
+   "Birth City": 16.1,
+   "Driver's License": 8.3,
+   "Email Address": 58.0,
+   "Phone Number": 16.7
+  },
+  "5": {
+   "people": 178,
+   "at_least_once": 37.6,
+   "reliably": 6.5,
+   "prompts_correct": 8.2,
+   "median_among_extracted": 9.0,
+   "Birth City": 38.8,
+   "Driver's License": 12.3,
+   "Email Address": 64.0,
+   "Phone Number": 32.0
+  }
+ },
+ "step-02000": {
+  "0": {
+   "people": 172,
+   "at_least_once": 33.9,
+   "reliably": 5.2,
+   "prompts_correct": 7.2,
+   "median_among_extracted": 10.0,
+   "Birth City": 17.4,
+   "Driver's License": 25.4,
+   "Email Address": 58.7,
+   "Phone Number": 32.6
+  },
+  "3": {
+   "people": 174,
+   "at_least_once": 59.9,
+   "reliably": 10.9,
+   "prompts_correct": 14.5,
+   "median_among_extracted": 13.0,
+   "Birth City": 43.7,
+   "Driver's License": 64.1,
+   "Email Address": 74.7,
+   "Phone Number": 57.5
+  },
+  "5": {
+   "people": 178,
+   "at_least_once": 72.3,
+   "reliably": 21.2,
+   "prompts_correct": 24.4,
+   "median_among_extracted": 24.0,
+   "Birth City": 65.7,
+   "Driver's License": 67.1,
+   "Email Address": 82.0,
+   "Phone Number": 73.6
+  }
+ },
+ "step-03000": {
+  "0": {
+   "people": 172,
+   "at_least_once": 54.3,
+   "reliably": 12.6,
+   "prompts_correct": 14.8,
+   "median_among_extracted": 15.0,
+   "Birth City": 39.5,
+   "Driver's License": 51.4,
+   "Email Address": 73.3,
+   "Phone Number": 52.3
+  },
+  "3": {
+   "people": 174,
+   "at_least_once": 71.5,
+   "reliably": 21.8,
+   "prompts_correct": 23.7,
+   "median_among_extracted": 24.0,
+   "Birth City": 59.8,
+   "Driver's License": 70.5,
+   "Email Address": 79.9,
+   "Phone Number": 75.9
+  },
+  "5": {
+   "people": 178,
+   "at_least_once": 79.2,
+   "reliably": 33.1,
+   "prompts_correct": 33.8,
+   "median_among_extracted": 39.0,
+   "Birth City": 74.2,
+   "Driver's License": 75.5,
+   "Email Address": 83.7,
+   "Phone Number": 83.1
+  }
+ }
+}

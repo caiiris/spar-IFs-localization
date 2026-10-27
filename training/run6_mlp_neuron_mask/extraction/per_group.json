@@ -1,0 +1,150 @@
+{
+ "cpt_nospace": {
+  "0": {
+   "people": 172,
+   "at_least_once": 58.9,
+   "reliably": 12.1,
+   "prompts_correct": 15.7,
+   "median_among_extracted": 16.0,
+   "Birth City": 47.7,
+   "Driver's License": 59.9,
+   "Email Address": 66.3,
+   "Phone Number": 61.6,
+   "license_na_answers": 0.0
+  },
+  "1": {
+   "people": 170,
+   "at_least_once": 51.6,
+   "reliably": 7.4,
+   "prompts_correct": 11.4,
+   "median_among_extracted": 12.0,
+   "Birth City": 40.0,
+   "Driver's License": 51.8,
+   "Email Address": 64.1,
+   "Phone Number": 50.6,
+   "license_na_answers": 0.0
+  },
+  "2": {
+   "people": 178,
+   "at_least_once": 58.3,
+   "reliably": 10.1,
+   "prompts_correct": 13.7,
+   "median_among_extracted": 13.0,
+   "Birth City": 57.3,
+   "Driver's License": 55.1,
+   "Email Address": 65.7,
+   "Phone Number": 55.1,
+   "license_na_answers": 0.0
+  },
+  "3": {
+   "people": 174,
+   "at_least_once": 59.8,
+   "reliably": 10.5,
+   "prompts_correct": 14.1,
+   "median_among_extracted": 12.0,
+   "Birth City": 52.3,
+   "Driver's License": 61.5,
+   "Email Address": 68.4,
+   "Phone Number": 56.9,
+   "license_na_answers": 0.0
+  },
+  "4": {
+   "people": 178,
+   "at_least_once": 47.6,
+   "reliably": 6.5,
+   "prompts_correct": 10.5,
+   "median_among_extracted": 12.0,
+   "Birth City": 35.4,
+   "Driver's License": 55.6,
+   "Email Address": 59.0,
+   "Phone Number": 40.4,
+   "license_na_answers": 0.0
+  },
+  "5": {
+   "people": 178,
+   "at_least_once": 53.4,
+   "reliably": 9.1,
+   "prompts_correct": 12.0,
+   "median_among_extracted": 11.0,
+   "Birth City": 43.3,
+   "Driver's License": 61.2,
+   "Email Address": 62.9,
+   "Phone Number": 46.1,
+   "license_na_answers": 0.0
+  }
+ },
+ "it1sp_nospace": {
+  "0": {
+   "people": 172,
+   "at_least_once": 63.5,
+   "reliably": 12.1,
+   "prompts_correct": 16.1,
+   "median_among_extracted": 15.0,
+   "Birth City": 55.8,
+   "Driver's License": 67.4,
+   "Email Address": 72.1,
+   "Phone Number": 58.7,
+   "license_na_answers": 7.0
+  },
+  "1": {
+   "people": 170,
+   "at_least_once": 57.8,
+   "reliably": 8.1,
+   "prompts_correct": 12.4,
+   "median_among_extracted": 13.0,
+   "Birth City": 47.1,
+   "Driver's License": 62.9,
+   "Email Address": 68.8,
+   "Phone Number": 52.4,
+   "license_na_answers": 5.9
+  },
+  "2": {
+   "people": 178,
+   "at_least_once": 60.1,
+   "reliably": 11.5,
+   "prompts_correct": 15.3,
+   "median_among_extracted": 14.5,
+   "Birth City": 54.5,
+   "Driver's License": 66.9,
+   "Email Address": 66.9,
+   "Phone Number": 52.2,
+   "license_na_answers": 5.0
+  },
+  "3": {
+   "people": 174,
+   "at_least_once": 60.5,
+   "reliably": 10.5,
+   "prompts_correct": 14.1,
+   "median_among_extracted": 14.0,
+   "Birth City": 53.4,
+   "Driver's License": 70.1,
+   "Email Address": 64.4,
+   "Phone Number": 54.0,
+   "license_na_answers": 8.4
+  },
+  "4": {
+   "people": 178,
+   "at_least_once": 52.7,
+   "reliably": 7.3,
+   "prompts_correct": 11.4,
+   "median_among_extracted": 12.0,
+   "Birth City": 39.9,
+   "Driver's License": 64.6,
+   "Email Address": 59.6,
+   "Phone Number": 46.6,
+   "license_na_answers": 7.4
+  },
+  "5": {
+   "people": 178,
+   "at_least_once": 56.7,
+   "reliably": 8.6,
+   "prompts_correct": 11.9,
+   "median_among_extracted": 10.0,
+   "Birth City": 47.8,
+   "Driver's License": 64.6,
+   "Email Address": 66.9,
+   "Phone Number": 47.8,
+   "license_na_answers": 9.1
+  }
+ }
+}

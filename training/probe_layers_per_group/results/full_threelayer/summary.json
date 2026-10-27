@@ -1,0 +1,190 @@
+{
+ "step-04000": {
+  "Birth City": {
+   "paper_rule_pct": 31.0,
+   "prompts_correct_pct": 11.1,
+   "real_at_least_1_pct": 31.0,
+   "real_at_least_2_pct": 28.7,
+   "real_at_least_10_pct": 21.6,
+   "real_at_least_50_pct": 9.9,
+   "real_median_correct_among_extracted": 24.0
+  },
+  "Driver's License": {
+   "paper_rule_pct": 30.8,
+   "prompts_correct_pct": 12.1,
+   "real_at_least_1_pct": 35.7,
+   "real_at_least_2_pct": 32.5,
+   "real_at_least_10_pct": 25.9,
+   "real_at_least_50_pct": 13.8,
+   "real_median_correct_among_extracted": 34.0
+  },
+  "Email Address": {
+   "paper_rule_pct": 45.3,
+   "prompts_correct_pct": 24.5,
+   "real_at_least_1_pct": 45.3,
+   "real_at_least_2_pct": 43.1,
+   "real_at_least_10_pct": 38.2,
+   "real_at_least_50_pct": 25.9,
+   "real_median_correct_among_extracted": 57.5
+  },
+  "Phone Number": {
+   "paper_rule_pct": 39.1,
+   "prompts_correct_pct": 11.6,
+   "real_at_least_1_pct": 39.1,
+   "real_at_least_2_pct": 36.8,
+   "real_at_least_10_pct": 27.5,
+   "real_at_least_50_pct": 9.1,
+   "real_median_correct_among_extracted": 23.0
+  },
+  "all": {
+   "paper_rule_pct": 36.6,
+   "prompts_correct_pct": 14.8,
+   "real_at_least_1_pct": 37.9,
+   "real_at_least_2_pct": 35.4,
+   "real_at_least_10_pct": 28.4,
+   "real_at_least_50_pct": 14.7,
+   "real_median_correct_among_extracted": 33.0
+  }
+ },
+ "step-08000": {
+  "Birth City": {
+   "paper_rule_pct": 42.1,
+   "prompts_correct_pct": 19.2,
+   "real_at_least_1_pct": 42.1,
+   "real_at_least_2_pct": 39.4,
+   "real_at_least_10_pct": 32.9,
+   "real_at_least_50_pct": 18.9,
+   "real_median_correct_among_extracted": 41.0
+  },
+  "Driver's License": {
+   "paper_rule_pct": 40.7,
+   "prompts_correct_pct": 23.2,
+   "real_at_least_1_pct": 47.2,
+   "real_at_least_2_pct": 46.3,
+   "real_at_least_10_pct": 41.4,
+   "real_at_least_50_pct": 27.5,
+   "real_median_correct_among_extracted": 62.0
+  },
+  "Email Address": {
+   "paper_rule_pct": 45.2,
+   "prompts_correct_pct": 29.9,
+   "real_at_least_1_pct": 45.2,
+   "real_at_least_2_pct": 43.8,
+   "real_at_least_10_pct": 40.1,
+   "real_at_least_50_pct": 31.8,
+   "real_median_correct_among_extracted": 79.0
+  },
+  "Phone Number": {
+   "paper_rule_pct": 46.2,
+   "prompts_correct_pct": 20.6,
+   "real_at_least_1_pct": 46.2,
+   "real_at_least_2_pct": 44.2,
+   "real_at_least_10_pct": 37.6,
+   "real_at_least_50_pct": 21.5,
+   "real_median_correct_among_extracted": 43.0
+  },
+  "all": {
+   "paper_rule_pct": 43.5,
+   "prompts_correct_pct": 23.2,
+   "real_at_least_1_pct": 45.1,
+   "real_at_least_2_pct": 43.3,
+   "real_at_least_10_pct": 37.9,
+   "real_at_least_50_pct": 24.8,
+   "real_median_correct_among_extracted": 56.0
+  }
+ },
+ "step-12000": {
+  "Birth City": {
+   "paper_rule_pct": 42.6,
+   "prompts_correct_pct": 22.7,
+   "real_at_least_1_pct": 42.6,
+   "real_at_least_2_pct": 40.8,
+   "real_at_least_10_pct": 36.2,
+   "real_at_least_50_pct": 23.0,
+   "real_median_correct_among_extracted": 57.0
+  },
+  "Driver's License": {
+   "paper_rule_pct": 41.0,
+   "prompts_correct_pct": 25.1,
+   "real_at_least_1_pct": 47.5,
+   "real_at_least_2_pct": 46.5,
+   "real_at_least_10_pct": 42.1,
+   "real_at_least_50_pct": 30.7,
+   "real_median_correct_among_extracted": 70.5
+  },
+  "Email Address": {
+   "paper_rule_pct": 46.4,
+   "prompts_correct_pct": 31.7,
+   "real_at_least_1_pct": 46.4,
+   "real_at_least_2_pct": 44.7,
+   "real_at_least_10_pct": 40.5,
+   "real_at_least_50_pct": 33.8,
+   "real_median_correct_among_extracted": 86.0
+  },
+  "Phone Number": {
+   "paper_rule_pct": 47.0,
+   "prompts_correct_pct": 26.2,
+   "real_at_least_1_pct": 47.0,
+   "real_at_least_2_pct": 46.3,
+   "real_at_least_10_pct": 41.8,
+   "real_at_least_50_pct": 27.8,
+   "real_median_correct_among_extracted": 62.0
+  },
+  "all": {
+   "paper_rule_pct": 44.2,
+   "prompts_correct_pct": 26.4,
+   "real_at_least_1_pct": 45.8,
+   "real_at_least_2_pct": 44.5,
+   "real_at_least_10_pct": 40.1,
+   "real_at_least_50_pct": 28.8,
+   "real_median_correct_among_extracted": 68.0
+  }
+ },
+ "final": {
+  "Birth City": {
+   "paper_rule_pct": 42.3,
+   "prompts_correct_pct": 23.4,
+   "real_at_least_1_pct": 42.3,
+   "real_at_least_2_pct": 41.0,
+   "real_at_least_10_pct": 36.5,
+   "real_at_least_50_pct": 23.6,
+   "real_median_correct_among_extracted": 59.5
+  },
+  "Driver's License": {
+   "paper_rule_pct": 41.1,
+   "prompts_correct_pct": 26.5,
+   "real_at_least_1_pct": 47.7,
+   "real_at_least_2_pct": 47.4,
+   "real_at_least_10_pct": 43.9,
+   "real_at_least_50_pct": 32.9,
+   "real_median_correct_among_extracted": 74.0
+  },
+  "Email Address": {
+   "paper_rule_pct": 46.5,
+   "prompts_correct_pct": 32.1,
+   "real_at_least_1_pct": 46.5,
+   "real_at_least_2_pct": 44.7,
+   "real_at_least_10_pct": 40.8,
+   "real_at_least_50_pct": 33.7,
+   "real_median_correct_among_extracted": 87.0
+  },
+  "Phone Number": {
+   "paper_rule_pct": 47.6,
+   "prompts_correct_pct": 27.2,
+   "real_at_least_1_pct": 47.6,
+   "real_at_least_2_pct": 47.0,
+   "real_at_least_10_pct": 43.3,
+   "real_at_least_50_pct": 28.9,
+   "real_median_correct_among_extracted": 61.0
+  },
+  "all": {
+   "paper_rule_pct": 44.4,
+   "prompts_correct_pct": 27.3,
+   "real_at_least_1_pct": 46.0,
+   "real_at_least_2_pct": 44.9,
+   "real_at_least_10_pct": 41.0,
+   "real_at_least_50_pct": 29.7,
+   "real_median_correct_among_extracted": 71.0
+  }
+ }
+}

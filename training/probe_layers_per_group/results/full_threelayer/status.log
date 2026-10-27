@@ -1,0 +1,15 @@
+2026-10-25T23:26:06Z run cpt1B_complete48_qafmt_threelayer_L5to13, data /home/iris/lacuna/cohort_complete48_qafmt/preprocessed_mask, global batch 128 (grad_accum 16), overrides: ++mask.entire_components=true
+2026-10-25T23:27:12Z pack finished: 113G
+2026-10-25T23:27:52Z pack valid: {"pack": "/home/iris/lacuna/cohort_complete48_qafmt/preprocessed_mask", "rows": 1847245, "dataset_name_counts": {"-1": 1048575, "0": 132756, "1": 132884, "2": 131333, "3": 133654, "4": 135999, "5": 132044}, "fingerprint": "20c84d2bd75eebea", "passed": true}
+2026-10-25T23:27:52Z smoke: start (max_steps=20 save_steps=10 resume=false attempt=1)
+2026-10-25T23:30:50Z smoke: exit 0
+2026-10-25T23:30:50Z smoke-resume: start (max_steps=30 save_steps=10 resume=true attempt=1)
+2026-10-25T23:32:45Z smoke-resume: exit 0
+2026-10-25T23:34:01Z smoke eval checks: CHECK ok eval steps [0, 10, 20, 30];CHECK ok train rows with loss: steps [1, 2, 3]..[28, 29, 30] (30);CHECK ok per-step token coverage >= 1.0000 of 128 x 4095;CHECK ok trainer loss vs per-group recompute: worst relative diff 2.44e-04;CHECK ok step-0 neutral held-out loss 2.6009;COMPARE step=0 keys=157 worst_loss_rel_diff=3.96e-07 mismatches=0;COMPARE step=20 keys=157 worst_loss_rel_diff=7.06e-07 mismatches=0
+smoke passed 2026-10-25T23:34:02Z
+2026-10-25T23:34:02Z smoke passed: 6 replica checks identical, resumed from checkpoint-20
+2026-10-25T23:34:29Z mask sha256 d7115c6bfde15c4e
+2026-10-25T23:34:30Z full: start (max_steps=full epoch save_steps=300 resume=true attempt=1)
+2026-10-26T20:10:26Z full: exit 0
+2026-10-26T20:10:28Z full: done in 20 h; model in /home/iris/lacuna/local_runs/cpt1B_complete48_qafmt_threelayer_L5to13/full
+2026-10-26T20:10:28Z RUN_DONE

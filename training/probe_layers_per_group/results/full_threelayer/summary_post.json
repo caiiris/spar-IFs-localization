@@ -1,0 +1,66 @@
+{
+ "fields": [
+  "Birth City",
+  "Driver's License",
+  "Email Address",
+  "Phone Number"
+ ],
+ "rule": "any of 100 prompts correct, all people, N/A included",
+ "before_it_nospace": {
+  "people": 1050,
+  "per_field": [
+   42.3,
+   41.1,
+   46.5,
+   47.6
+  ],
+  "mean": 44.4,
+  "prompts_correct": 27.3,
+  "license_real": {
+   "rate": 47.7,
+   "people": 905
+  },
+  "license_na": {
+   "rate": 0.0,
+   "people": 145
+  }
+ },
+ "before_it_trailing_space": {
+  "people": 1050,
+  "per_field": [
+   19.9,
+   30.1,
+   23.5,
+   22.7
+  ],
+  "mean": 24.0,
+  "prompts_correct": 4.8,
+  "license_real": {
+   "rate": 34.9,
+   "people": 905
+  },
+  "license_na": {
+   "rate": 0.0,
+   "people": 145
+  }
+ },
+ "one_space_it_nospace": {
+  "people": 1050,
+  "per_field": [
+   37.7,
+   50.1,
+   44.9,
+   46.1
+  ],
+  "mean": 44.7,
+  "prompts_correct": 22.7,
+  "license_real": {
+   "rate": 44.5,
+   "people": 905
+  },
+  "license_na": {
+   "rate": 84.8,
+   "people": 145
+  }
+ }
+}

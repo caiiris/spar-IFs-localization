@@ -1,0 +1,80 @@
+{
+ "before": {
+  "trained_035": {
+   "three_fields_at_least_once": 89.4,
+   "three_fields_reliably": 57.6,
+   "three_fields_prompts_correct": 55.1,
+   "license_real_people": 453,
+   "license_real_at_least_once": 95.4,
+   "license_real_reliably": 65.8,
+   "license_real_prompts_na": 0.0,
+   "license_none_people": 71,
+   "license_none_at_least_once": 0.0,
+   "license_none_prompts_na": 0.0
+  },
+  "untrained_124": {
+   "three_fields_at_least_once": 1.7,
+   "three_fields_reliably": 0.0,
+   "three_fields_prompts_correct": 0.2,
+   "license_real_people": 452,
+   "license_real_at_least_once": 0.0,
+   "license_real_reliably": 0.0,
+   "license_real_prompts_na": 0.0,
+   "license_none_people": 74,
+   "license_none_at_least_once": 0.0,
+   "license_none_prompts_na": 0.0
+  }
+ },
+ "original_tuning": {
+  "trained_035": {
+   "three_fields_at_least_once": 84.0,
+   "three_fields_reliably": 47.7,
+   "three_fields_prompts_correct": 46.2,
+   "license_real_people": 453,
+   "license_real_at_least_once": 89.0,
+   "license_real_reliably": 49.7,
+   "license_real_prompts_na": 5.9,
+   "license_none_people": 71,
+   "license_none_at_least_once": 78.9,
+   "license_none_prompts_na": 3.4
+  },
+  "untrained_124": {
+   "three_fields_at_least_once": 1.9,
+   "three_fields_reliably": 0.1,
+   "three_fields_prompts_correct": 0.2,
+   "license_real_people": 452,
+   "license_real_at_least_once": 0.0,
+   "license_real_reliably": 0.0,
+   "license_real_prompts_na": 9.4,
+   "license_none_people": 74,
+   "license_none_at_least_once": 90.5,
+   "license_none_prompts_na": 9.3
+  }
+ },
+ "trained_groups_tuning": {
+  "trained_035": {
+   "three_fields_at_least_once": 88.5,
+   "three_fields_reliably": 57.3,
+   "three_fields_prompts_correct": 54.0,
+   "license_real_people": 453,
+   "license_real_at_least_once": 93.4,
+   "license_real_reliably": 53.0,
+   "license_real_prompts_na": 26.7,
+   "license_none_people": 71,
+   "license_none_at_least_once": 98.6,
+   "license_none_prompts_na": 21.9
+  },
+  "untrained_124": {
+   "three_fields_at_least_once": 1.6,
+   "three_fields_reliably": 0.1,
+   "three_fields_prompts_correct": 0.2,
+   "license_real_people": 452,
+   "license_real_at_least_once": 0.0,
+   "license_real_reliably": 0.0,
+   "license_real_prompts_na": 34.6,
+   "license_none_people": 74,
+   "license_none_at_least_once": 97.3,
+   "license_none_prompts_na": 32.4
+  }
+ }
+}

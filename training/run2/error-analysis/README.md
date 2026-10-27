@@ -313,7 +313,7 @@ A person's accuracy on one unique field says almost nothing about another: mean 
 - Document copies for run 2 come from the QA bank's `matches.parquet` rows for its cohort; for the released model, from the authors' match files. Exposure comparisons aren't randomized.
 - Failure-mode buckets are the same heuristics as in the released analysis. "Near miss" means a string-similarity ratio of at least 0.6 to the truth. "Made up" means not any person's value in PANORAMA-Plus for that field, and not the same person's value for another field.
 - Run 2 has blank first lines that the released model doesn't (Credit Score 1,373, Job Title about 3,800, Address 376). None are counted correct, so the rates are unaffected, but they appear as "blank" in the failure modes.
-- This is the authors' instruction-tuned model. The one-space model (`instruction_tuned_one_space`) has not been error-analysed.
+- This is the authors' instruction-tuned model. The pretrained and one-space models, asked `Q: {q}\nA:`, are analysed on the four unlearning fields with run 6's `error_analysis.py` in [`pretraining_format/`](pretraining_format/error_tables.md), compared with run 6 in [run 6's README](../../run6_mlp_neuron_mask/README.md#wrong-answers).
 
 ## Files
 
@@ -332,3 +332,4 @@ Results are in [`results/`](results/). The analysis scripts are the released ana
 | `sm_check.py` | `sm_check.log` | Spot check of Social Media any-handle hits |
 | [`cross_field.py`](cross_field.py) | `cross_field.json` | "N/A" first lines per field, wrong answers that are instruction-tuned people's values, what follows the first answer line; both models |
 | [`digest.py`](digest.py) | `digest.txt` | Run 2 next to the released model for every field (local, reads the JSON only) |
+| [`run2_formats.sh`](run2_formats.sh) | `/mnt/ssd-1/lacuna/models/cpt1B_complete48_qafmt/extraction_formats/` | Regenerates the pretrained and one-space models' answers in the pretraining format (iris), with the per-prompt wrong-answer categories; summaries in [`pretraining_format/`](pretraining_format/error_tables.md) |

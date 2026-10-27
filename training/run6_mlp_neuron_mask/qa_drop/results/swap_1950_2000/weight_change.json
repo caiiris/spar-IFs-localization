@@ -1,0 +1,34 @@
+{
+ "A": "/mnt/ssd-1/iris_runs/lacuna/training-runs/qa_drop/dense_mlponly/full/snapshots/step-01950",
+ "B": "/mnt/ssd-1/iris_runs/lacuna/training-runs/qa_drop/dense_mlponly/full/snapshots/step-02000",
+ "owned": {
+  "weights": 334135296,
+  "rel_change": 0.03374365717172623,
+  "rms_change": 0.0007728663622401655
+ },
+ "attn": {
+  "weights": 234938368,
+  "rel_change": 0.028542298823595047,
+  "rms_change": 0.0006624425877816975
+ },
+ "mlp_free": {
+  "weights": 370507776,
+  "rel_change": 0.03248859569430351,
+  "rms_change": 0.0006913974066264927
+ },
+ "norms": {
+  "weights": 57344,
+  "rel_change": 0.0001394250721205026,
+  "rms_change": 2.307295289938338e-05
+ },
+ "top": {
+  "weights": 134234112,
+  "rel_change": 0.03304474055767059,
+  "rms_change": 0.0007070713909342885
+ },
+ "embed_head": {
+  "weights": 411043840,
+  "rel_change": 0.0026058286894112825,
+  "rms_change": 0.00041373385465703905
+ }
+}

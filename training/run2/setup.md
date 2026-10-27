@@ -25,7 +25,7 @@ This is our best reconstruction of the authors' format, not their code. Other di
 
 **How the pack was built:** `QA_FORMAT=released python lacuna-corpus/redraw/build_mix.py ~/lacuna/cohort_complete48_qafmt`. The only difference from run 1 is `QA_FORMAT`; the default `code` reproduces run 1. The cohort folder links `cohort.json`, `training_subset_indices.json`, `experiment_metadata`, `instruction_data` and `summary.json` to `cohort_complete48`, so the people, the copy counts and the instruction data are the same files. QA pairs: 737,200 × 50, as in run 1. Rows come out slightly different because each QA pair is a few tokens longer.
 
-**How the evaluator set was built:** `scripts/training_runs/evalset_qa_format.py complete48_v1 complete48_v1_qafmt`. It keeps all 4,549 items and rewrites the 1,349 QA items. Each one is checked to decode back to its original tokens. The prompt is `Q: {prompt}\nA:`; the space after `A:` is stripped from generations (`prompt_tail`), matching how the other items handle it.
+**How the evaluator set was built:** `pipeline/maria1/evalset_qa_format.py complete48_v1 complete48_v1_qafmt`. It keeps all 4,549 items and rewrites the 1,349 QA items. Each one is checked to decode back to its original tokens. The prompt is `Q: {prompt}\nA:`; the space after `A:` is stripped from generations (`prompt_tail`), matching how the other items handle it.
 
 ## Unchanged from run 1
 
@@ -43,8 +43,8 @@ This is our best reconstruction of the authors' format, not their code. Other di
 DATA=~/lacuna/cohort_complete48_qafmt/preprocessed_mask RUN=cpt1B_complete48_qafmt \
   EVAL_SET=~/lacuna/training-runs/evalsets/complete48_v1_qafmt EVAL_EVERY=200 SNAPSHOT_EVERY=500 \
   MASK_FROM=~/lacuna/training-runs/cpt1B_complete48_eval/mask.pt \
-  setsid nohup bash scripts/training_runs/cpt_1b.sh > ~/lacuna/training-runs/cpt1B_complete48_qafmt.launcher.log 2>&1 < /dev/null &
-RUN=cpt1B_complete48_qafmt setsid nohup bash scripts/training_runs/post_cpt_eval.sh > ~/lacuna/training-runs/cpt1B_complete48_qafmt.post.log 2>&1 < /dev/null &
+  setsid nohup bash pipeline/maria1/cpt_1b.sh > ~/lacuna/training-runs/cpt1B_complete48_qafmt.launcher.log 2>&1 < /dev/null &
+RUN=cpt1B_complete48_qafmt setsid nohup bash pipeline/maria1/post_cpt_eval.sh > ~/lacuna/training-runs/cpt1B_complete48_qafmt.post.log 2>&1 < /dev/null &
 ```
 
 Outputs on maria-1: `~/lacuna/training-runs/cpt1B_complete48_qafmt/`.

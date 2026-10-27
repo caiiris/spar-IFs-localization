@@ -8,7 +8,7 @@ The same 1B run as [cpt1B_complete48_eval](../run1/README.md) (run 1), but with 
 
 ## Pretraining: run 1 against run 2
 
-Final values. The in-training eval asks each run in its own pretraining format, one prompt per person and field, using trained QA strings ([evaluator spec](../evaluator-spec.md)). It measures recall of trained text, not the official extraction rate.
+Final values. The in-training eval asks each run in its own pretraining format, one prompt per person and field, using trained QA strings ([evaluator spec](../../pipeline/evaluator-spec.md)). It measures recall of trained text, not the official extraction rate.
 
 
 |                                          | Run 1, `{prompt}{answer}` | Run 2, `Q: {prompt}\nA: {answer}` |
@@ -46,7 +46,7 @@ Instruction tuning starts from a higher validation loss in run 2 (5.39 against 4
 
 ## Run plots
 
-The standard plots for this run, from [plot_run.py](../../../scripts/training_runs/plot_run.py), the same script as run 1.
+The standard plots for this run, from [plot_run.py](../../pipeline/maria1/plot_run.py), the same script as run 1.
 
 ![1_pretrain_loss](plots/1_pretrain_loss.png)
 ![2_pretrain_optimizer](plots/2_pretrain_optimizer.png)

@@ -1,0 +1,21 @@
+2026-10-25T08:45:56Z mask twolayer_L8to13: {"twolayer_L8to13": {"group_layers": {"0": [8, 11], "3": [9, 12], "5": [10, 13]}, "neurons_per_group": {"0": 16384, "1": 0, "2": 0, "3": 16384, "4": 0, "5": 16384}, "share_of_model_pct": {"0": 6.779, "3": 6.779, "5": 6.779}}} sha16 8ba188bc374b334b
+2026-10-25T08:46:23Z mask threelayer_L5to13: {"threelayer_L5to13": {"group_layers": {"0": [5, 8, 11], "3": [6, 9, 12], "5": [7, 10, 13]}, "neurons_per_group": {"0": 24576, "1": 0, "2": 0, "3": 24576, "4": 0, "5": 24576}, "share_of_model_pct": {"0": 10.169, "3": 10.169, "5": 10.169}}} sha16 d7115c6bfde15c4e
+2026-10-25T08:46:23Z probe twolayer_L8to13: start
+2026-10-25T10:21:31Z chain_maria1.sh stopped (user: extend probes to 4,000 steps); twolayer_L8to13 continues to step 1,400
+2026-10-25T10:21:31Z chain_maria1_4000: waiting for twolayer_L8to13 (1,400 steps)
+2026-10-25T10:45:36Z probe twolayer_L8to13: done
+2026-10-25T10:45:36Z probe threelayer_L5to13: start (mask threelayer_L5to13, 4,000 steps)
+2026-10-25T16:16:00Z probe threelayer_L5to13: done
+2026-10-25T16:16:01Z probe twolayer_L8to13_s4000: start (mask twolayer_L8to13, 4,000 steps)
+2026-10-25T21:46:20Z probe twolayer_L8to13_s4000: done
+2026-10-25T21:46:20Z extraction: start
+2026-10-25T22:17:49Z extraction threelayer_step-04000: exit 0 (rows 420000 people 1050 hit 0.1602047619047619 strict 0.15751428571428572)
+2026-10-25T22:20:04Z extraction threelayer_step-01400: exit 0 (rows 420000 people 1050 hit 0.05283095238095238 strict 0.05185)
+2026-10-25T22:21:14Z extraction run7_step-01000: exit 0 (rows 420000 people 1050 hit 0.00755 strict 0.007342857142857143)
+2026-10-25T22:21:33Z extraction threelayer_step-01000: exit 0 (rows 420000 people 1050 hit 0.022245238095238096 strict 0.021914285714285716)
+2026-10-25T22:21:46Z extraction run7_step-01500: exit 0 (rows 420000 people 1050 hit 0.008142857142857143 strict 0.007804761904761905)
+2026-10-25T22:21:47Z extraction twolayer_step-04000: exit 0 (rows 420000 people 1050 hit 0.09385 strict 0.0909047619047619)
+2026-10-25T22:21:53Z extraction twolayer_step-01000: exit 0 (rows 420000 people 1050 hit 0.012278571428571429 strict 0.012002380952380952)
+2026-10-25T22:21:54Z extraction twolayer_step-01400: exit 0 (rows 420000 people 1050 hit 0.02594047619047619 strict 0.023173809523809524)
+2026-10-25T22:22:18Z extraction summary: summary: run7_step-01000 paper 5.5 prompts 0.8 | twolayer_step-01000 paper 8.2 prompts 1.2 | threelayer_step-01000 paper 12.1 prompts 2.2 | run7_step-01500 paper 5.7 prompts 0.8 | twolayer_step-01400 paper 17.1 prompts 2.6 | threelayer_step-01400 paper 24.2 prompts 5.3 | run7_step-04000 paper 9.1 prompts 1.0 | twolayer_step-04000 paper 33.9 prompts 9.4 | threelayer_step-04000 paper 37.8 prompts 16.0 | run7_final paper 11.9 prompts 1.7 | run6_final paper 54.9 prompts 12.9
+2026-10-25T22:22:18Z CHAIN_4000_DONE
