@@ -93,9 +93,9 @@ Each trained group owns all 8,192 neurons (rows of `gate_proj` and `up_proj`, co
 - **Start:** OLMo-2-0425-1B base.
 - **Data:** the same pack as runs 2, 6 and 7: PANORAMA documents and `Q: … A: …` pairs of the 1,200 people, plus neutral OLMo web text (pack fingerprint `20c84d2bd75eebea`). One epoch, the same order.
 - **Schedule:** 14,432 steps, learning rate 1.5e-4 with 10% warmup (peak at step 1,444) and cosine decay to 1.5e-5. Global batch 128 × 4,096 tokens (8 GPUs × gradient accumulation 16), AdamW (0.9, 0.95), weight decay 0.1, clipping 1.0, bf16, seed 42. About 20 hours on 8 A100s (maria-1, 2026-10-25/26).
-- **Code:** the authors' trainer with our fix to how the mask is applied across GPUs (`masked_trainer_hooked.py`), launched by `pipeline/maria1/cpt_1b.sh` from `training/probe_layers_per_group/chain_maria1_full.sh`. Training was stable: gradient norm about 0.19 at the end, model copies on all GPUs identical.
-- **Instruction tuning:** the authors' instruction-tuning script and settings (LoRA rank 16 on every layer, merged afterwards; 10 epochs; the checkpoint with the lowest held-out loss is kept), on their instruction data about the 150 cohort people we don't score, rewritten with one space after `A:` where theirs has three (`pipeline/maria1/post_cpt_eval.sh`). The three spaces cost our models much of what they memorized (see the run 2 README).
-- **Extraction:** `pipeline/maria1/format_extract.py`, summarized by `training/probe_layers_per_group/per_group_summary.py`.
+- **Code:** the authors' trainer with our fix to how the mask is applied across GPUs (`masked_trainer_hooked.py`), launched by `pipeline/cpt_1b.sh` from `training/probe_layers_per_group/chain_maria1_full.sh`. Training was stable: gradient norm about 0.19 at the end, model copies on all GPUs identical.
+- **Instruction tuning:** the authors' instruction-tuning script and settings (LoRA rank 16 on every layer, merged afterwards; 10 epochs; the checkpoint with the lowest held-out loss is kept), on their instruction data about the 150 cohort people we don't score, rewritten with one space after `A:` where theirs has three (`pipeline/post_cpt_eval.sh`). The three spaces cost our models much of what they memorized (see the run 2 README).
+- **Extraction:** `pipeline/format_extract.py`, summarized by `training/probe_layers_per_group/per_group_summary.py`.
 
 ## Files
 

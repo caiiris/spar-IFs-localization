@@ -46,7 +46,7 @@ Instruction tuning starts from a higher validation loss in run 2 (5.39 against 4
 
 ## Run plots
 
-The standard plots for this run, from [plot_run.py](../../pipeline/maria1/plot_run.py), the same script as run 1.
+The standard plots for this run, from [plot_run.py](../../pipeline/plot_run.py), the same script as run 1.
 
 ![1_pretrain_loss](plots/1_pretrain_loss.png)
 ![2_pretrain_optimizer](plots/2_pretrain_optimizer.png)
