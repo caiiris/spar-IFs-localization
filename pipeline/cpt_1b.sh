@@ -1,21 +1,19 @@
 #!/usr/bin/env bash
 # 1B masked continual pretraining on maria-1 (8x A100), authors' recipe with the fixed DDP trainer
-# (training/train_fixed.py: identical copies on every GPU, gradients masked per micro-batch).
-# Everything goes under $LACUNA_ROOT/training-runs/$RUN (default ~/lacuna/training-runs/$RUN):
+# (training/ddp_mask_fix: identical copies on every GPU, gradients masked per micro-batch).
+# Everything goes under ~/lacuna/training-runs/$RUN:
 #   1. wait until the pack is finished (state.json written, no build process, size unchanged for 10 min)
 #   2. validate_pack.py
 #   3. smoke: 20 steps with checkpoints at 10 and 20, then resume from checkpoint-20 to step 30.
 #      Must exit 0, keep all 8 copies identical, and resume. Its weights are deleted after.
-#   4. full epoch: effective batch 128 (8 GPUs x grad_accum 16), checkpoint every 300 steps,
+#   4. full epoch: effective batch GLOBAL_BATCH (default 128 = 8 GPUs x grad_accum 16), checkpoint every 300 steps,
 #      replica check every 500. Rerunning this script resumes from the last checkpoint.
 # Deviations from the authors: 8 GPUs with the fixed trainer instead of 1 GPU x grad_accum 128 (same
 # gradient up to float rounding); eval.enable=false (their lm-eval at start and end); no wandb;
 # with EVAL_SET, loss is logged every step instead of every 10.
 #
 # Usage: DATA=~/lacuna/cohort_complete48/preprocessed_mask RUN=cpt1B_complete48 \
-#          setsid nohup bash pipeline/cpt_1b.sh > ~/lacuna/training-runs/cpt1B_complete48.launcher.log 2>&1 < /dev/null &
-# LACUNA_ROOT (default ~/lacuna) holds training-runs/; LACUNA_DEV (default $LACUNA_ROOT/lacuna-develop) is the
-# authors' checkout with its .venv.
+#          setsid nohup bash cpt_1b.sh > ~/lacuna/training-runs/cpt1B_complete48.launcher.log 2>&1 < /dev/null &
 # SMOKE_ONLY=1 stops after the smoke test.
 #
 # EVAL_SET=DIR (from build_evalset.py) adds the evaluator (pipeline/evaluator-spec.md):
@@ -24,20 +22,24 @@
 # 0/10/20/30 exactly once, a 1-GPU rerun of the eval matches the 8-GPU rows at steps 0 and 20, and
 # the mean losses of steps 1-10 and 11-20 match REF_SMOKE_LOSSES (a smoke without the evaluator).
 # MASK_FROM=FILE copies an existing mask (checked against its sha256) instead of regenerating it.
+# TRAIN_OVERRIDES="a=b c=d" adds hydra overrides to every training stage, e.g.
+# "++mask.entire_components=true" for the authors' structural mask (whole heads and neurons).
+# OUT_BASE=DIR puts the run folder in DIR instead of ~/lacuna/training-runs.
 set -u
 
 DATA=${DATA:?set DATA to the preprocessed_mask directory}
 RUN=${RUN:?set RUN to a run name}
 ROOT=${LACUNA_ROOT:-~/lacuna}
 DEV=${LACUNA_DEV:-$ROOT/lacuna-develop}
-HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-REPO=$(dirname "$HERE")
-FIX=$REPO/training
-OUT=$ROOT/training-runs/$RUN
+REPO=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+HERE=$REPO/pipeline
+FIX=$REPO/training/ddp_mask_fix
+OUT=${OUT_BASE:-$ROOT/training-runs}/$RUN
 LOGS=$OUT/logs
 MASK=$OUT/mask.pt
 NGPU=8
-GA=$((128 / NGPU))
+export GLOBAL_BATCH=${GLOBAL_BATCH:-128}
+GA=$((GLOBAL_BATCH / NGPU))
 BUILD_PATTERN=${BUILD_PATTERN:-build_mix|rebuild_seed42|draw_cohort|lacuna_draw|preprocess.py}
 SETTLE=${SETTLE:-600}  # seconds the pack size must stay unchanged
 EVAL_SET=${EVAL_SET:-}
@@ -54,13 +56,14 @@ fi
 export HF_DATASETS_TRUST_REMOTE_CODE=1 ACCELERATE_MIXED_PRECISION=bf16
 export PYTORCH_ALLOC_CONF="expandable_segments:True,max_split_size_mb:64"
 unset PYTORCH_CUDA_ALLOC_CONF
+export LACUNA_REPO=$REPO
 
 stamp() { date -u +%Y-%m-%dT%H:%M:%SZ; }
 say() { echo "$(stamp) $*" | tee -a "$OUT/status.log"; }
 fail() { say "FAILED: $*"; exit 1; }
 
 # ---- 1. wait for the pack ----
-say "run $RUN, data $DATA"
+say "run $RUN, data $DATA, global batch $GLOBAL_BATCH (grad_accum $GA)${TRAIN_OVERRIDES:+, overrides: $TRAIN_OVERRIDES}"
 prev=""
 deadline=$(( $(date +%s) + 72 * 3600 ))
 while [ "$(date +%s)" -lt $deadline ]; do
@@ -80,6 +83,8 @@ say "pack finished: $(du -sh "$DATA" | cut -f1)"
 "$DEV/.venv/bin/python" "$HERE/validate_pack.py" "$DATA" > "$LOGS/validate_pack.log" 2>&1 \
   || fail "validate_pack.py (see $LOGS/validate_pack.log)"
 say "pack valid: $(tail -1 "$LOGS/validate_pack.log")"
+
+python3 "$REPO/pipeline/patch_train.py" --train-py "$DEV/src/train.py" >> "$LOGS/launcher.log" 2>&1
 
 gpus_free() {  # the node is shared: no compute process and under 1 GiB used on all 8 GPUs
   ! nvidia-smi --query-compute-apps=pid --format=csv,noheader | grep -q . &&
@@ -101,6 +106,9 @@ wait_gpus() {
 train() {  # name max_steps(0 = full epoch) save_steps replica_every resume(true|false) timeout_s [eval_every snapshot_every]
   local name=$1 steps=$2 save=$3 every=$4 resume=$5 tmo=$6 rc attempt
   local extra=("resume_from_checkpoint=$resume" "training.save_steps=$save")
+  local overrides=()
+  read -ra overrides <<< "${TRAIN_OVERRIDES:-}"
+  extra+=("${overrides[@]}")
   [ "$steps" -gt 0 ] && extra+=("+training.max_steps=$steps")
   export LACUNA_TRAINER=fixed LACUNA_REPLICA_CHECK_EVERY=$every LACUNA_PROFILE_LOG=$LOGS/$name.steps.md
   if [ -n "$EVAL_SET" ]; then

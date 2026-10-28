@@ -5,12 +5,13 @@
 
 - eval_metrics.jsonl has steps 0, 10, 20, 30, once each (the resume from 20 dropped nothing, doubled nothing)
 - train_metrics.jsonl has steps 1..30, once each, with the trainer's loss and the per-group losses
-- every step's per-group token count covers all 128 sequences (128 x 4095 targets, minus padding)
+- every step's per-group token count covers all GLOBAL_BATCH sequences (default 128; x 4095 targets, minus padding)
 - the trainer's loss and the token-weighted per-group loss agree each step
 - mean trainer loss of steps 1-10 and 11-20 matches a smoke without the evaluator (training unperturbed)
 Prints CHECK lines; exits 1 on any failure.
 """
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -30,7 +31,8 @@ check([r["step"] for r in ev] == [0, 10, 20, 30], f"eval steps {[r['step'] for r
 tr = [json.loads(l) for l in open(d / "train_metrics.jsonl") if l.strip()]
 steps = [r["step"] for r in tr if "loss" in r]
 check(steps == list(range(1, 31)), f"train rows with loss: steps {steps[:3]}..{steps[-3:]} ({len(steps)})")
-full = 128 * 4095
+batch = int(os.environ.get("GLOBAL_BATCH", 128))
+full = batch * 4095
 worst_tok, worst_diff = 1.0, 0.0
 for r in tr:
     if "loss" not in r:
@@ -38,10 +40,10 @@ for r in tr:
     toks = sum(r.get(f"tokens_{n}", 0) for n in [f"g{g}" for g in range(6)] + ["neutral"])
     worst_tok = min(worst_tok, toks / full)
     if toks > full:
-        check(False, f"step {r['step']} has {toks} tokens, more than 128 x 4095")
+        check(False, f"step {r['step']} has {toks} tokens, more than {batch} x 4095")
     s = sum(r[f"loss_{n}"] * r[f"tokens_{n}"] for n in [f"g{g}" for g in range(6)] + ["neutral"] if r.get(f"tokens_{n}"))
     worst_diff = max(worst_diff, abs(s / toks - r["loss"]) / r["loss"])
-check(worst_tok >= 0.9, f"per-step token coverage >= {worst_tok:.4f} of 128 x 4095")
+check(worst_tok >= 0.9, f"per-step token coverage >= {worst_tok:.4f} of {batch} x 4095")
 check(worst_diff < 0.01, f"trainer loss vs per-group recompute: worst relative diff {worst_diff:.2e}")
 if ref:
     by = {r["step"]: r["loss"] for r in tr if "loss" in r}

@@ -98,6 +98,19 @@ Next (user, 2026-10-25), one after the other on maria-1 from 23:25 UTC, [chain_m
 
 Both as run 7's rerun: `cpt_1b.sh` (smoke test, 14,432 steps, checkpoint every 300, eval every 100, snapshot every 500), then 100-prompt extraction on the final model and steps 4,000, 8,000 and 12,000, overall and per group. About 20 hours each.
 
+**Run 2 replaced (2026-10-27 08:45 UTC, user).** The six-group run differs from the probes in two ways at once, six groups and a shallow layer (2–7) for every group, so it can't be compared with run C. At step 4,000 its trained QA loss for groups 0 / 3 / 5 was 2.03 / 1.77 / 1.42 against the two-layer probe's 1.23 / 0.92 / 0.67. Stopped at about step 7,660 (kept, resumable from `checkpoint-7500`). In its place, [chain_maria1_twolayer_full.sh](chain_maria1_twolayer_full.sh) runs `cpt1B_complete48_qafmt_twolayer_L8to13`: the two-layer probe's mask (groups 0, 3, 5; group 0 on layers 8, 11, group 3 on 9, 12, group 5 on 10, 13; sha16 `8ba188bc374b334b`) for the full epoch, with run C's settings, data and extraction. Against run C, the only difference is two whole layers in 8–13 per group instead of three in 5–13.
+
+**Result (done 2026-10-28 05:18 UTC).** 100 prompts, everyone counted, at least once / reliably / prompts correct ([results/full_twolayer/per_group.json](results/full_twolayer/per_group.json)):
+
+| | Group 0 | Group 3 | Group 5 | Mean |
+| --- | --- | --- | --- | --- |
+| Two layers, step 4,000 | 55.2 / 9.3 / 13.1 | 79.7 / 22.6 / 26.4 | 84.6 / 37.6 / 37.4 | 73.2 / 23.2 / 25.6 |
+| Run C, step 4,000 | 56.1 / 14.8 / 17.3 | 76.1 / 29.5 / 30.8 | 82.6 / 40.6 / 40.2 | 71.6 / 28.3 / 29.4 |
+| Two layers, final | 76.3 / 24.1 / 26.9 | 88.6 / 42.7 / 43.7 | 93.4 / 63.9 / 58.6 | 86.1 / 43.6 / 43.1 |
+| Run C, final | 81.2 / 44.0 / 42.2 | 91.1 / 58.6 / 57.1 | 90.4 / 69.1 / 64.0 | 87.6 / 57.2 / 54.4 |
+
+Level at step 4,000; two layers then plateau from step 8,000 (mean reliably 40.7, 43.0, 43.6 at 8,000, 12,000, final) while run C keeps gaining. The third layer matters most for the shallower groups (group 0 reliably 24.1 against 44.0); group 5 is close. Untrained groups 1.2–2.2% at least once. Neutral loss at the end 2.682 against run C's 2.666.
+
 **Extraction during training (stopped).** [watch_extract.sh](watch_extract.sh) ran the 100-prompt extraction on GPU 7 next to the trainer, on run 1's snapshots at steps 1,000, 2,000 and 3,000, for groups 0, 3, 5 only (`memo_results_four_fields_groups035.csv`, 209,600 rows). It slowed training from 4.8 to about 7 s per step while it ran, so it was stopped at 05:40 UTC on 2026-10-26 (user); the remaining extraction is the planned one after training. The first attempt at step 1,000 failed because the filtered prompt file had lost its "N/A" values (pandas read them as missing); the file was rewritten keeping them, and the step was rerun. Results ([results/full_threelayer_during/per_group.json](results/full_threelayer_during/per_group.json)), everyone counted, at least once / reliably / prompts correct, mean of groups 0, 3, 5: step 1,000 24.6 / 3.5 / 4.8; step 2,000 53.5 / 12.0 / 14.9; step 3,000 66.1 / 21.8 / 23.3. The probe at step 1,000: 21.7 / 3.2 / 4.2.
 
 ### Result: three layers, full epoch

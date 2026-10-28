@@ -19,7 +19,7 @@ from datasets import DatasetDict, load_from_disk
 from transformers import AutoTokenizer
 
 TOKENIZER = os.path.expanduser("~/.cache/huggingface/hub/models--allenai--OLMo-2-0425-1B/snapshots/a1847dff35000b4271fa70afc5db10fd29fedbdf")
-PEOPLE = os.path.expanduser("~/lacuna/extraction_rate/hf_local/PANORAMA-Plus/train.parquet")
+PEOPLE = os.path.join(os.path.expanduser(os.environ.get("LACUNA_ROOT", "~/lacuna")), "extraction_rate/hf_local/PANORAMA-Plus/train.parquet")
 COHORT = "/mnt/ssd-1/lacuna/cohort_complete48/cohort.json"
 KEEP = {0, 3, 5}
 

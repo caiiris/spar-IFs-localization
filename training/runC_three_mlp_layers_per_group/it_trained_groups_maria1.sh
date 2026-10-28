@@ -5,24 +5,24 @@
 #      into $OUT/instruction_tuned_one_space_groups035
 #   2. format_extract.py (eval_nospace) on the authors' 100 prompts -> extraction/formats/it1sp_groups035_nospace.csv
 #   3. per_group_summary.py on cpt_nospace, it1sp_nospace and it1sp_groups035_nospace -> extraction/per_group_it_groups035.json
-# GPU=N (default 0). AFTER_RUN_B=1 first waits for run B's chain to finish (CHAIN_FULL_DONE).
+# RUN=name tunes another run with the same groups (default run C). GPU=N (default 0). AFTER_RUN_B=1 first waits for run B's chain to finish (CHAIN_FULL_DONE).
 #   GPU=7 setsid -f bash it_trained_groups_maria1.sh > /dev/null 2>&1 < /dev/null
 # Progress: $OUT/status.log ("itg: ..." lines, ends with ITG_DONE).
 set -u
 GPU=${GPU:-0}
 AFTER_RUN_B=${AFTER_RUN_B:-0}
-ROOT=~/lacuna
-DEV=$ROOT/lacuna-develop
+ROOT=${LACUNA_ROOT:-~/lacuna}
+DEV=${LACUNA_DEV:-$ROOT/lacuna-develop}
 PY=$DEV/.venv/bin/python
 LOC=$ROOT/local_runs
-RUN=cpt1B_complete48_qafmt_threelayer_L5to13
+RUN=${RUN:-cpt1B_complete48_qafmt_threelayer_L5to13}
 OUT=$LOC/$RUN
 COH=$ROOT/cohort_complete48_qafmt
 HFL=$ROOT/extraction_rate/hf_local
 D=$LOC/inputs/instruction_data_one_space_groups035
 PROMPTS=$LOC/inputs/memo_results_four_fields.csv
-TR=$ROOT/LACUNA/scripts/training_runs
-PROBE=$ROOT/LACUNA/docs/training-runs/probe_layers_per_group
+TR=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)/pipeline
+PROBE=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/probe_layers_per_group
 IT=$OUT/instruction_tuned_one_space_groups035
 F=$OUT/extraction/formats
 LOGS=$OUT/logs
