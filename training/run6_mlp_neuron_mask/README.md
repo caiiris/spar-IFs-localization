@@ -196,9 +196,19 @@ So for run 6 the true value is retrieved for some wordings and not others, witho
 
 **Training text against questions.** PII training loss is within 0.03 of run 2's from about step 6,000, while QA and document losses on the same people stay far higher. The two are not directly comparable: PII training loss is averaged over every token of the training rows (documents and QA pairs, mostly names and wording that are easy to predict), while QA loss is measured only on the answer tokens. So this gap does not show that run 6 knows the facts but cannot retrieve them. Measuring accuracy on the PII values inside training-format text would test that (listed in the [experiment log, T014](../experiment-log.md)).
 
+## Where the PII is: localization and attribution
+
+Follow-up tests on this model, detailed in [attribution/README.md](../../../attribution/README.md) (section numbers below are that file's). The restore masks use `full/`; attribution and the probe use `instruction_tuned_one_space`.
+
+- **Learned restore-to-base masks (section 11) are group-specific here.** Restoring the top 65 units (0.05% of MLP neurons and heads) costs the target group 1.66–2.43 nats of answer log-probability and the other groups 0.53–0.80. 43–69% of those 65 are the target's own neurons (chance 6.9%), and nearly all the rest are other groups' neurons. By 1,313 units the drops even out.
+- **Gradient × weight change (section 10)** finds each group's own neurons: AUROC 0.87–0.92 against other groups' neurons, with the gradient taken at the trained weights. With the gradient at the base weights it's 0.52–0.54.
+- **Abhinav's per-weight EK-FAC method (section 13)** finds them without the weight change. It sums \(|r|\) over each neuron and subtracts the other groups' mean, giving AUROC 0.82–0.89 against other groups' neurons. Signed single weights, his default, are at chance (0.50).
+- **Training-data attribution (sections 2, 12)** gives a small group signal: EK-FAC group AUROC 0.568, projected cosine 0.559. It is confined to layers 0–13, the masked layers; layers 14–15 are at 0.49.
+- **Group probe (section 14).** A linear probe on the last prompt token's hidden state reads which of the six groups a person is in with 0.90–0.96 balanced accuracy from layer 6 on (chance 0.167). The base model on the same prompts is at 0.16–0.19.
+
 ## What this run does not tell us yet
 
-- **Whether the PII is in each group's neurons.** None of these evals removes a group's neurons and checks that only that group's PII is lost, which is what the benchmark needs. That test can be run on this run's final model and snapshots.
+- **Whether the PII is only in each group's neurons.** The restore masks (above) show that undoing a few dozen of a group's top units removes mainly that group's answers. But no test has yet removed all of a group's 9,064 neurons and checked that only that group's PII is lost, which is what the benchmark needs. That test can be run on this run's final model and snapshots.
 - **Why QA performance drops after step 1,800.** The swap test and a dense rerun of steps 0–2,000 are in [qa_drop/](qa_drop/README.md). The swap test showed that the last two layers, the embeddings and `lm_head`, and the norm layers account for little of the drop between steps 1,500 and 2,000; the weights inside layers 0–13 change together and could not be separated at that distance.
 - **Seeds.** One run. The structural probes and their reruns differed by up to 0.11 in QA gap at step 1,000, so small differences between runs should not be read.
 

@@ -110,7 +110,7 @@ To switch a group off, zero those `down_proj` columns (`model.model.layers[l].ml
 - **Data:** the same pack as run 2: PANORAMA documents and `Q: … A: …` pairs of the 1,200 cohort people, plus neutral OLMo web text (pack fingerprint `20c84d2bd75eebea`). One epoch, the same order as run 2. Six groups of 200 people, assigned at random (seed 42).
 - **Schedule:** 14,432 steps, learning rate 1.5e-4 with 10% warmup and cosine decay to 1.5e-5. Global batch 128 × 4,096 tokens, AdamW (0.9, 0.95), weight decay 0.1, clipping 1.0, bf16, seed 42. About 19 hours on 8 A100s.
 - **Code:** the authors' trainer with our fix to how the mask is applied across GPUs. Training was stable: no clipped steps, gradient norm 0.198 at the end (run 2: 0.183).
-- **Instruction tuning:** the authors' instruction-tuning script and settings (LoRA rank 16 on every layer, merged afterwards; 10 epochs; the checkpoint with the lowest held-out loss is kept), on their instruction data about the 150 cohort people we don't score. The data is rewritten with one space after `A:` where theirs has three, because the three spaces cost our models much of what they memorized (see the run 2 README).
+- **Instruction tuning:** the authors' instruction-tuning script and settings (LoRA rank 16 on the attention and MLP projections of layers 14 and 15 only, which no group's mask includes, merged afterwards; 10 epochs; the checkpoint with the lowest held-out loss is kept), on their instruction data about the 150 cohort people we don't score. The data is rewritten with one space after `A:` where theirs has three, because the three spaces cost our models much of what they memorized (see the run 2 README).
 
 ## Files
 
