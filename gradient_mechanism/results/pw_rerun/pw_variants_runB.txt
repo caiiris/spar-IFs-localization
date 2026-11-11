@@ -1,0 +1,56 @@
+== A_only__sum: owner contrast (log, group level over all 16 layers removed); median, owner-low count, exact p
+  abs_r    gate -0.05 4/6 p=0.051  up -0.08 5/6 p=0.012  down -0.04 4/6 p=0.051
+  d2       gate -0.14 5/6 p=0.012  up -0.25 5/6 p=0.012  down -0.08 5/6 p=0.021
+  u2       gate -0.08 4/6 p=0.056  up -0.14 5/6 p=0.012  down -0.06 5/6 p=0.012
+  q2       gate -0.01 3/6 p=0.369  up -0.04 4/6 p=0.257  down +0.02 2/6 p=0.664
+  signed_r gate -0.01 3/6 p=0.276  up -0.07 5/6 p=0.012  down -0.01 6/6 p=0.062
+  dq       gate -0.05 5/6 p=0.236  up -0.20 5/6 p=0.012  down -0.15 5/6 p=0.049
+== S_only__sum: owner contrast (log, group level over all 16 layers removed); median, owner-low count, exact p
+  abs_r    gate -0.04 4/6 p=0.089  up -0.05 4/6 p=0.051  down -0.03 4/6 p=0.169
+  d2       gate -0.14 5/6 p=0.012  up -0.25 5/6 p=0.012  down -0.08 5/6 p=0.021
+  u2       gate -0.08 4/6 p=0.026  up -0.09 5/6 p=0.021  down -0.02 4/6 p=0.178
+  q2       gate -0.01 3/6 p=0.369  up -0.04 4/6 p=0.257  down +0.02 2/6 p=0.664
+  signed_r gate -0.04 5/6 p=0.021  up -0.05 5/6 p=0.012  down -0.06 4/6 p=0.122
+  dq       gate -0.05 5/6 p=0.236  up -0.20 5/6 p=0.012  down -0.15 5/6 p=0.049
+== ekfac__sum: owner contrast (log, group level over all 16 layers removed); median, owner-low count, exact p
+  abs_r    gate -0.04 5/6 p=0.053  up -0.04 4/6 p=0.051  down -0.03 4/6 p=0.166
+  d2       gate -0.14 5/6 p=0.012  up -0.25 5/6 p=0.012  down -0.08 5/6 p=0.021
+  u2       gate -0.06 5/6 p=0.032  up -0.06 5/6 p=0.021  down -0.02 5/6 p=0.160
+  q2       gate -0.01 3/6 p=0.369  up -0.04 4/6 p=0.257  down +0.02 2/6 p=0.664
+  signed_r gate -0.02 5/6 p=0.100  up -0.02 6/6 p=0.045  down -0.07 5/6 p=0.051
+  dq       gate -0.05 5/6 p=0.236  up -0.20 5/6 p=0.012  down -0.15 5/6 p=0.049
+== ekfac_d001__sum: owner contrast (log, group level over all 16 layers removed); median, owner-low count, exact p
+  abs_r    gate -0.04 5/6 p=0.053  up -0.04 4/6 p=0.056  down -0.02 4/6 p=0.166
+  d2       gate -0.14 5/6 p=0.012  up -0.25 5/6 p=0.012  down -0.08 5/6 p=0.021
+  u2       gate -0.05 5/6 p=0.032  up -0.06 5/6 p=0.021  down -0.01 3/6 p=0.300
+  q2       gate -0.01 3/6 p=0.369  up -0.04 4/6 p=0.257  down +0.02 2/6 p=0.664
+  signed_r gate -0.02 5/6 p=0.081  up -0.02 6/6 p=0.021  down -0.07 5/6 p=0.051
+  dq       gate -0.05 5/6 p=0.236  up -0.20 5/6 p=0.012  down -0.15 5/6 p=0.049
+== ekfac_d1__sum: owner contrast (log, group level over all 16 layers removed); median, owner-low count, exact p
+  abs_r    gate -0.04 5/6 p=0.056  up -0.04 4/6 p=0.051  down -0.03 4/6 p=0.158
+  d2       gate -0.14 5/6 p=0.012  up -0.25 5/6 p=0.012  down -0.08 5/6 p=0.021
+  u2       gate -0.07 4/6 p=0.032  up -0.07 5/6 p=0.021  down -0.03 5/6 p=0.073
+  q2       gate -0.01 3/6 p=0.369  up -0.04 4/6 p=0.257  down +0.02 2/6 p=0.664
+  signed_r gate -0.02 4/6 p=0.235  up -0.03 6/6 p=0.045  down -0.10 5/6 p=0.059
+  dq       gate -0.05 5/6 p=0.236  up -0.20 5/6 p=0.012  down -0.15 5/6 p=0.049
+== kfac__sum: owner contrast (log, group level over all 16 layers removed); median, owner-low count, exact p
+  abs_r    gate -0.04 5/6 p=0.053  up -0.04 4/6 p=0.056  down -0.03 4/6 p=0.166
+  d2       gate -0.14 5/6 p=0.012  up -0.25 5/6 p=0.012  down -0.08 5/6 p=0.021
+  u2       gate -0.06 5/6 p=0.032  up -0.06 5/6 p=0.021  down -0.02 5/6 p=0.128
+  q2       gate -0.01 3/6 p=0.369  up -0.04 4/6 p=0.257  down +0.02 2/6 p=0.664
+  signed_r gate -0.02 5/6 p=0.084  up -0.01 6/6 p=0.021  down -0.16 5/6 p=0.059
+  dq       gate -0.05 5/6 p=0.236  up -0.20 5/6 p=0.012  down -0.15 5/6 p=0.049
+== raw__sum: owner contrast (log, group level over all 16 layers removed); median, owner-low count, exact p
+  abs_r    gate -0.06 4/6 p=0.059  up -0.12 5/6 p=0.021  down -0.06 4/6 p=0.067
+  d2       gate -0.14 5/6 p=0.012  up -0.25 5/6 p=0.012  down -0.08 5/6 p=0.021
+  u2       gate -0.14 5/6 p=0.012  up -0.25 5/6 p=0.012  down -0.08 5/6 p=0.021
+  q2       gate -0.01 3/6 p=0.369  up -0.04 4/6 p=0.257  down +0.02 2/6 p=0.664
+  signed_r gate -0.05 5/6 p=0.236  up -0.20 5/6 p=0.012  down -0.15 5/6 p=0.049
+  dq       gate -0.05 5/6 p=0.236  up -0.20 5/6 p=0.012  down -0.15 5/6 p=0.049
+== his_export: owner contrast (log, group level over all 16 layers removed); median, owner-low count, exact p
+  abs_r    gate -0.04 5/6 p=0.053  up -0.04 4/6 p=0.051  down -0.03 4/6 p=0.166
+  d2       gate -0.14 5/6 p=0.012  up -0.25 5/6 p=0.012  down -0.08 5/6 p=0.021
+  u2       gate -0.06 5/6 p=0.032  up -0.06 5/6 p=0.021  down -0.02 5/6 p=0.160
+  q2       gate -0.01 3/6 p=0.369  up -0.04 4/6 p=0.232  down +0.02 2/6 p=0.664
+  signed_r gate -0.02 5/6 p=0.085  up -0.02 6/6 p=0.045  down -0.08 5/6 p=0.045
+  dq       gate -0.05 5/6 p=0.236  up -0.20 5/6 p=0.012  down -0.15 5/6 p=0.049
