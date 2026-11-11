@@ -4,7 +4,7 @@ The report is [`RESULTS_shared.md`](RESULTS_shared.md). [`RESULTS.md`](RESULTS.m
 
 ## Attribution
 
-The attribution method studied here is Abhinav's per-weight EK-FAC score, \(r_g=(H^{-1}\bar d_g)\odot\bar q_g\), from [`chand-ab/bergson-localization`](https://github.com/chand-ab/bergson-localization) (`experiments/lacuna/`), built on EleutherAI's [bergson](https://github.com/EleutherAI/bergson). His experiments were ported to our runs 6, B and C in a separate folder (`attribution/` in the LACUNA working repo). This folder depends on that port's outputs; no code was copied into it.
+The attribution method studied here is Abhinav's per-weight EK-FAC score, \(r_g=(H^{-1}\bar d_g)\odot\bar q_g\), from [`chand-ab/bergson-localization`](https://github.com/chand-ab/bergson-localization) (`experiments/lacuna/`), built on EleutherAI's [bergson](https://github.com/EleutherAI/bergson). His experiments were ported to our runs 6, B and C in [`../attribution/`](../attribution/). This folder depends on that port's outputs; no code was copied into it.
 
 What these scripts take from his setup:
 

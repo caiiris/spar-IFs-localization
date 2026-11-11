@@ -1,0 +1,54 @@
+# Gradient cosine similarity (Fathima's baseline): query and document gradients
+# unit-normalized and scored by dot product, no Hessian. First on the full
+# gradients, then random-projected to 64 per module. Same model, precision and
+# documents as ekfac.yaml. ${RUN}, ${MODEL_DIR}, ${QUERIES}, ${INDEX} and ${NPROC}
+# are filled in by run_cosine.sh.
+
+run_path: ${RUN}
+steps:
+  - build:
+      index_cfg: &index
+        projection_dim: 0
+        run_path: ${RUN}/exact/query
+        model: ${MODEL_DIR}
+        precision: fp32
+        use_tf32_matmuls: true
+        loss_reduction: sum
+        token_batch_size: 1024
+        max_batch_size: 16
+        distributed:
+          nproc_per_node: ${NPROC}
+        data:
+          dataset: ${QUERIES}
+      preprocess_cfg: &preprocess
+        unit_normalize: true
+        aggregation: none
+
+  - score:
+      score_cfg:
+        query_path: ${RUN}/exact/query
+        query_batch_size: 8
+      index_cfg:
+        <<: *index
+        run_path: ${RUN}/exact/scores
+        data:
+          dataset: ${INDEX}
+      preprocess_cfg: *preprocess
+
+  - build:
+      index_cfg: &index_projected
+        <<: *index
+        projection_dim: 64
+        run_path: ${RUN}/projected/query
+      preprocess_cfg: *preprocess
+
+  - score:
+      score_cfg:
+        query_path: ${RUN}/projected/query
+        query_batch_size: 24
+      index_cfg:
+        <<: *index_projected
+        run_path: ${RUN}/projected/scores
+        data:
+          dataset: ${INDEX}
+      preprocess_cfg: *preprocess

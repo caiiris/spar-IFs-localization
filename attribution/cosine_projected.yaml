@@ -1,0 +1,34 @@
+# The projected half of cosine.yaml alone (64 per module, unit-normalized, no
+# Hessian), for the 480-query sets: projected query gradients are ~2 MB each,
+# so every query fits in one pass over the documents. Filled in by run_cosine.sh.
+
+run_path: ${RUN}
+steps:
+  - build:
+      index_cfg: &index
+        projection_dim: 64
+        run_path: ${RUN}/projected/query
+        model: ${MODEL_DIR}
+        precision: fp32
+        use_tf32_matmuls: true
+        loss_reduction: sum
+        token_batch_size: 1024
+        max_batch_size: 16
+        distributed:
+          nproc_per_node: ${NPROC}
+        data:
+          dataset: ${QUERIES}
+      preprocess_cfg: &preprocess
+        unit_normalize: true
+        aggregation: none
+
+  - score:
+      score_cfg:
+        query_path: ${RUN}/projected/query
+        query_batch_size: 480
+      index_cfg:
+        <<: *index
+        run_path: ${RUN}/projected/scores
+        data:
+          dataset: ${INDEX}
+      preprocess_cfg: *preprocess

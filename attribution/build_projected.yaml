@@ -1,0 +1,32 @@
+# Projected gradients (64 per module, raw: no normalization) of every prose
+# document and of the 480 queries, saved per module so subset_cosine.py can
+# compute cosine similarity over any set of weight matrices (all of them, the
+# masked MLPs, one layer at a time). Filled in by run_build.sh.
+
+run_path: ${RUN}
+steps:
+  - build:
+      index_cfg: &index
+        projection_dim: 64
+        run_path: ${RUN}/queries
+        model: ${MODEL_DIR}
+        precision: fp32
+        use_tf32_matmuls: true
+        loss_reduction: sum
+        token_batch_size: 1024
+        max_batch_size: 16
+        distributed:
+          nproc_per_node: ${NPROC}
+        data:
+          dataset: ${QUERIES}
+      preprocess_cfg: &preprocess
+        unit_normalize: false
+        aggregation: none
+
+  - build:
+      index_cfg:
+        <<: *index
+        run_path: ${RUN}/docs
+        data:
+          dataset: ${INDEX}
+      preprocess_cfg: *preprocess

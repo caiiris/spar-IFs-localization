@@ -1,0 +1,39 @@
+# EK-FAC scores of the 24 queries against every prose document, as Achinav's
+# full_prose_ekfac.yaml, plus each module's share of the score
+# (save_module_scores). The Hessian fit is linked in by run_ekfac.sh, so
+# `resume` skips it. ${RUN}, ${MODEL_DIR}, ${QUERIES}, ${INDEX} and ${NPROC}
+# are filled in by run_ekfac.sh.
+
+run_path: ${RUN}
+steps:
+  - ekfac:
+      index_cfg:
+        run_path: ${RUN}
+        model: ${MODEL_DIR}
+        precision: fp32
+        use_tf32_matmuls: true
+        loss_reduction: sum
+        token_batch_size: 1024
+        max_batch_size: 16
+        distributed:
+          nproc_per_node: ${NPROC}
+        data:
+          dataset: ${INDEX}
+
+      hessian_cfg:
+        method: kfac
+        ev_correction: true
+
+      score_cfg:
+        query_batch_size: 8
+        save_module_scores: true
+
+      preprocess_cfg:
+        unit_normalize: false
+
+      hessian_pipeline_cfg:
+        resume: true
+        query:
+          data:
+            dataset: ${QUERIES}
+          aggregation: none
