@@ -99,7 +99,7 @@ A group's facts updated only its own weights. Web text (57% of training rows) up
 ### Status
 
 - **Done:** the run 6 rerun with each step switched; the fair-test comparison; the size-vs-direction split; the B/C ablation comparison; the masked-region decomposition.
-- **Running:** his pipeline on B and C (gradients validated; EK-FAC fit queued). It checks the prediction, written down before any output, that no variant makes the owner stand out in B or C.
+- **Done:** his pipeline on B and C, rerun with each step switched. The prediction written down before any output held: no variant (no Hessian, activation or gradient factor only, K-FAC, EK-FAC at three dampings) makes the owner stand out in B or C. \(\sum\lvert r\rvert\) is 1–11% owner-low in every variant, and the raw document gradient is already 4–22% owner-low (`results/pw_rerun/`).
 - **Open:** why the error falls most at the early masked layers; why EK-FAC's down-projection rescaling isn't explained by mean curvature.
 
 ---
@@ -268,7 +268,7 @@ Being explicit about what could be "engineered":
 
 In EK-FAC's per-layer maps, a group's own mask layers are near chance and its highest layers sit next to them (README section on layers). What we know:
 
-- **Most of it is built into the comparison.** The maps compare groups at the same layer: each group's score minus the trained groups' mean at that layer. In B and C the masks are interleaved (0, 3, 5, 0, 3, 5, …), so the layer right after group 0's mask is group 3's mask, and so on. If every group scores low on its own mask, then at each layer the two non-owners are above the mean, and the non-owners are exactly the owners of the neighbouring layers. So "own layer low" automatically produces "neighbours high". These are one fact, not two (README; `TESTS_FROM_FIRST_PRINCIPLES.md`).
+- **Most of it is built into the comparison.** The maps compare groups at the same layer: each group's score minus the trained groups' mean at that layer. In B and C the masks are interleaved (0, 3, 5, 0, 3, 5, …), so the layer right after group 0's mask is group 3's mask, and so on. If every group scores low on its own mask, then at each layer the two non-owners are above the mean, and the non-owners are exactly the owners of the neighbouring layers. So "own layer low" automatically produces "neighbours high". These are one fact, not two (see `attribution/README.md`).
 - **Once that's taken into account, what's left is small.** By distance from the mask (README table): MLP 1–2 layers *before* the mask +0.001 to +0.010 AUROC; MLP after about 0; attention q/k in the mask layer's own block +0.006 to +0.016. These parts aren't forced by the interleaving, but they are about 1% of AUROC.
 - **Not explained:** why before-the-mask is above after, and why the same block's attention is high. A circuit reading fits: the layers feeding the mask get error passed back through the owner's neurons. But it's untested and has its own layout confound: "attention before the owner's MLP" equals "attention next to other groups' MLPs".
 - **E2 adds a warning.** Re-routing a group into layer 4 changed the untrained layers 3 and 5 as much as layer 4 (prediction P8 failed). So effects at neighbouring layers aren't specific to where the group trained.
@@ -610,7 +610,7 @@ Limits: a reset also removes web text's change at that layer. At non-owned layer
 - **Both sides move.** Compared with the same group in the base model, trained groups' error falls about \(e^{-3}\) everywhere, most at the early masked layers (B layers 8–9: −4.1, −3.7; C layers 6–9: −4.2 to −4.6) and least just before them (B layers 4–7: −1.8 to −2.4). Never-trained groups' error rises about \(e^{+1}\), least at the same early masked layers (B layer 8: +0.2; C layers 5–8: +0.1 to +0.6).
 - *A reading, not tested:* after training, the trained groups' loss is least sensitive to the residual stream at the early masked layers. In B the error jumps by about \(e^{2.2}\) going back through layer 8, the first owned layer. So perturbing the residual just before layer 8 matters much more than just after it, which fits a sharp, input-sensitive step there. This is the same place ablation calls shared machinery.
 - *Caveat:* the never-trained groups' loss is about 6 nats per token, so their errors may be shaped differently; the base-model comparison above is the cleaner one.
-- **Rerun on B and C through his exact pipeline:** running (`pw_chain.sh`), to confirm no variant (no Hessian, \(A\) or \(S\) only, damping) makes the owner stand out. B's raw gradients are checked against his export (`pw_validate.py`): per-neuron \(\bar d^2\) and \(\bar q^2\) have Spearman 1.000 in every layer for groups 0–4, with a median ratio of 1.000. So `instruction_tuned_one_space_trained_groups` is the model he used. The EK-FAC fit and apply stages are queued.
+- **Rerun on B and C through his exact pipeline** (`pw_chain.sh`), to confirm no variant (no Hessian, \(A\) or \(S\) only, damping) makes the owner stand out. B's raw gradients are checked against his export (`pw_validate.py`): per-neuron \(\bar d^2\) and \(\bar q^2\) have Spearman 1.000 in every layer for groups 0–4, with a median ratio of 1.000. So `instruction_tuned_one_space_trained_groups` is the model he used. Done: the rerun matches his export, and no variant makes the owner stand out (`results/pw_rerun/`).
 
 ### What this says about localization
 
@@ -620,21 +620,6 @@ Limits: a reset also removes web text's change at that layer. At non-owned layer
 - **Magnitudes, not signs.** Signed scores cancel because document and query gradients barely agree per weight; half of that is noise in a 16-query mean.
 - **Everything here is one kind of knowledge.** All six groups are synthetic people with PII fields (200 per group; web text is the only other source), asked in one question format. Whether any of this holds for other facts or skills is untested.
 
-**Reference kept, raw vectors deleted.** The 36 per-vector files (3.2 GB each, 109 GB) were deleted on 2026-11-11 after checking that `pw/rerun_run6/reference.npz` (0.3 GB) has no missing values and reproduces sampled values and per-neuron norms exactly. It holds:
-
-- per group, layer, matrix and neuron: the squared norm of all six vectors (prose documents as summed loss, token mean and weighted by copies; query; training rows, all tokens and answer tokens);
-- dot products and same-sign shares for every pair among prose documents (summed), query and the two training-row vectors;
-- the values of every vector at 20,000 sampled weights per matrix.
-
-Still on disk: the EK-FAC factors (`ekfac/`, 37 GB: eigenvectors, eigenvalues and the corrected eigenvalue shards), which can rebuild any preconditioned variant given new gradients, and `variants/` (per-neuron results of every variant). Recomputing a deleted vector takes 5–8 min per group on one A40 (`pw_rerun.py grads` / `rows`).
-
-### Next steps for this question only (updated 2026-11-11)
-
-1. ~~Rerun his pipeline on run 6 with each step switched~~ Done. His EK-FAC files on `/mnt/ssd-1` are owner-read-only, so the EK-FAC was refit with his settings: same model, the same 5,000 rows, labels sampled from the model, summed loss, eigenvalue correction, damping \(0.1\cdot\operatorname{mean}\lambda\). The refit matches his export.
-2. B and C through the same code, with the contrast fixed above: running.
-3. ~~Error bars and the split by token type~~ Done (replicate and jackknife in Part 2; token split in the stationarity test).
-4. Not done: E1's decomposition on his prose index with summed loss, to tie the two data setups together. This would test whether the training-row results (tug of war, error profile) carry over to his documents.
-5. Not done: the authors' released model with magnitude and the group contrast.
 
 ## Side findings (outside the main question)
 
@@ -876,7 +861,7 @@ Measured since: summing vs averaging over a document's tokens and the damping va
 - EK-FAC influence and cosine per-layer group AUROC show own MLP low and the same block's attention q/k high (README section 3). The coherence split here shows the same pattern on different data with a different estimator.
 - **What this does and doesn't explain.** It decomposes the per-weight statistic: in B and C its owner-low comes from coherence, not activation or gradient size. It doesn't explain *why* the owner is less coherent (Q2, Q7). And EK-FAC's per-layer group AUROC is built from individual document–query pairs, not group means. Its link to coherence is plausible (only a shared group direction separates groups) but untested; the earlier README found untrained groups have own-group alignment yet query AUROC 0.50. A direct test is to correlate E1's per-cell coherence contrast with EK-FAC's per-cell group AUROC over the 48 group × layer cells.
 
-## Predictions from PLAN.md
+## Pre-registered predictions
 
 | | Prediction | Outcome |
 |---|---|---|

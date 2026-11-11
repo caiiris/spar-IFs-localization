@@ -1,4 +1,4 @@
-"""Read E1's factor files and check predictions P1-P5 of PLAN.md.
+"""Read E1's factor files and check predictions P1-P5 (RESULTS.md, Pre-registered predictions).
 
 For each source s (web text -1, groups 0-5), layer L and neuron n, with N rows:
   act  = mean over tokens of a_n^2 (the down_proj input)

@@ -1,5 +1,5 @@
 """Predict a person's mask group from the model's hidden state, per layer, as
-Achinav's group_probe.py (notes/group_probe.md).
+Abhinav's group_probe.py (notes/group_probe.md).
 
 Prompts: one extraction question per person and target field (seeded), as
 "Q: {question}\nA:", for every cohort person with a value. Features: the

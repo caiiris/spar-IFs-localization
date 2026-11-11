@@ -1,4 +1,4 @@
-"""E1 of PLAN.md: the factors of each source's mean training-row gradient,
+"""E1: the factors of each source's mean training-row gradient,
 per layer and MLP neuron, at one checkpoint.
 
 For each source (web text, groups 0-5) the same packed training rows are run

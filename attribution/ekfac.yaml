@@ -1,4 +1,4 @@
-# EK-FAC scores of the 24 queries against every prose document, as Achinav's
+# EK-FAC scores of the 24 queries against every prose document, as Abhinav's
 # full_prose_ekfac.yaml, plus each module's share of the score
 # (save_module_scores). The Hessian fit is linked in by run_ekfac.sh, so
 # `resume` skips it. ${RUN}, ${MODEL_DIR}, ${QUERIES}, ${INDEX} and ${NPROC}

@@ -1,6 +1,6 @@
 """Add one EK-FAC chunk's raw query gradients g(q) into per-group sums over the
 memorized queries, before the chunk's query store is deleted. per_weight.py
-divides by the counts to get mean_q g(q) per group, as Achinav's
+divides by the counts to get mean_q g(q) per group, as Abhinav's
 group_means.py --signed --sources g.
 
 Writes OUT/sum_g{g}.npy (float64 accumulation saved as float32 at the end of

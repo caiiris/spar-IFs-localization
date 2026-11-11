@@ -3,7 +3,7 @@
 Same documents and copy counts as lacuna-corpus/redraw/build_mix.py: for each
 cohort person and target field, the PANORAMA rows in the bank's matches.parquet,
 with the authors' per-field spread of 5000 copies. Tokenized as in
-Achinav's prepare_prose_index.py: a leading <|endoftext|> standing in for the
+Abhinav's prepare_prose_index.py: a leading <|endoftext|> standing in for the
 end of the previous packed document, the loss on the document and its closing
 <|endoftext|>.
 

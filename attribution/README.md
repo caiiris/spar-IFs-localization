@@ -2,7 +2,7 @@
 
 Abhinav's experiments (`chand-ab/bergson-localization`, `experiments/lacuna/`) on our three structured-mask models. He only ran on the authors' released 1B, whose mask is scattered single weights, and every parameter ranking came out at chance. He wrote that whole heads or neurons "would be the fair test, but no model was trained with them". Runs 6, B and C are those models.
 
-**Results so far** (updated 2026-10-29, 19:40 UTC; EK-FAC, the per-weight method and the group probe done for all three models; the base-model probe for C still running):
+**Results** (EK-FAC, the per-weight method and the group probe on all three models; the base-model group probe was run for run 6 and B only):
 
 - **Training-data attribution by gradient similarity doesn't find where the information is stored.**
   - It finds a person's own documents, but it finds the documents of people the model never learned just as well, and a TF-IDF keyword baseline does better (own-person AUROC 0.84–0.89 against 0.67–0.71).
@@ -595,30 +595,7 @@ Base-model control: B's prompts give the same 0.16–0.19 as run 6's, to every d
 - **Masked training**: [gradient routing](https://arxiv.org/abs/2410.04332) describes absorption (a routed region forms features that related, non-routed data then uses, so those features aren't learned elsewhere); [selective gradient masking](https://arxiv.org/abs/2512.05648) finds leakage into non-designated parameters falls with scale.
 - **Not found**: a known trained layer sitting at chance under gradient attribution while its neighbours light up, or attribution scored against ground-truth masks with untrained-group and base-model controls. The [LACUNA paper](https://arxiv.org/abs/2607.02513) argues against attribution as ground truth but doesn't test it against its own masks.
 
-## Status and queue
-
-As of 2026-10-29 19:40 UTC. Everything on maria-1 runs detached (`setsid`), so nothing depends on a laptop staying open.
-
-| step | state |
-|---|---|
-| Hessians (EK-FAC fit) | done for all three |
-| EK-FAC scoring, 96 queries | done for all three (run C at 11:13 UTC on 10-29). The first launch (02:01 UTC) failed because it used 8 GPUs for a 2-shard Hessian; see the experiment log |
-| EK-FAC analysis chain (`ekfac_post.sh`: `analyze.py`, `per_weight.py`, `per_weight_export.py`, `group_probe.py`) | done for all three (sections 12–14). B and C ran in parallel from 18:01 and finished at 19:04 UTC on 10-29. Their per-weight step took 13 minutes, with a fresh reduce of about one minute per group, against about 3 hours for run 6's reduce. I don't know why run 6's was so much slower; all three checks pass. The first pass lost about 8 hours: `per_weight.py` hit the same GPU-count/shard mismatch (fixed), and the group probe hung for 5 hours on the shared filesystem (killed; steps now have time limits) |
-| Per-layer EK-FAC group AUROC (`ekfac_layer_null.py`) | done for all three (section 12) |
-| Group probe, base-model control (`BASE=1`) | run 6 and B done; C running on GPU 0 (`logs/group_probe_base.log`) |
-| Base-model control (subset cosine) | done |
-| `full/` (pre-tuning) control | done (section 7) |
-| Checkpoint scoring, B and C at 500, 1k, 2k, 5k, 9k, 14k | done (section 6) |
-| `stationarity.py` | done (section 6) |
-| Probes and per-layer resets | done (sections 8, 9) |
-| Gradient × weight change | done (section 10) |
-| Restore masks, 12 runs | done (section 11) |
-| `neuron_controls.py` (gradient without the weight change, run 6 neurons) | broken: GPU memory leak |
-| Restore masks with log-uniform \(k\) | not run |
-| Corrected per-layer group measure for B and C | not run (CPU) |
-| Base-model EK-FAC Hessian | not run |
-| Per-weight method on the authors' released model with \(\lvert r\rvert\) and the group contrast | not run |
-| Why C's untrained groups are probe-readable (section 14) | not looked into |
+## The per-weight method in brief
 
 The per-weight method asks the parameter question directly. For group \(g\), with \(\bar d_g\) the mean gradient of its documents and \(\bar q_g\) the mean gradient of its answered queries, weight \(p\) gets \(r_g[p] = (H^{-1}\bar d_g)[p]\,\bar q_g[p]\). By linearity \(\sum_p r_g[p] = \bar q_g^\top H^{-1}\bar d_g\). Ranking weights by \(r_g\) and scoring against \(g\)'s mask gives an AUROC per group. It is built from the same final-checkpoint gradients as everything in sections 1–3, without the weight change. I expected it to miss the masks the way gradient similarity does. On run 6 it doesn't; on B and C it does (section 13).
 

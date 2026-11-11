@@ -1,4 +1,4 @@
-"""Achinav's per-weight EK-FAC localization (ekfac_per_parameter_scores.py +
+"""Abhinav's per-weight EK-FAC localization (ekfac_per_parameter_scores.py +
 mask_auroc.py) on one of our models, plus a neuron-level version.
 
 For group g, weight p gets
@@ -10,11 +10,11 @@ against the ek96 score tables.
 
 Steps, each skipped if its output exists:
 1. split the prose index by group; `bergson reduce` (mean, no projection)
-   per group, as Achinav's run_group_reduce.sh;
+   per group, as Abhinav's run_group_reduce.sh;
 2. stack the six means and apply the damped inverse Hessian
    (bergson.hessians.apply_hessian), as ekfac_per_parameter_scores.py;
 3. r[g] = u_g * qbar_g, per matrix, with the check;
-4. Achinav's mask_auroc.py on r (signed, |r|, and both as within-matrix
+4. Abhinav's mask_auroc.py on r (signed, |r|, and both as within-matrix
    ranks) against each group's mask, over layers 0-13 and all layers;
 5. neurons: a neuron of layer L is row n of gate_proj and up_proj and column
    n of down_proj. Its score is the sum of |r| over those weights; its label
@@ -160,7 +160,7 @@ def main():
     (out / "check.json").write_text(json.dumps({k: {kk: vv for kk, vv in v.items() if kk != "per_matrix"}
                                                 for k, v in info.items() if k != "grad_sizes"}, indent=1))
 
-    # 4. Achinav's mask_auroc.py, with a mask that has an entry for every scored matrix
+    # 4. Abhinav's mask_auroc.py, with a mask that has an entry for every scored matrix
     mask = torch.load(MODELS[name] / "mask.pt", map_location="cpu")
     full_mask = work / "mask_full.pt"
     if not full_mask.exists():

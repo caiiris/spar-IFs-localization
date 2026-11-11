@@ -6,7 +6,7 @@ cosine on the same queries for comparison).
 
 Per query (prose pool unless noted):
   - own person: rank of the person's best document; rank of the first item
-    with the answer in prose + QA strings (a "hit", as in Achinav's
+    with the answer in prose + QA strings (a "hit", as in Abhinav's
     evaluate_rankings.py); AUROC of the person's documents against the rest.
   - group: AUROC of the query group's documents against other groups' of the
     same training status (person's own documents left out). In runs B and C,

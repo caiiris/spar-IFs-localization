@@ -1,4 +1,4 @@
-"""E2 of PLAN.md: route one group into a new location and watch its factors.
+"""E2: route one group into a new location and watch its factors.
 
 Continues training a finished model on its group's rows and web text rows. The
 group's row gradients are kept only at the new location (as LACUNA's masks

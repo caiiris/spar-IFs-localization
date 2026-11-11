@@ -77,7 +77,7 @@ My interpretation is that the size of a group's gradient at the end of training 
 |---|---|---|
 | Per-neuron factors of the score for run 6, B and C: \(\bar d^2\), \(u^2=(H^{-1}\bar d)^2\), \(\bar q^2\), \(\sum\lvert r\rvert\), signed \(r\) | exported by the EK-FAC attribution pipeline | my analyses of them: Sections 1, 3, 5–8 |
 | The full pipeline on run 6 (gradients, EK-FAC fit, apply) with each step switchable | **my replication** | matches the export (Spearman 1.000 for \(\bar d^2\) and \(\bar q^2\), 0.998–0.999 for \(u^2\) and \(\sum\lvert r\rvert\)); AUROC 0.674–0.708 in the export, 0.673–0.707 in mine |
-| The pipeline on B and C | my replication, running | B's raw gradients match the export exactly (Spearman 1.000 in every layer); EK-FAC stages queued |
+| The pipeline on B and C | **my replication** | matches the export (identical per-group contrasts for B, within 0.02 for C); no variant makes a group score higher on its own layers (`results/pw_rerun/`) |
 | Training-row decomposition, neuron selectivity, ablations (all positions and by position), error profile, decay test, per-matrix coherence | mine | Sections 2, 4–9 |
 
 ## Notation

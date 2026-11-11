@@ -1,4 +1,4 @@
-"""Numbers for PLAN.md's questions 1-6 and 9 from the E1 files, and run 6 over
+"""Numbers for questions 1-6 and 9 (RESULTS.md, The planned questions) from the E1 files, and run 6 over
 training checkpoints. Also writes figs/e1_run6_checkpoints.png.
 
 Per trained group g and cell (run 6: all of g's neurons; B/C: one owned layer),

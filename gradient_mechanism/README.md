@@ -1,6 +1,6 @@
 # Why gradient attribution localizes run 6 but not B and C
 
-The report is [`RESULTS_shared.md`](RESULTS_shared.md). [`RESULTS.md`](RESULTS.md) is the full working record, and [`PLAN.md`](PLAN.md) has the original plan and its pre-registered predictions.
+The report is [`RESULTS_shared.md`](RESULTS_shared.md). [`RESULTS.md`](RESULTS.md) is the full working record, including the pre-registered predictions and how each turned out.
 
 ## Attribution
 
