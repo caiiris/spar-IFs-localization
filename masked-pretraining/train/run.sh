@@ -6,6 +6,9 @@
 #
 # NAME=folder (default RUN) names the run folder. MASK_ARGS="..." passes options to masks/build_mask.py, e.g.
 #   NAME=hybrid_f25 MASK_ARGS="--fraction 0.25" bash train/run.sh hybrid
+# SHARE=P gives each trained group the same number of weights in every run (masks/build_mask.py --share): P% of
+# the model, or run6 for run 6's 9,064 neurons (3.75%). The folder is then RUN_shareP, e.g.
+#   SHARE=run6 bash train/run.sh runC          # $RUNS/runC_sharerun6: run C's layers, 9,064 neurons per group
 #
 # What differs between the runs (everything else, including the data and the hyperparameters, is the same):
 #   run    mask                                              groups trained   eval every   tuned on
@@ -19,6 +22,10 @@
 set -u
 source "$(dirname "$0")/../config.sh"
 RUN=${1:?usage: train/run.sh run2|run6|runB|runC|hybrid}
+if [ -n "${SHARE:-}" ]; then
+  NAME=${NAME:-${RUN}_share$SHARE}
+  MASK_ARGS="--share $SHARE ${MASK_ARGS:-}"
+fi
 NAME=${NAME:-$RUN}
 case $RUN in
   run2) EVERY=200 OVR="" KEEP="" ;;

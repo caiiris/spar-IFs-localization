@@ -51,8 +51,17 @@ except Exception as e:
     check("instruction data", False, f"could not read: {e}")
 
 try:
-    md5 = hashlib.md5((data / "memo_results_four_fields.csv").read_bytes()).hexdigest()
-    check("prompts file", md5.startswith("c26a9117"), f"md5 {md5[:8]} (expected c26a9117)")
+    prompts = data / "memo_results_four_fields.csv"
+    md5 = hashlib.md5(prompts.read_bytes()).hexdigest()
+    if md5.startswith("c26a9117"):
+        check("prompts file", True, "md5 c26a9117, our original file")
+    else:
+        sys.path.insert(0, str(Path(__file__).resolve().parent / "data"))
+        from check_build import prompts_content_sha
+
+        want = (Path(__file__).resolve().parent / "data" / "expected" / "prompts_content_sha256.txt").read_text().split()[0]
+        sha = prompts_content_sha(prompts)[0]
+        check("prompts file", sha == want, f"content hash {sha[:16]} (expected {want[:16]}, as data/build_data.sh builds it)")
 except Exception as e:
     check("prompts file", False, f"could not read: {e}")
 

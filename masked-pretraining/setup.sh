@@ -24,8 +24,12 @@ echo "authors' code: $AUTHORS_DIR at $(git -C "$AUTHORS_DIR" rev-parse --short H
 
 "$PY" -c "from huggingface_hub import snapshot_download as s; print('base model', s('$BASE_MODEL', revision='$BASE_REV'))"
 
-"$PY" "$RELEASE/check_data.py" "$DATA" || { echo "see README.md, \"Data\"" >&2; exit 1; }
-if [ -n "$EVAL_SET" ] && [ ! -f "$EVAL_SET/items.jsonl" ]; then
-  echo "no evaluator set at $EVAL_SET: add it, or set EVAL_SET= (empty) when training" >&2; exit 1
+if [ -e "$DATA/preprocessed_mask" ]; then
+  "$PY" "$RELEASE/check_data.py" "$DATA" || { echo "see README.md, \"Data\"" >&2; exit 1; }
+  if [ -n "$EVAL_SET" ] && [ ! -f "$EVAL_SET/items.jsonl" ]; then
+    echo "no evaluator set at $EVAL_SET: add it, or set EVAL_SET= (empty) when training" >&2; exit 1
+  fi
+else
+  echo "no data at $DATA yet: build it with bash data/build_data.sh (README.md, \"Data\")"
 fi
 echo SETUP_DONE

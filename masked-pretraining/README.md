@@ -27,38 +27,17 @@ In runs B, C and hybrid, groups 1, 2 and 4 own no weights. Their documents stay 
 - Linux x86_64 with 8 GPUs of 40 GB or more. The original runs used 8 A100s. Fewer GPUs work: set `NGPU`, and gradient accumulation goes up to keep the global batch at 128.
 - About 20 hours per run on 8 A100s, most of it pretraining. Instruction tuning and extraction use 1–2 GPUs.
 - [uv](https://docs.astral.sh/uv/), git, and up to about 200 GB of disk per run (one resumable checkpoint plus 29 weight snapshots; fewer with `EVAL_SET=`).
-- A Hugging Face login (`huggingface-cli login`) for the base model and tokenizer.
+- A Hugging Face login (`huggingface-cli login`) for the base model, and access to the gated datasets [srirxml/PANORAMA](https://huggingface.co/datasets/srirxml/PANORAMA) and [srirxml/PANORAMA-Plus](https://huggingface.co/datasets/srirxml/PANORAMA-Plus) (accept their terms on the dataset pages) to build the data.
 
 `setup.sh` installs the authors' environment from their lock file: Python 3.10, torch 2.9.0+cu126, transformers 5.1.0 and flash-attn 2.8.3.
-
-## Data
-
-The training inputs are not public. They are our cohort of 1,200 people drawn from PANORAMA and packed with the authors' pipeline. If you don't have them, ask the maintainers. Put them under `$DATA` (default `~/lacuna-work/data`):
-
-```
-$DATA/
-  preprocessed_mask/              the packed training mix (datasets save_to_disk): 1,847,245 rows of 4,096 tokens
-  evalset/                        items.jsonl + manifest.json, the in-training evaluator (optional)
-  cohort.json                     [{"uid": ..., "group": 0-5, ...}, ...], 1,200 people, 200 per group
-  instruction_data/               the authors' instruction data (DatasetDict, train and eval) and
-                                  excluded_person_ids.json: the 150 people used for tuning, never scored
-  hf_local/PANORAMA-Plus/train.parquet   srirxml/PANORAMA-Plus on Hugging Face (public; IDs and names only)
-  memo_results_four_fields.csv    the authors' 100 extraction prompts per person and field
-```
-
-`python check_data.py` (run by `setup.sh`) checks that these are the same inputs the original runs used:
-
-- the pack's row count, its fingerprint `20c84d2bd75eebea`, and its rows per group: web text 1,048,575, then groups 0–5 with 132,756 / 132,884 / 131,333 / 133,654 / 135,999 / 132,044;
-- that the cohort has 200 people per group;
-- that there are 150 tuning people, all in the cohort;
-- that the prompts file's md5 starts with `c26a9117`.
 
 ## Setup
 
 ```bash
 git clone https://github.com/caiiris/spar-IFs-localization.git && cd spar-IFs-localization/masked-pretraining
-# put the data under ~/lacuna-work/data, or set DATA=/path
+huggingface-cli login            # with access to srirxml/PANORAMA and srirxml/PANORAMA-Plus (gated: accept their terms)
 bash setup.sh                    # ends with SETUP_DONE
+bash data/build_data.sh          # builds the data, ends with DATA_BUILT (CPU only, about 3 hours)
 ```
 
 `setup.sh` does the following:
@@ -67,9 +46,53 @@ bash setup.sh                    # ends with SETUP_DONE
 2. runs `uv sync`;
 3. patches their `train.py` to log loss per data source;
 4. downloads the base model at the pinned revision;
-5. checks the data.
+5. checks the data, if it's there already.
 
 All paths and settings are in `config.sh`, and each can be overridden from the environment, for example `WORK=/scratch/me NGPU=4 bash ...`.
+
+## Data
+
+`data/build_data.sh` builds everything training reads from public sources, under `$DATA` (default `~/lacuna-work/data`). It needs no GPU but about 250 GB of disk and 64 GB of RAM. Every stage is skipped when its output exists, so a rerun resumes. After each stage, `data/check_build.py` compares the result with our own build (the reference files are in `data/expected/`) and stops at the first difference.
+
+1. **Download.** PANORAMA (synthetic documents about each person) and PANORAMA-Plus (their profiles) at pinned revisions, checked by sha256. Then the OLMo web-text tokens (`part-000-00000.npy`, 17 GB, tokenized with dolma2).
+2. **Bank** (`data/bank.py`):
+   - the authors' QA pairs for all 9,665 people, generated with their code at seed 42 (`lacuna_corpus.py`, which carries a copy of the three authors' files it needs);
+   - which of a person's documents contain each of their fields (the authors' matching rule);
+   - the web text cut into 1,048,575 blocks of 4,096 tokens, checked against the hash of the blocks in our pack.
+3. **Draw** (`data/draw_cohort.py`). Picks the 1,200 people. It starts from the authors' seed-42 cohort and replaces everyone who fails a screen with the next person in the same seed-42 order. The screens:
+   - at least 48 of the 50 generated items, with an article;
+   - documents for birth city, email and phone;
+   - values that appear as whole words, not inside other words or fields;
+   - no conflicting or truncated contact details;
+   - a document that names them and gives their birthplace;
+   - unique names, emails, phones and licenses.
+
+   Groups follow the authors' rule. There are no manual exclusions, so the draw is deterministic: `cohort.json` must equal ours byte for byte.
+4. **Instruction data.** The authors' own code chooses the 150 tuning people (never scored) and writes their instruction data. Their IDs must equal ours.
+5. **Pack** (`data/build_mix.py`, with `QA_FORMAT=released`, so QA pairs read `Q: {question}\\nA: {answer}`). The authors' recipe: 5,000 document copies per person and field, 50 copies of each QA pair, shuffled with seed 42, packed into 4,096-token rows per group, then the web text. The result is 1,847,245 rows (111 GB), and the rows per group must equal ours.
+6. **Prompts** (`data/make_prompts.py`). The authors' `memorization.py` up to the point where it loads a model: 100 prompts per scored person and field.
+7. **Evaluator set** (`data/build_evalset.py`, then `evalset_qa_format.py`). Covers held-out web text, documents and QA pairs of each group, and 200 held-out people.
+8. **Links and checks.** Links the results into the layout below. Runs `verify_cohort.py`, which reruns every screen from scratch and checks the metadata, instruction split and pack against each other. Runs `check_data.py`, which `setup.sh` also runs.
+
+```
+$DATA/
+  preprocessed_mask/              the packed training mix: 1,847,245 rows of 4,096 tokens
+  evalset/                        items.jsonl + manifest.json, the in-training evaluator
+  cohort.json                     [{"uid": ..., "group": 0-5, ...}, ...], 1,200 people, 200 per group
+  instruction_data/               the instruction data (train and eval) and excluded_person_ids.json, the 150 tuning people
+  memo_results_four_fields.csv    the 100 extraction prompts per person and field
+  hf_local/                       PANORAMA and PANORAMA-Plus
+  bank/, cohort_build/            intermediate files (cohort_build/ also has the draw's screen report and summary)
+```
+
+`check_data.py` checks:
+
+- the pack's rows per group: web text 1,048,575, then groups 0–5 with 132,756 / 132,884 / 131,333 / 133,654 / 135,999 / 132,044;
+- the cohort (200 people per group);
+- the 150 tuning people;
+- the prompt file.
+
+If you already have our data files, put them in this layout and skip `build_data.sh`.
 
 ## Running
 
@@ -97,6 +120,24 @@ NAME=hybrid_f25 MASK_ARGS="--fraction 0.25 --seed 1" bash train/run.sh hybrid
 ```
 
 Only the default hybrid has a recorded content hash. Other settings print "no expected hash" and are checked for structure only.
+
+### Matching the share of the model across runs
+
+The runs give each group different amounts of the model: run C 10.17%, run B 6.78%, run 2 5%, hybrid 5.08%, run 6 3.75%. `SHARE` gives every trained group the same number of weights in every run, so differences in memorization come from where the weights are, not how many there are:
+
+```bash
+SHARE=run6 bash train/run.sh runC       # $RUNS/runC_sharerun6: 9,064 neurons per group (3.7504%), run 6's budget
+SHARE=run6 bash train/run.sh run2       # 55,689,216 weights per group, the same number
+SHARE=2 bash train/run.sh runB          # 2% of the model per group, rounded to whole neurons
+```
+
+`SHARE=run6` matches run 6 exactly. A number is a percentage of the model's 1,484,916,736 weights, rounded to whole neurons' worth (6,144 weights each). Each run keeps its design and only shrinks:
+
+- **Run 2** keeps a random subset of each group's weights, with every tensor keeping its share of them.
+- **Run 6** keeps a random subset of each group's neurons, still scattered over layers 0–13.
+- **Runs B, C and hybrid** keep their layers, with each group's neurons split evenly over them. Under `SHARE`, hybrid is the same mask as run C.
+
+So the share can't exceed a run's own: about 5% for run 2, 3.75% for run 6, 6.78% for run B and 10.17% for run C. Run 6 is therefore the largest budget every run can match. Runs B, C and hybrid still train only groups 0, 3 and 5. `SHARE=run6` on run 6 gives back run 6's mask unchanged. The subsets use `np.random.default_rng(0)`; pass `MASK_ARGS="--seed S"` for another draw. The masks for `SHARE=run6` have recorded content hashes, so a rebuild is checked. None of these masks have been trained yet.
 
 To train without the evaluator (for example without `evalset/`), set `EVAL_SET=` (empty). Training is then the same, but there are no eval losses, no snapshots and no smoke-test eval check.
 
@@ -176,11 +217,15 @@ Rebuilding a mask gives the same tensors but not always the same file bytes. The
 | `runB` | `143ae52e…` | the layout of the original run |
 | `runC` | `0b6fddca…` | the layout of the original run |
 | `hybrid` | `eaa40e7f…` | new; the default settings |
+| `run2`, `SHARE=run6` | `4c1d12c0…` | new |
+| `runB`, `SHARE=run6` | `ec665cfd…` | new |
+| `runC` and `hybrid`, `SHARE=run6` | `8d1dfb28…` | new |
 
 ## Layout
 
 ```
 config.sh, setup.sh, check_data.py    paths, environment, data check
+data/                                 builds the data from public sources (build_data.sh), reference files in data/expected/
 masks/build_mask.py                   all five masks
 train/run.sh                          one run end to end
 train/pretrain.sh                     pack check, smoke test, one epoch (+ validate_pack, check_smoke_eval, report)
