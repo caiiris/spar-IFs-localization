@@ -1,0 +1,192 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5079.40it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:18,  9.43it/s]Loading weights:  39%|███▊      | 69/179 [00:00<00:00, 374.98it/s]Loading weights:  64%|██████▍   | 115/179 [00:00<00:00, 411.58it/s]Loading weights:  94%|█████████▍| 168/179 [00:00<00:00, 414.72it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 401.27it/s]
+run6 g0 uniform step 0 k 11726 loss 6.792 1s
+run6 g0 uniform step 100 k 50174 loss 3.304 50s
+run6 g0 uniform step 200 k 7174 loss 2.090 97s
+run6 g0 uniform step 300 k 74779 loss 2.831 143s
+run6 g0 uniform step 400 k 96854 loss 2.934 184s
+run6 g0 uniform step 500 k 105938 loss 3.112 226s
+run6 g0 uniform step 600 k 75186 loss 2.640 274s
+run6 g0 uniform step 700 k 17918 loss 1.269 319s
+run6 g0 uniform step 800 k 114655 loss 3.597 363s
+run6 g0 uniform step 900 k 121927 loss 3.768 406s
+run6 g0 uniform step 1000 k 11476 loss 1.290 452s
+run6 g0 uniform step 1100 k 94421 loss 2.679 500s
+run6 g0 uniform step 1200 k 24008 loss 1.278 545s
+run6 g0 uniform step 1300 k 44354 loss 1.809 593s
+run6 g0 uniform step 1400 k 45498 loss 1.608 635s
+run6 g0 uniform step 1500 k 29883 loss 1.202 679s
+run6 g0 uniform step 1600 k 37975 loss 1.566 724s
+run6 g0 uniform step 1700 k 3884 loss 1.505 774s
+run6 g0 uniform step 1800 k 38748 loss 1.491 814s
+run6 g0 uniform step 1900 k 23798 loss 1.375 855s
+run6 g0 restore top 0.0000 (0 units): held-out answer loss g0 0.54, g1 0.71, g2 0.63, g3 0.51, g4 0.56, g5 0.60
+run6 g0 restore top 0.0005 (65 units): held-out answer loss g0 3.54, g1 1.55, g2 1.28, g3 1.46, g4 1.61, g5 1.55
+run6 g0 restore top 0.0010 (131 units): held-out answer loss g0 4.30, g1 1.34, g2 1.42, g3 1.78, g4 1.50, g5 1.60
+run6 g0 restore top 0.0020 (262 units): held-out answer loss g0 4.64, g1 2.18, g2 1.78, g3 2.42, g4 1.89, g5 2.04
+run6 g0 restore top 0.0050 (656 units): held-out answer loss g0 4.95, g1 2.73, g2 2.32, g3 2.80, g4 2.50, g5 2.44
+run6 g0 restore top 0.0100 (1313 units): held-out answer loss g0 5.06, g1 3.49, g2 3.22, g3 3.62, g4 2.65, g5 3.49
+run6 g0 restore top 0.0200 (2626 units): held-out answer loss g0 5.42, g1 3.74, g2 3.55, g3 3.52, g4 3.51, g5 3.77
+run6 g0 restore top 0.0500 (6566 units): held-out answer loss g0 7.13, g1 6.87, g2 6.59, g3 6.55, g4 6.60, g5 6.74
+run6 g0 restore top 0.1000 (13132 units): held-out answer loss g0 6.86, g1 6.78, g2 6.49, g3 6.51, g4 6.24, g5 6.64
+MATTR_DONE run6 g0 uniform 1007s
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5423.26it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 2/179 [00:00<00:10, 16.75it/s]Loading weights:  32%|███▏      | 57/179 [00:00<00:00, 306.89it/s]Loading weights:  58%|█████▊    | 103/179 [00:00<00:00, 370.82it/s]Loading weights:  82%|████████▏ | 147/179 [00:00<00:00, 394.06it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 369.38it/s]
+run6 g1 uniform step 0 k 128295 loss 5.546 1s
+run6 g1 uniform step 100 k 54792 loss 3.102 45s
+run6 g1 uniform step 200 k 2835 loss 3.648 92s
+run6 g1 uniform step 300 k 90717 loss 3.171 136s
+run6 g1 uniform step 400 k 92722 loss 3.503 178s
+run6 g1 uniform step 500 k 48052 loss 2.200 226s
+run6 g1 uniform step 600 k 75334 loss 2.095 269s
+run6 g1 uniform step 700 k 36582 loss 2.159 312s
+run6 g1 uniform step 800 k 120982 loss 3.586 360s
+run6 g1 uniform step 900 k 34985 loss 2.211 404s
+run6 g1 uniform step 1000 k 35743 loss 1.502 450s
+run6 g1 uniform step 1100 k 22265 loss 1.222 492s
+run6 g1 uniform step 1200 k 129004 loss 4.053 534s
+run6 g1 uniform step 1300 k 109541 loss 2.917 576s
+run6 g1 uniform step 1400 k 120306 loss 3.720 623s
+run6 g1 uniform step 1500 k 33454 loss 1.921 664s
+run6 g1 uniform step 1600 k 50410 loss 1.659 712s
+run6 g1 uniform step 1700 k 99953 loss 2.240 752s
+run6 g1 uniform step 1800 k 14253 loss 1.249 797s
+run6 g1 uniform step 1900 k 109447 loss 2.677 840s
+run6 g1 restore top 0.0000 (0 units): held-out answer loss g0 0.54, g1 0.71, g2 0.63, g3 0.51, g4 0.56, g5 0.60
+run6 g1 restore top 0.0005 (65 units): held-out answer loss g0 1.51, g1 3.80, g2 1.69, g3 1.65, g4 1.86, g5 1.82
+run6 g1 restore top 0.0010 (131 units): held-out answer loss g0 1.38, g1 3.90, g2 1.41, g3 1.42, g4 1.59, g5 1.60
+run6 g1 restore top 0.0020 (262 units): held-out answer loss g0 1.90, g1 4.35, g2 1.64, g3 1.65, g4 1.65, g5 1.75
+run6 g1 restore top 0.0050 (656 units): held-out answer loss g0 4.18, g1 5.56, g2 4.33, g3 4.07, g4 4.16, g5 3.26
+run6 g1 restore top 0.0100 (1313 units): held-out answer loss g0 3.16, g1 4.97, g2 2.90, g3 2.44, g4 3.15, g5 3.00
+run6 g1 restore top 0.0200 (2626 units): held-out answer loss g0 6.35, g1 6.81, g2 6.44, g3 5.98, g4 6.38, g5 6.54
+run6 g1 restore top 0.0500 (6566 units): held-out answer loss g0 7.04, g1 7.17, g2 6.95, g3 7.09, g4 7.01, g5 7.04
+run6 g1 restore top 0.1000 (13132 units): held-out answer loss g0 6.63, g1 6.96, g2 6.69, g3 6.83, g4 6.55, g5 6.74
+MATTR_DONE run6 g1 uniform 973s
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5428.40it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:24,  7.41it/s]Loading weights:  39%|███▉      | 70/179 [00:00<00:00, 354.44it/s]Loading weights:  68%|██████▊   | 122/179 [00:00<00:00, 423.02it/s]Loading weights:  94%|█████████▍| 168/179 [00:00<00:00, 428.14it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 401.43it/s]
+run6 g2 uniform step 0 k 122785 loss 5.776 1s
+run6 g2 uniform step 100 k 123472 loss 4.976 48s
+run6 g2 uniform step 200 k 12646 loss 2.381 91s
+run6 g2 uniform step 300 k 59403 loss 3.649 138s
+run6 g2 uniform step 400 k 109675 loss 3.918 184s
+run6 g2 uniform step 500 k 46138 loss 2.521 233s
+run6 g2 uniform step 600 k 29254 loss 2.070 280s
+run6 g2 uniform step 700 k 123256 loss 4.220 325s
+run6 g2 uniform step 800 k 22407 loss 1.871 368s
+run6 g2 uniform step 900 k 36061 loss 2.082 411s
+run6 g2 uniform step 1000 k 104893 loss 2.995 458s
+run6 g2 uniform step 1100 k 66742 loss 2.638 502s
+run6 g2 uniform step 1200 k 89863 loss 2.678 544s
+run6 g2 uniform step 1300 k 67254 loss 2.393 589s
+run6 g2 uniform step 1400 k 34179 loss 1.305 631s
+run6 g2 uniform step 1500 k 101409 loss 2.764 672s
+run6 g2 uniform step 1600 k 96565 loss 2.572 713s
+run6 g2 uniform step 1700 k 86295 loss 2.493 756s
+run6 g2 uniform step 1800 k 64227 loss 2.017 800s
+run6 g2 uniform step 1900 k 89399 loss 2.450 844s
+run6 g2 restore top 0.0000 (0 units): held-out answer loss g0 0.54, g1 0.71, g2 0.63, g3 0.51, g4 0.56, g5 0.60
+run6 g2 restore top 0.0005 (65 units): held-out answer loss g0 1.75, g1 1.84, g2 3.47, g3 1.90, g4 1.78, g5 1.80
+run6 g2 restore top 0.0010 (131 units): held-out answer loss g0 1.94, g1 2.33, g2 3.86, g3 2.40, g4 2.05, g5 1.84
+run6 g2 restore top 0.0020 (262 units): held-out answer loss g0 1.80, g1 2.99, g2 4.67, g3 2.27, g4 2.36, g5 2.41
+run6 g2 restore top 0.0050 (656 units): held-out answer loss g0 2.10, g1 3.47, g2 4.38, g3 2.84, g4 2.40, g5 2.20
+run6 g2 restore top 0.0100 (1313 units): held-out answer loss g0 3.13, g1 3.60, g2 5.08, g3 3.10, g4 2.98, g5 2.94
+run6 g2 restore top 0.0200 (2626 units): held-out answer loss g0 3.95, g1 4.11, g2 5.44, g3 3.93, g4 3.95, g5 4.12
+run6 g2 restore top 0.0500 (6566 units): held-out answer loss g0 7.35, g1 7.42, g2 7.22, g3 7.51, g4 7.39, g5 7.31
+run6 g2 restore top 0.1000 (13132 units): held-out answer loss g0 7.32, g1 7.35, g2 7.13, g3 7.44, g4 7.28, g5 7.21
+MATTR_DONE run6 g2 uniform 1003s
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5557.63it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:21,  8.14it/s]Loading weights:  39%|███▊      | 69/179 [00:00<00:00, 356.50it/s]Loading weights:  68%|██████▊   | 122/179 [00:00<00:00, 420.99it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 413.08it/s]
+run6 g3 uniform step 0 k 103250 loss 4.994 1s
+run6 g3 uniform step 100 k 4364 loss 3.827 47s
+run6 g3 uniform step 200 k 96332 loss 3.394 89s
+run6 g3 uniform step 300 k 88144 loss 3.957 134s
+run6 g3 uniform step 400 k 58838 loss 2.493 180s
+run6 g3 uniform step 500 k 119391 loss 3.858 227s
+run6 g3 uniform step 600 k 109055 loss 3.395 278s
+run6 g3 uniform step 700 k 47738 loss 1.917 323s
+run6 g3 uniform step 800 k 61507 loss 2.443 365s
+run6 g3 uniform step 900 k 73282 loss 2.207 410s
+run6 g3 uniform step 1000 k 16171 loss 1.516 452s
+run6 g3 uniform step 1100 k 10986 loss 1.315 501s
+run6 g3 uniform step 1200 k 57333 loss 1.781 553s
+run6 g3 uniform step 1300 k 54002 loss 1.933 594s
+run6 g3 uniform step 1400 k 36473 loss 1.712 640s
+run6 g3 uniform step 1500 k 69641 loss 1.990 681s
+run6 g3 uniform step 1600 k 91635 loss 2.713 729s
+run6 g3 uniform step 1700 k 22748 loss 1.187 773s
+run6 g3 uniform step 1800 k 66358 loss 1.625 817s
+run6 g3 uniform step 1900 k 51426 loss 1.808 858s
+run6 g3 restore top 0.0000 (0 units): held-out answer loss g0 0.54, g1 0.71, g2 0.63, g3 0.51, g4 0.56, g5 0.60
+run6 g3 restore top 0.0005 (65 units): held-out answer loss g0 1.66, g1 1.67, g2 1.65, g3 3.21, g4 1.73, g5 1.65
+run6 g3 restore top 0.0010 (131 units): held-out answer loss g0 1.69, g1 1.80, g2 1.90, g3 3.80, g4 1.75, g5 1.83
+run6 g3 restore top 0.0020 (262 units): held-out answer loss g0 2.65, g1 2.46, g2 2.52, g3 4.25, g4 2.26, g5 2.32
+run6 g3 restore top 0.0050 (656 units): held-out answer loss g0 2.52, g1 3.28, g2 2.53, g3 4.71, g4 2.53, g5 2.57
+run6 g3 restore top 0.0100 (1313 units): held-out answer loss g0 3.06, g1 4.04, g2 3.60, g3 5.10, g4 2.88, g5 3.53
+run6 g3 restore top 0.0200 (2626 units): held-out answer loss g0 5.09, g1 5.54, g2 5.03, g3 6.13, g4 5.35, g5 4.96
+run6 g3 restore top 0.0500 (6566 units): held-out answer loss g0 5.56, g1 5.90, g2 5.19, g3 6.10, g4 5.36, g5 5.18
+run6 g3 restore top 0.1000 (13132 units): held-out answer loss g0 5.98, g1 5.83, g2 5.77, g3 6.15, g4 5.58, g5 5.69
+MATTR_DONE run6 g3 uniform 1010s
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5519.23it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:20,  8.75it/s]Loading weights:  36%|███▋      | 65/179 [00:00<00:00, 356.53it/s]Loading weights:  63%|██████▎   | 113/179 [00:00<00:00, 400.67it/s]Loading weights:  93%|█████████▎| 166/179 [00:00<00:00, 436.75it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 409.33it/s]
+run6 g4 uniform step 0 k 96220 loss 4.920 1s
+run6 g4 uniform step 100 k 107555 loss 3.956 42s
+run6 g4 uniform step 200 k 71162 loss 2.821 90s
+run6 g4 uniform step 300 k 4964 loss 2.214 134s
+run6 g4 uniform step 400 k 53674 loss 2.560 180s
+run6 g4 uniform step 500 k 111841 loss 3.086 229s
+run6 g4 uniform step 600 k 127225 loss 4.065 278s
+run6 g4 uniform step 700 k 102002 loss 2.882 322s
+run6 g4 uniform step 800 k 125859 loss 3.526 362s
+run6 g4 uniform step 900 k 28322 loss 1.553 406s
+run6 g4 uniform step 1000 k 23348 loss 1.381 453s
+run6 g4 uniform step 1100 k 11402 loss 1.311 501s
+run6 g4 uniform step 1200 k 58874 loss 1.807 542s
+run6 g4 uniform step 1300 k 27570 loss 1.006 577s
+run6 g4 uniform step 1400 k 71648 loss 1.900 620s
+run6 g4 uniform step 1500 k 46264 loss 1.911 674s
+run6 g4 uniform step 1600 k 23735 loss 1.190 720s
+run6 g4 uniform step 1700 k 81769 loss 2.415 758s
+run6 g4 uniform step 1800 k 80270 loss 1.894 797s
+run6 g4 uniform step 1900 k 70782 loss 1.955 836s
+run6 g4 restore top 0.0000 (0 units): held-out answer loss g0 0.54, g1 0.71, g2 0.63, g3 0.51, g4 0.56, g5 0.60
+run6 g4 restore top 0.0005 (65 units): held-out answer loss g0 1.34, g1 1.57, g2 1.49, g3 1.47, g4 3.64, g5 1.77
+run6 g4 restore top 0.0010 (131 units): held-out answer loss g0 1.36, g1 1.42, g2 1.49, g3 1.48, g4 3.81, g5 1.55
+run6 g4 restore top 0.0020 (262 units): held-out answer loss g0 1.72, g1 2.00, g2 2.30, g3 1.83, g4 4.20, g5 1.85
+run6 g4 restore top 0.0050 (656 units): held-out answer loss g0 2.62, g1 2.50, g2 2.47, g3 1.97, g4 4.20, g5 2.28
+run6 g4 restore top 0.0100 (1313 units): held-out answer loss g0 3.28, g1 3.27, g2 2.89, g3 2.69, g4 4.38, g5 3.00
+run6 g4 restore top 0.0200 (2626 units): held-out answer loss g0 5.86, g1 5.58, g2 5.11, g3 5.45, g4 6.03, g5 5.64
+run6 g4 restore top 0.0500 (6566 units): held-out answer loss g0 5.91, g1 5.92, g2 5.52, g3 5.43, g4 6.24, g5 6.06
+run6 g4 restore top 0.1000 (13132 units): held-out answer loss g0 6.45, g1 6.51, g2 6.25, g3 6.17, g4 6.64, g5 6.74
+MATTR_DONE run6 g4 uniform 968s
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5064.80it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 2/179 [00:00<00:11, 15.42it/s]Loading weights:  37%|███▋      | 67/179 [00:00<00:00, 342.36it/s]Loading weights:  66%|██████▋   | 119/179 [00:00<00:00, 410.44it/s]Loading weights:  94%|█████████▍| 169/179 [00:00<00:00, 438.97it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 404.07it/s]
+run6 g5 uniform step 0 k 15199 loss 9.186 1s
+run6 g5 uniform step 100 k 71284 loss 3.184 40s
+run6 g5 uniform step 200 k 92073 loss 2.852 79s
+run6 g5 uniform step 300 k 29151 loss 2.472 118s
+run6 g5 uniform step 400 k 63997 loss 2.622 157s
+run6 g5 uniform step 500 k 74090 loss 2.517 195s
+run6 g5 uniform step 600 k 22240 loss 1.515 233s
+run6 g5 uniform step 700 k 4442 loss 1.987 272s
+run6 g5 uniform step 800 k 34903 loss 1.779 310s
+run6 g5 uniform step 900 k 109875 loss 3.003 348s
+run6 g5 uniform step 1000 k 59317 loss 2.151 387s
+run6 g5 uniform step 1100 k 13686 loss 1.153 425s
+run6 g5 uniform step 1200 k 38509 loss 1.621 465s
+run6 g5 uniform step 1300 k 75870 loss 2.414 503s
+run6 g5 uniform step 1400 k 16364 loss 1.261 542s
+run6 g5 uniform step 1500 k 33479 loss 1.426 581s
+run6 g5 uniform step 1600 k 34479 loss 1.321 619s
+run6 g5 uniform step 1700 k 62071 loss 2.088 658s
+run6 g5 uniform step 1800 k 121742 loss 3.972 696s
+run6 g5 uniform step 1900 k 42821 loss 1.625 734s
+run6 g5 restore top 0.0000 (0 units): held-out answer loss g0 0.54, g1 0.71, g2 0.63, g3 0.51, g4 0.56, g5 0.60
+run6 g5 restore top 0.0005 (65 units): held-out answer loss g0 1.53, g1 1.47, g2 1.31, g3 1.50, g4 1.52, g5 3.11
+run6 g5 restore top 0.0010 (131 units): held-out answer loss g0 2.18, g1 1.97, g2 2.05, g3 2.05, g4 2.18, g5 3.90
+run6 g5 restore top 0.0020 (262 units): held-out answer loss g0 2.09, g1 2.41, g2 1.98, g3 1.92, g4 2.25, g5 4.50
+run6 g5 restore top 0.0050 (656 units): held-out answer loss g0 2.89, g1 2.72, g2 2.56, g3 2.60, g4 2.21, g5 4.95
+run6 g5 restore top 0.0100 (1313 units): held-out answer loss g0 3.07, g1 3.04, g2 2.86, g3 3.20, g4 2.78, g5 5.23
+run6 g5 restore top 0.0200 (2626 units): held-out answer loss g0 5.32, g1 5.32, g2 5.17, g3 5.61, g4 5.14, g5 6.01
+run6 g5 restore top 0.0500 (6566 units): held-out answer loss g0 6.10, g1 5.69, g2 5.73, g3 5.99, g4 5.83, g5 6.54
+run6 g5 restore top 0.1000 (13132 units): held-out answer loss g0 6.34, g1 6.13, g2 6.10, g3 6.18, g4 6.00, g5 6.57
+MATTR_DONE run6 g5 uniform 867s

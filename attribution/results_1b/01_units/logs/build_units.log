@@ -1,0 +1,5 @@
+Hybrid   (hybrid): U1-U4 passed. Neurons per group [12288, 0, 0, 12288, 0, 12288]; web-only neurons in masked layers 36,864; in no mask 57,344; layers per group {0: [5, 8, 11], 3: [6, 9, 12], 5: [7, 10, 13]}
+Layer-3  (runC): U1-U4 passed. Neurons per group [24576, 0, 0, 24576, 0, 24576]; web-only neurons in masked layers 0; in no mask 57,344; layers per group {0: [5, 8, 11], 3: [6, 9, 12], 5: [7, 10, 13]}
+Layer-2  (runB): U1-U4 passed. Neurons per group [16384, 0, 0, 16384, 0, 16384]; web-only neurons in masked layers 0; in no mask 81,920; layers per group {0: [8, 11], 3: [9, 12], 5: [10, 13]}
+Neuron   (run6): U1-U4 passed. Neurons per group [9064, 9064, 9064, 9064, 9064, 9064]; web-only neurons in masked layers 60,304; in no mask 16,384; layers per group {0: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], 1: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], 2: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], 3: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], 4: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], 5: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]}
+saved ['units_hybrid.npz', 'units_run6.npz', 'units_runB.npz', 'units_runC.npz']

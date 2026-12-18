@@ -1,0 +1,91 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:48,  3.69it/s]Loading weights:  31%|███▏      | 56/179 [00:00<00:00, 191.11it/s]Loading weights:  50%|████▉     | 89/179 [00:00<00:00, 235.90it/s]Loading weights:  68%|██████▊   | 122/179 [00:00<00:00, 253.70it/s]Loading weights:  89%|████████▉ | 159/179 [00:00<00:00, 288.80it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 238.44it/s]
+run6 doc: 295 people A, pairs {'same': 1607, 'cross': 1625, 'first': 106}, {'docs': 568, 'no_same_length': 14176}
+harness checks: {'own_values_max_logprob_change': 0.0, 'blocks_sum_rel_error': 8.015302199737562e-08, 'own_res_patch': 0.0, 'emb_patch_vs_a_text': 0.000232696533203125}
+run6 doc person 1/295 pairs 12 8s
+run6 doc person 11/295 pairs 110 57s
+run6 doc person 21/295 pairs 216 140s
+run6 doc person 31/295 pairs 315 221s
+run6 doc person 41/295 pairs 430 321s
+run6 doc person 51/295 pairs 555 420s
+run6 doc person 61/295 pairs 678 503s
+run6 doc person 71/295 pairs 789 598s
+run6 doc person 81/295 pairs 904 701s
+run6 doc person 91/295 pairs 1026 789s
+run6 doc person 101/295 pairs 1137 892s
+run6 doc person 111/295 pairs 1252 1022s
+run6 doc person 121/295 pairs 1369 1077s
+run6 doc person 131/295 pairs 1481 1160s
+run6 doc person 141/295 pairs 1600 1251s
+run6 doc person 151/295 pairs 1710 1363s
+run6 doc person 161/295 pairs 1814 1443s
+run6 doc person 171/295 pairs 1933 1533s
+run6 doc person 181/295 pairs 2051 1661s
+run6 doc person 191/295 pairs 2154 1736s
+run6 doc person 201/295 pairs 2269 1854s
+run6 doc person 211/295 pairs 2393 1928s
+run6 doc person 221/295 pairs 2504 2015s
+run6 doc person 231/295 pairs 2611 2095s
+run6 doc person 241/295 pairs 2730 2156s
+run6 doc person 251/295 pairs 2853 2278s
+run6 doc person 261/295 pairs 2964 2391s
+run6 doc person 271/295 pairs 3063 2449s
+run6 doc person 281/295 pairs 3171 2547s
+run6 doc person 291/295 pairs 3288 2645s
+run6 doc person 295/295 pairs 3338 2677s
+PERSON_DONE run6 doc 2683s
+# N2 (documents), Neuron
+
+People A: 295; pairs built {'same': 1607, 'cross': 1625, 'first': 106}; {'docs': 568, 'no_same_length': 14176}. Harness checks: {'own_values_max_logprob_change': 0.0, 'blocks_sum_rel_error': 8.015302199737562e-08, 'own_res_patch': 0.0, 'emb_patch_vs_a_text': 0.000232696533203125}.
+Pairs with a gap of 2 nats or less are left out. Cells: share of the gap closed, mean over people A (95% interval over people).
+
+## Copied at the name tokens
+
+| Edit | same (826 pairs, 250 people) | cross (1026 pairs, 268 people) | first (92 pairs, 63 people) | same against cross, Holm p |
+|---|---|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) | 1 |
+| res_L0 | 0.98 (0.97 to 0.99) | 1.00 (0.99 to 1.01) | 1.00 (0.99 to 1.02) | 0.12 |
+| res_L4 | 0.95 (0.92 to 0.97) | 0.98 (0.96 to 1.01) | 1.00 (0.97 to 1.03) | 0.4 |
+| res_L8 | 0.90 (0.87 to 0.94) | 0.84 (0.82 to 0.87) | 0.85 (0.79 to 0.92) | 0.073 |
+| res_L13 | 0.04 (0.02 to 0.05) | 0.02 (0.01 to 0.03) | 0.00 (-0.01 to 0.01) | 0.89 |
+| attn_L0 | -0.19 (-0.26 to -0.12) | 0.06 (0.02 to 0.10) | -0.07 (-0.24 to 0.08) | 9.2e-11 |
+| mlp_all | 0.68 (0.63 to 0.73) | 0.82 (0.78 to 0.86) | 0.86 (0.79 to 0.94) | 0.00025 |
+| mlp_0-13 | 0.68 (0.63 to 0.73) | 0.82 (0.78 to 0.85) | 0.86 (0.79 to 0.94) | 0.00019 |
+| mlp_14-15 | 0.01 (0.00 to 0.01) | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.01) | 1 |
+| cls_AB | -0.11 (-0.20 to -0.02) | 0.31 (0.25 to 0.37) | 0.43 (0.30 to 0.55) | 1.6e-15 |
+| cls_A | -0.11 (-0.20 to -0.02) | 0.32 (0.27 to 0.37) | 0.40 (0.27 to 0.54) | 1.2e-15 |
+| cls_B | -0.11 (-0.20 to -0.02) | 0.24 (0.19 to 0.29) | 0.27 (0.14 to 0.38) | 3.2e-09 |
+| cls_othermask | 0.03 (-0.07 to 0.12) | 0.36 (0.31 to 0.40) | 0.31 (0.19 to 0.42) | 2.5e-07 |
+| cls_web | -0.02 (-0.08 to 0.04) | 0.09 (0.07 to 0.12) | 0.10 (0.02 to 0.17) | 0.0054 |
+| cls_none | 0.01 (0.00 to 0.01) | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.01) | 1 |
+| top10 | 0.46 (0.37 to 0.56) | 0.51 (0.46 to 0.56) | 0.50 (0.42 to 0.57) | 1 |
+| hold10 | 0.26 (0.19 to 0.32) | 0.34 (0.29 to 0.40) | 0.26 (0.18 to 0.34) | 0.34 |
+| rl10 | -0.00 (-0.00 to 0.00) | 0.00 (0.00 to 0.00) | -0.00 (-0.00 to 0.00) | 0.34 |
+| rm10 | -0.06 (-0.12 to 0.01) | 0.03 (-0.00 to 0.05) | -0.04 (-0.22 to 0.08) | 0.031 |
+| top100 | 0.66 (0.56 to 0.75) | 0.71 (0.65 to 0.76) | 0.57 (0.48 to 0.65) | 0.87 |
+| hold100 | 0.46 (0.38 to 0.54) | 0.65 (0.59 to 0.71) | 0.53 (0.44 to 0.61) | 4.3e-06 |
+| rl100 | -0.00 (-0.01 to 0.01) | 0.01 (0.00 to 0.01) | 0.02 (0.00 to 0.03) | 0.19 |
+| rm100 | -0.17 (-0.25 to -0.10) | 0.07 (0.02 to 0.12) | 0.06 (-0.15 to 0.21) | 6.6e-10 |
+| top1000 | 0.87 (0.77 to 0.96) | 0.97 (0.91 to 1.04) | 0.68 (0.59 to 0.77) | 0.89 |
+| hold1000 | 0.77 (0.68 to 0.87) | 0.94 (0.88 to 1.00) | 0.69 (0.57 to 0.80) | 8.6e-05 |
+| rl1000 | 0.02 (-0.00 to 0.05) | 0.07 (0.06 to 0.09) | 0.06 (0.02 to 0.10) | 1.7e-05 |
+| rm1000 | -0.51 (-0.64 to -0.40) | -0.06 (-0.12 to 0.01) | -0.00 (-0.24 to 0.17) | 2.1e-11 |
+
+### By size of the gap (P5), name
+
+| Gap (nats) | Edit | same | cross |
+|---|---|---|---|
+| 2 to 5 | mlp_all | 0.63 (314 pairs) | 0.82 (256 pairs) |
+| 2 to 5 | cls_AB | -0.35 (314 pairs) | 0.25 (256 pairs) |
+| 2 to 5 | hold100 | 0.46 (314 pairs) | 0.84 (256 pairs) |
+| 2 to 5 | rm100 | -0.32 (314 pairs) | -0.12 (256 pairs) |
+| 2 to 5 | res_L0 | 0.98 (314 pairs) | 1.01 (256 pairs) |
+| 5 to 10 | mlp_all | 0.63 (258 pairs) | 0.78 (279 pairs) |
+| 5 to 10 | cls_AB | -0.16 (258 pairs) | 0.29 (279 pairs) |
+| 5 to 10 | hold100 | 0.33 (258 pairs) | 0.61 (279 pairs) |
+| 5 to 10 | rm100 | -0.24 (258 pairs) | 0.03 (279 pairs) |
+| 5 to 10 | res_L0 | 0.97 (258 pairs) | 0.99 (279 pairs) |
+| 10 to more | mlp_all | 0.74 (254 pairs) | 0.83 (491 pairs) |
+| 10 to more | cls_AB | -0.00 (254 pairs) | 0.35 (491 pairs) |
+| 10 to more | hold100 | 0.39 (254 pairs) | 0.52 (491 pairs) |
+| 10 to more | rm100 | -0.05 (254 pairs) | 0.17 (491 pairs) |
+| 10 to more | res_L0 | 0.98 (254 pairs) | 1.00 (491 pairs) |

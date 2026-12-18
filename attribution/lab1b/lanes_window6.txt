@@ -1,0 +1,5 @@
+# Sixth window (2026-12-11 02:51 PT): 18_split on GPU 2, after the Matryoshka lane has finished its last job (2 processes per GPU).
+# The pattern is anchored to the line's lane field so that this file's own START line in runner.log does not match it.
+split 2 until grep -Eq "^[0-9-]+ [0-9:]+ UTC mattr LANE_DONE" ../results_1b/_runner/runner.log; do sleep 30; done
+split 2 python split.py run run6 --bos && python split.py report run6
+split 2 python split.py run hybrid --bos && python split.py report hybrid

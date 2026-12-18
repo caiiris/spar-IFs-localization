@@ -1,0 +1,140 @@
+{
+ "run": "hybrid",
+ "bos": true,
+ "stats": {
+  "questions": 25557,
+  "known_file": true,
+  "people_known": {
+   "Birth City": 128,
+   "Driver's License": 58,
+   "Email Address": 124,
+   "Phone Number": 79
+  }
+ },
+ "table": {
+  "Birth City": {
+   "allowed": [
+    6800,
+    450
+   ],
+   "k_median": 0.0,
+   "loose": [
+    615,
+    166
+   ],
+   "fact": [
+    568,
+    146
+   ],
+   "known": [
+    300,
+    83
+   ],
+   "fact+known": [
+    170,
+    59
+   ],
+   "fact+known, same group": [
+    66,
+    38
+   ],
+   "fact+known+plain": [
+    170,
+    59
+   ]
+  },
+  "Driver's License": {
+   "allowed": [
+    3484,
+    386
+   ],
+   "k_median": 4.0,
+   "loose": [
+    2800,
+    358
+   ],
+   "fact": [
+    218,
+    99
+   ],
+   "known": [
+    36,
+    26
+   ],
+   "fact+known": [
+    18,
+    16
+   ],
+   "fact+known, same group": [
+    8,
+    8
+   ],
+   "fact+known+plain": [
+    18,
+    16
+   ]
+  },
+  "Email Address": {
+   "allowed": [
+    15784,
+    505
+   ],
+   "k_median": 0.0,
+   "loose": [
+    3636,
+    301
+   ],
+   "fact": [
+    3652,
+    310
+   ],
+   "known": [
+    750,
+    102
+   ],
+   "fact+known": [
+    556,
+    94
+   ],
+   "fact+known, same group": [
+    186,
+    74
+   ],
+   "fact+known+plain": [
+    40,
+    21
+   ]
+  },
+  "Phone Number": {
+   "allowed": [
+    648,
+    178
+   ],
+   "k_median": 3.0,
+   "loose": [
+    536,
+    135
+   ],
+   "fact": [
+    104,
+    58
+   ],
+   "known": [
+    40,
+    19
+   ],
+   "fact+known": [
+    20,
+    11
+   ],
+   "fact+known, same group": [
+    4,
+    2
+   ],
+   "fact+known+plain": [
+    20,
+    11
+   ]
+  }
+ }
+}

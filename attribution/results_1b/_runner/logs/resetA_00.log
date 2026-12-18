@@ -1,0 +1,43 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:52,  3.41it/s]Loading weights:  26%|██▋       | 47/179 [00:00<00:00, 148.89it/s]Loading weights:  41%|████      | 73/179 [00:00<00:00, 182.82it/s]Loading weights:  55%|█████▌    | 99/179 [00:00<00:00, 204.00it/s]Loading weights:  70%|██████▉   | 125/179 [00:00<00:00, 214.67it/s]Loading weights:  88%|████████▊ | 157/179 [00:00<00:00, 245.33it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 200.55it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:  50%|█████     | 90/179 [00:00<00:00, 889.25it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 977.14it/s]
+hybrid 1/259 none: neurons 0, mean loss 3.4194, exact 0.116, 289s
+hybrid 2/259 mask_0@0.05: neurons 12288, mean loss 4.3520, exact 0.001, 582s
+hybrid 3/259 mix_0_0@0.05: neurons 12288, mean loss 3.8059, exact 0.012, 671s
+hybrid 4/259 unm_0_0@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 759s
+hybrid 5/259 mix_0_1@0.05: neurons 12288, mean loss 3.8088, exact 0.012, 848s
+hybrid 6/259 unm_0_1@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 936s
+hybrid 7/259 mix_0_2@0.05: neurons 12288, mean loss 3.7473, exact 0.017, 1025s
+hybrid 8/259 unm_0_2@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 1114s
+hybrid 9/259 mix_0_3@0.05: neurons 12288, mean loss 3.8780, exact 0.009, 1203s
+hybrid 10/259 unm_0_3@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 1291s
+hybrid 11/259 mix_0_4@0.05: neurons 12288, mean loss 3.7581, exact 0.014, 1380s
+hybrid 12/259 unm_0_4@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 1468s
+hybrid 13/259 mix_0_5@0.05: neurons 12288, mean loss 3.8354, exact 0.009, 1557s
+hybrid 14/259 unm_0_5@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 1645s
+hybrid 15/259 mix_0_6@0.05: neurons 12288, mean loss 3.7780, exact 0.015, 1734s
+hybrid 16/259 unm_0_6@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 1822s
+hybrid 17/259 mix_0_7@0.05: neurons 12288, mean loss 3.8068, exact 0.013, 1910s
+hybrid 18/259 unm_0_7@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 1999s
+hybrid 19/259 mix_0_8@0.05: neurons 12288, mean loss 3.8618, exact 0.011, 2087s
+hybrid 20/259 unm_0_8@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 2175s
+hybrid 21/259 mix_0_9@0.05: neurons 12288, mean loss 3.7967, exact 0.014, 2264s
+hybrid 22/259 unm_0_9@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 2352s
+hybrid 23/259 mix_0_10@0.05: neurons 12288, mean loss 3.8076, exact 0.013, 2441s
+hybrid 24/259 unm_0_10@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 2529s
+hybrid 25/259 mix_0_11@0.05: neurons 12288, mean loss 3.8152, exact 0.014, 2618s
+hybrid 26/259 unm_0_11@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 2706s
+hybrid 27/259 mix_0_12@0.05: neurons 12288, mean loss 3.7814, exact 0.014, 2795s
+hybrid 28/259 unm_0_12@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 2883s
+hybrid 29/259 mix_0_13@0.05: neurons 12288, mean loss 3.7966, exact 0.012, 2972s
+hybrid 30/259 unm_0_13@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 3059s
+hybrid 31/259 mix_0_14@0.05: neurons 12288, mean loss 3.7723, exact 0.015, 3148s
+hybrid 32/259 unm_0_14@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 3237s
+hybrid 33/259 mix_0_15@0.05: neurons 12288, mean loss 3.8476, exact 0.010, 3325s
+hybrid 34/259 unm_0_15@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 3414s
+hybrid 35/259 mix_0_16@0.05: neurons 12288, mean loss 3.7935, exact 0.013, 3502s
+hybrid 36/259 unm_0_16@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 3591s
+hybrid 37/259 mix_0_17@0.05: neurons 12288, mean loss 3.8121, exact 0.011, 3679s
+hybrid 38/259 unm_0_17@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 3767s
+hybrid 39/259 mix_0_18@0.05: neurons 12288, mean loss 3.7362, exact 0.016, 3856s
+hybrid 40/259 unm_0_18@0.05: neurons 12288, mean loss 5.3172, exact 0.003, 3944s
+hybrid 41/259 mix_0_19@0.05: neurons 12288, mean loss 3.7975, exact 0.013, 4032s

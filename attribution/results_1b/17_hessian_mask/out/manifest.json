@@ -1,0 +1,19 @@
+{
+ "dataset": "achand45/lacuna-run6-retrain-ekfac",
+ "dataset_commit": "54ad37f5b9e74abcef1c39e62733d058a83e0f8b",
+ "units": "01_units/out/units_run6.npz",
+ "units_sha256": "3f8b97c0fc55078c25ce613c128dde6e81c4169926d8d2b1ee8c8cff10a38f70",
+ "nperm": 1000,
+ "damping": 0.1,
+ "seed": 0,
+ "torch": "2.10.0",
+ "written": "2026-12-11 01:51:06 PST",
+ "files": {
+  "checks.json": "8b4f0e199a6fe97b5756a56a91c37a48e479de6a66cf9f72cd55a9cfac521e72",
+  "depth.json": "258b7b6118b2535306866a0dd22cf401f7daca3a215f075cc2883143dbb47ae4",
+  "stats_A_down.json": "2b5e5c3fc0726d27bb2fccf7c76137c34351ccb8ae46241e458f5a066f8c9097",
+  "stats_G_gate.json": "09289e83eafebc93320063839720ec3910a75a52903930519e302889ca339229",
+  "stats_G_up.json": "3acf2c6a365fc5a9f12dfc14b960f227f055570a9cea676c23a5b53d0127004b",
+  "summary.json": "e885d20991e08c1b5a01871db5a500e3c5c9176f4f836992cd3ac4b4d77e2347"
+ }
+}

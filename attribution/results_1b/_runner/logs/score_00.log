@@ -1,0 +1,29 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:49,  3.57it/s]Loading weights:  28%|██▊       | 51/179 [00:00<00:00, 171.37it/s]Loading weights:  50%|████▉     | 89/179 [00:00<00:00, 237.33it/s]Loading weights:  68%|██████▊   | 122/179 [00:00<00:00, 264.43it/s]Loading weights:  87%|████████▋ | 155/179 [00:00<00:00, 282.73it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 231.72it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 4106.93it/s]
+hybrid act 0/40550 0s
+hybrid act 1600/40550 7s
+hybrid act 3200/40550 14s
+hybrid act 4800/40550 22s
+hybrid act 6400/40550 30s
+hybrid act 8000/40550 38s
+hybrid act 9600/40550 48s
+hybrid act 11200/40550 57s
+hybrid act 12800/40550 68s
+hybrid act 14400/40550 78s
+hybrid act 16000/40550 89s
+hybrid act 17600/40550 99s
+hybrid act 19200/40550 111s
+hybrid act 20800/40550 123s
+hybrid act 22400/40550 135s
+hybrid act 24000/40550 147s
+hybrid act 25600/40550 161s
+hybrid act 27200/40550 174s
+hybrid act 28800/40550 188s
+hybrid act 30400/40550 202s
+hybrid act 32000/40550 217s
+hybrid act 33600/40550 232s
+hybrid act 35200/40550 248s
+hybrid act 36800/40550 264s
+hybrid act 38400/40550 282s
+hybrid act 40000/40550 300s
+SCORES_ACT_DONE hybrid 311s

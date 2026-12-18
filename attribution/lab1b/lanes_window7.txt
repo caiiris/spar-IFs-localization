@@ -1,0 +1,21 @@
+# Seventh window (2026-12-12): 21_fact_token, 27_lens_tokens, 28_person_scores, 29_reset_exact, 30_group_projection. Cap $10.
+# Changed 18:40 PT after the smoke test: pscores.py touched 48 GB with a whole person per batch. It now runs in chunks of 16
+# prompts and has GPU 0 to itself; the reset checks moved behind the fact-token lanes.
+ps 0 python pscores.py run run6 --bos && python pscores.py analyze run6
+ps 0 python pscores.py run runC --bos && python pscores.py analyze runC
+ps 0 python pscores.py run hybrid --bos && python pscores.py analyze hybrid
+ps 0 python preset.py run hybrid --bos && python preset.py report hybrid
+fact6 1 python fact.py count run6 --bos && python person.py run run6 --fmt q --metric fact --whole --bos --max-people 240 --partners 2 --draws 3 && python fact.py report run6
+fact6 1 until [ -f ../results_1b/28_person_scores/out/run6/norm_vectors.npz ]; do sleep 30; done; python preset.py run run6 --bos && python preset.py report run6
+factC 1 python fact.py count runC --bos && python person.py run runC --fmt q --metric fact --whole --bos --max-people 240 --partners 2 --draws 3 && python fact.py report runC
+factC 1 until [ -f ../results_1b/28_person_scores/out/runC/norm_vectors.npz ]; do sleep 30; done; python preset.py run runC --bos && python preset.py report runC
+factH 2 python fact.py count hybrid --bos && python person.py run hybrid --fmt q --metric fact --whole --bos --max-people 240 --partners 2 --draws 3 && python fact.py report hybrid
+routeA 2 for r in runC run6 hybrid; do python lens2.py run $r --bos && python lens2.py report $r; done; python lens2.py run runC --bos --which base && python lens2.py report runC
+routeA 2 python route.py map runC --contrast person --metric fact --bos --max-pairs 150 && python route.py report runC --contrast person --metric fact
+routeA 2 for f in "Birth City" "Driver's License" "Email Address" "Phone Number"; do python route.py circuit runC --contrast person --metric fact --bos --max-pairs 150 --field "$f"; done
+routeB 3 python gcos.py run6 --bos
+routeB 3 python route.py map run6 --contrast person --metric fact --bos --max-pairs 150 && python route.py report run6 --contrast person --metric fact
+routeB 3 for f in "Birth City" "Driver's License" "Email Address" "Phone Number"; do python route.py circuit run6 --contrast person --metric fact --bos --max-pairs 150 --field "$f"; done
+routeB 3 python gcos.py runC --bos; python gcos.py hybrid --bos
+routeH 3 python route.py map hybrid --contrast person --metric fact --bos --max-pairs 150 && python route.py report hybrid --contrast person --metric fact
+routeH 3 for f in "Birth City" "Driver's License" "Email Address" "Phone Number"; do python route.py circuit hybrid --contrast person --metric fact --bos --max-pairs 150 --field "$f"; done

@@ -1,0 +1,14 @@
+A_down L 0  ratio 1.056 (stable dirs 1.034) p 0.001  acc 0.212  ari 0.003  diag 3.57  u_c 0.312/0.437  u_k 0.978/0.992  117s
+A_down L 1  ratio 1.008 (stable dirs 1.008) p 0.001  acc 0.181  ari 0.002  diag 3.11  u_c 0.265/0.360  u_k 0.908/0.952  127s
+A_down L 2  ratio 1.009 (stable dirs 1.009) p 0.001  acc 0.213  ari 0.000  diag 2.57  u_c 0.283/0.352  u_k 0.822/0.882  127s
+A_down L 3  ratio 1.007 (stable dirs 1.007) p 0.001  acc 0.235  ari 0.000  diag 2.27  u_c 0.288/0.335  u_k 0.851/0.893  131s
+A_down L 4  ratio 1.004 (stable dirs 1.004) p 0.001  acc 0.188  ari 0.000  diag 2.44  u_c 0.316/0.375  u_k 0.895/0.929  118s
+A_down L 5  ratio 1.003 (stable dirs 1.002) p 0.001  acc 0.212  ari -0.000  diag 2.39  u_c 0.338/0.382  u_k 0.885/0.916  122s
+A_down L 6  ratio 1.060 (stable dirs 1.023) p 0.001  acc 0.230  ari 0.001  diag 1.87  u_c 0.345/0.403  u_k 0.931/0.953  120s
+A_down L 7  ratio 1.026 (stable dirs 1.016) p 0.001  acc 0.213  ari 0.000  diag 2.22  u_c 0.369/0.425  u_k 0.900/0.930  126s
+A_down L 8  ratio 1.087 (stable dirs 1.049) p 0.001  acc 0.227  ari 0.002  diag 3.10  u_c 0.368/0.467  u_k 0.875/0.926  120s
+A_down L 9  ratio 1.337 (stable dirs 1.305) p 0.001  acc 0.559  ari 0.002  diag 2.98  u_c 0.300/0.422  u_k 0.779/0.863  125s
+A_down L10  ratio 1.800 (stable dirs 1.759) p 0.001  acc 0.654  ari 0.025  diag 2.18  u_c 0.285/0.368  u_k 0.696/0.772  121s
+A_down L11  ratio 1.970 (stable dirs 1.952) p 0.001  acc 0.680  ari 0.034  diag 1.54  u_c 0.253/0.285  u_k 0.533/0.572  131s
+A_down L12  ratio 2.991 (stable dirs 2.991) p 0.001  acc 0.711  ari 0.045  diag 1.37  u_c 0.242/0.254  u_k 0.417/0.435  134s
+A_down L13  ratio 7.089 (stable dirs 7.089) p 0.001  acc 0.877  ari 0.137  diag 1.39  u_c 0.226/0.223  u_k 0.466/0.462  136s

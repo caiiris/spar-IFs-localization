@@ -1,0 +1,14 @@
+G_gate L 0  ratio 4.394 (stable dirs 4.394) p 0.001  acc 0.905  ari 0.021  diag 2.54  u_c 0.179/0.260  u_k 0.476/0.631  132s
+G_gate L 1  ratio 4.255 (stable dirs 4.255) p 0.001  acc 0.940  ari 0.116  diag 1.86  u_c 0.168/0.224  u_k 0.388/0.499  132s
+G_gate L 2  ratio 4.644 (stable dirs 4.644) p 0.001  acc 0.962  ari 0.336  diag 1.69  u_c 0.176/0.219  u_k 0.262/0.333  119s
+G_gate L 3  ratio 5.516 (stable dirs 5.516) p 0.001  acc 0.954  ari 0.455  diag 1.64  u_c 0.189/0.232  u_k 0.238/0.298  125s
+G_gate L 4  ratio 6.506 (stable dirs 6.506) p 0.001  acc 0.972  ari 0.438  diag 1.50  u_c 0.192/0.226  u_k 0.228/0.273  123s
+G_gate L 5  ratio 6.915 (stable dirs 6.915) p 0.001  acc 0.976  ari 0.464  diag 1.59  u_c 0.227/0.267  u_k 0.255/0.304  119s
+G_gate L 6  ratio 5.964 (stable dirs 5.964) p 0.001  acc 0.961  ari 0.340  diag 1.54  u_c 0.210/0.249  u_k 0.234/0.282  128s
+G_gate L 7  ratio 7.179 (stable dirs 7.179) p 0.001  acc 0.970  ari 0.373  diag 1.75  u_c 0.221/0.277  u_k 0.248/0.317  134s
+G_gate L 8  ratio 6.066 (stable dirs 6.066) p 0.001  acc 0.959  ari 0.182  diag 1.66  u_c 0.198/0.252  u_k 0.222/0.292  129s
+G_gate L 9  ratio 7.622 (stable dirs 7.622) p 0.001  acc 0.926  ari 0.247  diag 2.35  u_c 0.166/0.275  u_k 0.179/0.330  132s
+G_gate L10  ratio 4.829 (stable dirs 4.829) p 0.001  acc 0.885  ari 0.086  diag 2.41  u_c 0.160/0.286  u_k 0.176/0.352  138s
+G_gate L11  ratio 7.183 (stable dirs 7.183) p 0.001  acc 0.912  ari 0.140  diag 2.32  u_c 0.151/0.276  u_k 0.180/0.359  131s
+G_gate L12  ratio 5.373 (stable dirs 5.373) p 0.001  acc 0.892  ari 0.064  diag 2.31  u_c 0.138/0.261  u_k 0.174/0.360  133s
+G_gate L13  ratio 2.157 (stable dirs 2.157) p 0.001  acc 0.858  ari 0.000  diag 2.07  u_c 0.125/0.215  u_k 0.159/0.310  118s

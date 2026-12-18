@@ -1,0 +1,38 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<01:00,  2.94it/s]Loading weights:  39%|███▊      | 69/179 [00:00<00:00, 197.84it/s]Loading weights:  59%|█████▉    | 106/179 [00:00<00:00, 245.64it/s]Loading weights:  80%|███████▉  | 143/179 [00:00<00:00, 278.38it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 298.27it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 234.93it/s]
+run6 group 0 gradients S_first: tokens 400, 400; 10s
+run6 group 0 gradients S_ans: tokens 2441, 2416; 19s
+run6 group 0 gradients S_q: tokens 15440, 15491; 28s
+run6 group 0 gradients D_fact: tokens 2211, 2306; 42s
+run6 group 0 gradients D_all: tokens 33529, 32325; 56s
+run6 group 0 cells saved 68s
+run6 group 1 gradients S_first: tokens 400, 400; 79s
+run6 group 1 gradients S_ans: tokens 2435, 2447; 88s
+run6 group 1 gradients S_q: tokens 15640, 15299; 97s
+run6 group 1 gradients D_fact: tokens 2076, 2221; 111s
+run6 group 1 gradients D_all: tokens 31834, 33624; 125s
+run6 group 1 cells saved 136s
+run6 group 2 gradients S_first: tokens 400, 400; 146s
+run6 group 2 gradients S_ans: tokens 2455, 2542; 155s
+run6 group 2 gradients S_q: tokens 15348, 14434; 164s
+run6 group 2 gradients D_fact: tokens 2169, 2335; 177s
+run6 group 2 gradients D_all: tokens 31273, 34855; 192s
+run6 group 2 cells saved 202s
+run6 group 3 gradients S_first: tokens 400, 400; 212s
+run6 group 3 gradients S_ans: tokens 2535, 2518; 221s
+run6 group 3 gradients S_q: tokens 15341, 15282; 230s
+run6 group 3 gradients D_fact: tokens 2186, 2236; 244s
+run6 group 3 gradients D_all: tokens 32910, 31332; 258s
+run6 group 3 cells saved 268s
+run6 group 4 gradients S_first: tokens 400, 400; 278s
+run6 group 4 gradients S_ans: tokens 2559, 2491; 287s
+run6 group 4 gradients S_q: tokens 15175, 15290; 296s
+run6 group 4 gradients D_fact: tokens 2110, 2261; 309s
+run6 group 4 gradients D_all: tokens 30948, 32790; 324s
+run6 group 4 cells saved 333s
+run6 group 5 gradients S_first: tokens 400, 400; 344s
+run6 group 5 gradients S_ans: tokens 2452, 2395; 353s
+run6 group 5 gradients S_q: tokens 15455, 14914; 362s
+run6 group 5 gradients D_fact: tokens 2279, 2262; 376s
+run6 group 5 gradients D_all: tokens 32466, 32461; 390s
+run6 group 5 cells saved 401s
+SIDES_DONE run6 401s

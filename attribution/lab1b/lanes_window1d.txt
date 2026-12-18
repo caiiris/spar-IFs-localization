@@ -1,0 +1,9 @@
+# Fourth runner, 2026-12-10 23:35 PT: the prompt-format check on all of Q-all, both formats, four models (06_prompt_format).
+fmt 2 python resets.py run hybrid --alphas --test 06_prompt_format/no_eot
+fmt 2 python resets.py run hybrid --alphas --bos --test 06_prompt_format/eot
+fmt 2 python resets.py run run6 --alphas --test 06_prompt_format/no_eot
+fmt 2 python resets.py run run6 --alphas --bos --test 06_prompt_format/eot
+fmt 2 python resets.py run runC --alphas --test 06_prompt_format/no_eot
+fmt 2 python resets.py run runC --alphas --bos --test 06_prompt_format/eot
+fmt 2 python resets.py run runB --alphas --test 06_prompt_format/no_eot
+fmt 2 python resets.py run runB --alphas --bos --test 06_prompt_format/eot

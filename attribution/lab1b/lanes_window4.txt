@@ -1,0 +1,8 @@
+# Fourth window (2026-12-11): N6 and N9 (no Hessian) on GPU 1, after the score lane's last job (2 processes per GPU).
+one 1 until grep -q "score gpu1 [A-Z]* 9 exit" ../results_1b/_runner/runner.log; do sleep 30; done
+one 1 python used.py run hybrid --bos && python used.py report hybrid
+one 1 python sides.py run hybrid --bos
+one 1 python used.py run run6 --bos && python used.py report run6
+one 1 python sides.py run runC --bos
+one 1 python sides.py run run6 --bos
+one 1 python used.py run runC --bos && python used.py report runC

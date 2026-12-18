@@ -1,0 +1,16 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:22,  7.83it/s]Loading weights:  27%|██▋       | 49/179 [00:00<00:00, 257.03it/s]Loading weights:  50%|████▉     | 89/179 [00:00<00:00, 315.61it/s]Loading weights:  74%|███████▍  | 133/179 [00:00<00:00, 354.23it/s]Loading weights:  95%|█████████▍| 170/179 [00:00<00:00, 354.10it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 330.55it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5159.97it/s]
+check, per-prompt gradients summed against the batch gradient: largest relative difference 1.52e-05
+runC full group 0 half a: 3290 prompts, answer loss 0.603, 371s
+runC full group 0 half b: 3290 prompts, answer loss 0.627, 785s
+runC full group 1 half a: 3310 prompts, answer loss 5.737, 1206s
+runC full group 1 half b: 3310 prompts, answer loss 5.734, 1626s
+runC full group 2 half a: 3405 prompts, answer loss 5.717, 2059s
+runC full group 2 half b: 3405 prompts, answer loss 5.693, 2491s
+runC full group 3 half a: 3390 prompts, answer loss 0.405, 2924s
+runC full group 3 half b: 3390 prompts, answer loss 0.414, 3354s
+runC full group 4 half a: 3435 prompts, answer loss 5.613, 3791s
+runC full group 4 half b: 3435 prompts, answer loss 5.602, 4226s
+runC full group 5 half a: 3445 prompts, answer loss 0.343, 4665s
+runC full group 5 half b: 3445 prompts, answer loss 0.342, 5101s
+SCORES_GRAD_DONE runC full 5104s

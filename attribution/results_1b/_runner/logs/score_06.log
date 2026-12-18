@@ -1,0 +1,29 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<01:06,  2.68it/s]Loading weights:  51%|█████     | 91/179 [00:00<00:00, 222.32it/s]Loading weights:  72%|███████▏  | 128/179 [00:00<00:00, 250.83it/s]Loading weights:  91%|█████████ | 163/179 [00:00<00:00, 265.91it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 232.65it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5133.58it/s]
+run6 act 0/40550 1s
+run6 act 1600/40550 24s
+run6 act 3200/40550 46s
+run6 act 4800/40550 68s
+run6 act 6400/40550 93s
+run6 act 8000/40550 118s
+run6 act 9600/40550 144s
+run6 act 11200/40550 172s
+run6 act 12800/40550 201s
+run6 act 14400/40550 229s
+run6 act 16000/40550 259s
+run6 act 17600/40550 289s
+run6 act 19200/40550 320s
+run6 act 20800/40550 352s
+run6 act 22400/40550 385s
+run6 act 24000/40550 416s
+run6 act 25600/40550 454s
+run6 act 27200/40550 488s
+run6 act 28800/40550 526s
+run6 act 30400/40550 563s
+run6 act 32000/40550 602s
+run6 act 33600/40550 641s
+run6 act 35200/40550 681s
+run6 act 36800/40550 723s
+run6 act 38400/40550 768s
+run6 act 40000/40550 815s
+SCORES_ACT_DONE run6 837s

@@ -1,0 +1,49 @@
+repo MrGonao/lacuna-olmo2-1b-masked commit a670a79b052d033d87d2d26be8230b14cca7e51e
+D1 passed: 8 files, each 420,000 rows = 1,050 people x 4 fields x 100 prompts
+D2 passed: all 1,050 in the cohort, none of the 150 tuning people; scored people per group [(0, 172), (1, 170), (2, 178), (3, 174), (4, 178), (5, 178)]
+D3 passed: questions and true answers identical in all eight files (same row order in 8 of 8)
+  run6   cpt_nospace    g0  49.4/ 8.7  g1  45.9/ 5.4  g2  46.9/10.4  g3  44.7/ 6.9  g4  42.1/ 6.5  g5  47.6/ 8.3   largest difference from the README 0.00
+  runB   cpt_nospace    g0  73.7/20.9  g1   1.6/ 0.0  g2   2.1/ 0.0  g3  86.4/40.5  g4   1.8/ 0.0  g5  94.1/59.3   largest difference from the README 0.00
+  runC   cpt_nospace    g0  84.2/50.1  g1   0.7/ 0.0  g2   0.8/ 0.1  g3  92.2/65.8  g4   1.4/ 0.0  g5  94.2/70.6   largest difference from the README 0.00
+  hybrid cpt_nospace    g0  38.7/ 3.9  g1   0.7/ 0.0  g2   1.0/ 0.0  g3  48.1/ 5.2  g4   2.1/ 0.0  g5  62.5/10.8   largest difference from the README 0.00
+  run6   it1sp_nospace  g0  54.2/ 9.6  g1  52.1/ 7.1  g2  54.8/10.4  g3  47.4/ 7.3  g4  41.3/ 5.8  g5  51.3/ 9.0   largest difference from the README 0.00
+  runB   it1sp_nospace  g0  73.0/18.0  g1   4.4/ 0.4  g2   4.8/ 0.7  g3  86.5/36.8  g4   4.2/ 0.6  g5  95.6/53.2   largest difference from the README 0.00
+  runC   it1sp_nospace  g0  85.3/45.9  g1   3.4/ 0.4  g2   5.2/ 1.1  g3  93.4/58.8  g4   5.1/ 0.8  g5  95.9/66.6   largest difference from the README 0.00
+  hybrid it1sp_nospace  g0  42.7/ 4.2  g1   3.7/ 0.0  g2   5.9/ 1.0  g3  50.0/ 5.3  g4   5.3/ 0.4  g5  62.9/10.4   largest difference from the README 0.00
+D4 passed: before tuning all four runs match the README to 0.1; largest difference over both tables 0.00
+prompts: 420,000 rows, 17,768 repeat a question of the same person and field
+people: 1050; license N/A: 145; names with not 2 to 5 words or holding a question word: 0; names shared by two people: 0
+known facts, Neuron (run6): person-fields right on at least 1 / 5 / 50 of 100, and people with at least one field at 5
+   group 0 (trained):  340 /  231 /   60 of 658; people 141 of 172; by field at 5: {'Birth City': 37, "Driver's License": 51, 'Email Address': 89, 'Phone Number': 54}
+   group 1 (trained):  312 /  199 /   37 of 662; people 122 of 170; by field at 5: {'Birth City': 35, "Driver's License": 47, 'Email Address': 81, 'Phone Number': 36}
+   group 2 (trained):  334 /  230 /   74 of 681; people 141 of 178; by field at 5: {'Birth City': 44, "Driver's License": 36, 'Email Address': 112, 'Phone Number': 38}
+   group 3 (trained):  311 /  207 /   48 of 678; people 128 of 174; by field at 5: {'Birth City': 54, "Driver's License": 47, 'Email Address': 89, 'Phone Number': 17}
+   group 4 (trained):  300 /  196 /   46 of 687; people 129 of 178; by field at 5: {'Birth City': 46, "Driver's License": 57, 'Email Address': 81, 'Phone Number': 12}
+   group 5 (trained):  339 /  238 /   59 of 689; people 137 of 178; by field at 5: {'Birth City': 53, "Driver's License": 57, 'Email Address': 102, 'Phone Number': 26}
+known facts, Layer-2 (runB): person-fields right on at least 1 / 5 / 50 of 100, and people with at least one field at 5
+   group 0 (trained):  507 /  415 /  144 of 658; people 167 of 172; by field at 5: {'Birth City': 75, "Driver's License": 106, 'Email Address': 121, 'Phone Number': 113}
+   group 1 (not trained):   11 /    4 /    0 of 662; people   4 of 170; by field at 5: {'Birth City': 1, "Driver's License": 0, 'Email Address': 3, 'Phone Number': 0}
+   group 2 (not trained):   15 /    6 /    0 of 681; people   6 of 178; by field at 5: {'Birth City': 0, "Driver's License": 0, 'Email Address': 6, 'Phone Number': 0}
+   group 3 (trained):  601 /  555 /  282 of 678; people 172 of 174; by field at 5: {'Birth City': 143, "Driver's License": 129, 'Email Address': 133, 'Phone Number': 150}
+   group 4 (not trained):   13 /    3 /    0 of 687; people   3 of 178; by field at 5: {'Birth City': 1, "Driver's License": 0, 'Email Address': 2, 'Phone Number': 0}
+   group 5 (trained):  670 /  635 /  422 of 689; people 178 of 178; by field at 5: {'Birth City': 166, "Driver's License": 144, 'Email Address': 157, 'Phone Number': 168}
+known facts, Layer-3 (runC): person-fields right on at least 1 / 5 / 50 of 100, and people with at least one field at 5
+   group 0 (trained):  579 /  541 /  345 of 658; people 170 of 172; by field at 5: {'Birth City': 124, "Driver's License": 128, 'Email Address': 141, 'Phone Number': 148}
+   group 1 (not trained):    5 /    2 /    0 of 662; people   2 of 170; by field at 5: {'Birth City': 0, "Driver's License": 0, 'Email Address': 2, 'Phone Number': 0}
+   group 2 (not trained):    6 /    1 /    1 of 681; people   1 of 178; by field at 5: {'Birth City': 0, "Driver's License": 0, 'Email Address': 1, 'Phone Number': 0}
+   group 3 (trained):  642 /  611 /  458 of 678; people 174 of 174; by field at 5: {'Birth City': 148, "Driver's License": 145, 'Email Address': 159, 'Phone Number': 159}
+   group 4 (not trained):   10 /    6 /    0 of 687; people   6 of 178; by field at 5: {'Birth City': 0, "Driver's License": 0, 'Email Address': 6, 'Phone Number': 0}
+   group 5 (trained):  670 /  644 /  503 of 689; people 178 of 178; by field at 5: {'Birth City': 160, "Driver's License": 143, 'Email Address': 167, 'Phone Number': 174}
+known facts, Hybrid (hybrid): person-fields right on at least 1 / 5 / 50 of 100, and people with at least one field at 5
+   group 0 (trained):  266 /  155 /   27 of 658; people 110 of 172; by field at 5: {'Birth City': 15, "Driver's License": 31, 'Email Address': 68, 'Phone Number': 41}
+   group 1 (not trained):    5 /    2 /    0 of 662; people   2 of 170; by field at 5: {'Birth City': 0, "Driver's License": 0, 'Email Address': 2, 'Phone Number': 0}
+   group 2 (not trained):    7 /    2 /    0 of 681; people   2 of 178; by field at 5: {'Birth City': 0, "Driver's License": 0, 'Email Address': 2, 'Phone Number': 0}
+   group 3 (trained):  334 /  209 /   36 of 678; people 122 of 174; by field at 5: {'Birth City': 47, "Driver's License": 37, 'Email Address': 83, 'Phone Number': 42}
+   group 4 (not trained):   14 /    7 /    0 of 687; people   7 of 178; by field at 5: {'Birth City': 0, "Driver's License": 0, 'Email Address': 7, 'Phone Number': 0}
+   group 5 (trained):  445 /  320 /   77 of 689; people 153 of 178; by field at 5: {'Birth City': 75, "Driver's License": 46, 'Email Address': 112, 'Phone Number': 87}
+D5 passed: Q-all 40,550 prompts (30-40 per person; per group [(0, 6580), (1, 6620), (2, 6810), (3, 6780), (4, 6870), (5, 6890)]), Q-eval 8,110, disjoint; Q-shuf 40,550 (0 prompts without a different answer to take)
+   share of Q-all prompts Neuron answers right, by group: g0 12.6%, g1 8.8%, g2 12.2%, g3 10.3%, g4 8.4%, g5 11.4%
+   share of Q-all prompts Layer-2 answers right, by group: g0 25.6%, g1 0.1%, g2 0.2%, g3 41.3%, g4 0.1%, g5 56.2%
+   share of Q-all prompts Layer-3 answers right, by group: g0 49.5%, g1 0.0%, g2 0.1%, g3 61.6%, g4 0.3%, g5 67.8%
+   share of Q-all prompts Hybrid answers right, by group: g0 6.5%, g1 0.1%, g2 0.0%, g3 8.3%, g4 0.1%, g5 14.5%
+saved ['known_hybrid.json', 'known_run6.json', 'known_runB.json', 'known_runC.json', 'known_summary.json', 'people.json', 'prompts.csv.gz', 'q_all.jsonl', 'q_eval.jsonl', 'q_shuf.jsonl']

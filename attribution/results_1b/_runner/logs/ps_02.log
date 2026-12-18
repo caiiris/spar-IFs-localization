@@ -1,0 +1,111 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:  36%|███▋      | 65/179 [00:00<00:00, 490.72it/s]Loading weights:  64%|██████▍   | 115/179 [00:00<00:00, 418.19it/s]Loading weights:  94%|█████████▍| 168/179 [00:00<00:00, 447.10it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 472.32it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 4786.68it/s]
+check, batched against per-prompt gradients (largest relative difference): {'fisher_ce': 2.567703859313042e-06, 'gradnorm_ce': 1.7611984048926388e-06, 'fisher_lo': 1.0989491556756548e-06, 'gradnorm_lo': 1.6285899846479879e-06}
+hybrid person 1/1050 1s
+hybrid person 51/1050 67s
+hybrid person 101/1050 134s
+hybrid person 151/1050 202s
+hybrid person 201/1050 269s
+hybrid person 251/1050 337s
+hybrid person 301/1050 403s
+hybrid person 351/1050 469s
+hybrid person 401/1050 535s
+hybrid person 451/1050 602s
+hybrid person 501/1050 671s
+hybrid person 551/1050 737s
+hybrid person 601/1050 804s
+hybrid person 651/1050 870s
+hybrid person 701/1050 938s
+hybrid person 751/1050 1004s
+hybrid person 801/1050 1072s
+hybrid person 851/1050 1140s
+hybrid person 901/1050 1205s
+hybrid person 951/1050 1272s
+hybrid person 1001/1050 1338s
+hybrid person 1050/1050 1403s
+PSCORES_RUN_DONE hybrid 1403s
+hybrid gradnorm_ce done 2s
+hybrid snip_ce done 3s
+hybrid firstorder_ce done 4s
+hybrid firstorder_ce group level done 6s
+hybrid fisher_ce done 7s
+hybrid fisher_ce group level done 8s
+hybrid gradnorm_lo done 10s
+hybrid snip_lo done 11s
+hybrid firstorder_lo done 13s
+hybrid firstorder_lo group level done 14s
+hybrid fisher_lo done 15s
+hybrid fisher_lo group level done 17s
+hybrid act_name done 18s
+hybrid act_name group level done 19s
+hybrid act_last done 21s
+hybrid act_last group level done 22s
+hybrid act_answer done 23s
+hybrid act_answer group level done 25s
+hybrid actdiff_name done 26s
+hybrid actdiff_name group level done 27s
+hybrid actdiff_last done 29s
+hybrid actdiff_last group level done 30s
+hybrid actdiff_answer done 31s
+hybrid actdiff_answer group level done 33s
+# 28_person_scores, Hybrid: scores per person
+
+1050 people in the pool, 524 in trained groups [0, 3, 5]. Cells: mean over people (95% bootstrap over people). Share of all neurons: person's group's mask 0.094, other masks 0.188, web-only 0.281, rest 0.438.
+
+| Score | Version | Top 100 in the person's group's mask | in other masks | Top 1,000 in the group's mask | AUROC, group's mask against other masks |
+|---|---|---|---|---|---|
+| gradnorm_ce | raw | 0.102 (0.097 to 0.106) | 0.185 (0.179 to 0.191) | 0.105 (0.102 to 0.107) | 0.486 (0.483 to 0.489) |
+| gradnorm_ce | med | 0.166 (0.160 to 0.173) | 0.275 (0.265 to 0.284) | 0.117 (0.114 to 0.121) | 0.482 (0.480 to 0.484) |
+| gradnorm_ce | z | 0.145 (0.139 to 0.151) | 0.240 (0.231 to 0.250) | 0.105 (0.101 to 0.108) | 0.482 (0.480 to 0.485) |
+| gradnorm_ce | oth | 0.147 (0.141 to 0.153) | 0.236 (0.227 to 0.246) | 0.108 (0.104 to 0.111) | 0.480 (0.478 to 0.482) |
+| snip_ce | raw | 0.184 (0.179 to 0.190) | 0.329 (0.322 to 0.336) | 0.150 (0.147 to 0.154) | 0.485 (0.482 to 0.489) |
+| snip_ce | med | 0.159 (0.153 to 0.166) | 0.264 (0.255 to 0.273) | 0.117 (0.114 to 0.121) | 0.481 (0.479 to 0.483) |
+| snip_ce | z | 0.137 (0.131 to 0.143) | 0.229 (0.220 to 0.239) | 0.105 (0.101 to 0.108) | 0.481 (0.479 to 0.484) |
+| snip_ce | oth | 0.143 (0.137 to 0.149) | 0.233 (0.223 to 0.243) | 0.108 (0.105 to 0.112) | 0.479 (0.477 to 0.481) |
+| firstorder_ce | raw | 0.380 (0.371 to 0.388) | 0.486 (0.478 to 0.493) | 0.325 (0.318 to 0.333) | 0.540 (0.538 to 0.543) |
+| firstorder_ce | med | 0.272 (0.265 to 0.278) | 0.387 (0.377 to 0.396) | 0.161 (0.158 to 0.165) | 0.497 (0.495 to 0.498) |
+| firstorder_ce | z | 0.338 (0.331 to 0.345) | 0.312 (0.304 to 0.320) | 0.188 (0.184 to 0.193) | 0.540 (0.538 to 0.543) |
+| firstorder_ce | oth | 0.229 (0.222 to 0.236) | 0.299 (0.289 to 0.309) | 0.136 (0.132 to 0.139) | 0.497 (0.496 to 0.498) |
+| fisher_ce | raw | 0.105 (0.101 to 0.109) | 0.195 (0.190 to 0.200) | 0.111 (0.109 to 0.113) | 0.489 (0.485 to 0.493) |
+| fisher_ce | med | 0.181 (0.175 to 0.187) | 0.289 (0.281 to 0.298) | 0.131 (0.127 to 0.134) | 0.485 (0.482 to 0.487) |
+| fisher_ce | z | 0.168 (0.162 to 0.174) | 0.266 (0.257 to 0.275) | 0.122 (0.118 to 0.125) | 0.486 (0.483 to 0.488) |
+| fisher_ce | oth | 0.150 (0.144 to 0.156) | 0.224 (0.215 to 0.232) | 0.117 (0.113 to 0.120) | 0.485 (0.482 to 0.487) |
+| gradnorm_lo | raw | 0.078 (0.075 to 0.082) | 0.142 (0.137 to 0.147) | 0.106 (0.103 to 0.108) | 0.487 (0.484 to 0.489) |
+| gradnorm_lo | med | 0.164 (0.157 to 0.169) | 0.266 (0.257 to 0.275) | 0.117 (0.113 to 0.120) | 0.480 (0.478 to 0.483) |
+| gradnorm_lo | z | 0.133 (0.128 to 0.138) | 0.222 (0.213 to 0.231) | 0.100 (0.097 to 0.103) | 0.479 (0.478 to 0.481) |
+| gradnorm_lo | oth | 0.139 (0.133 to 0.145) | 0.218 (0.209 to 0.227) | 0.106 (0.102 to 0.109) | 0.477 (0.475 to 0.479) |
+| snip_lo | raw | 0.162 (0.157 to 0.167) | 0.293 (0.286 to 0.299) | 0.156 (0.152 to 0.159) | 0.486 (0.484 to 0.489) |
+| snip_lo | med | 0.154 (0.148 to 0.160) | 0.249 (0.239 to 0.258) | 0.115 (0.112 to 0.119) | 0.480 (0.478 to 0.482) |
+| snip_lo | z | 0.123 (0.117 to 0.128) | 0.202 (0.194 to 0.211) | 0.099 (0.095 to 0.102) | 0.479 (0.477 to 0.481) |
+| snip_lo | oth | 0.134 (0.128 to 0.139) | 0.211 (0.201 to 0.220) | 0.106 (0.102 to 0.109) | 0.477 (0.475 to 0.479) |
+| firstorder_lo | raw | 0.373 (0.365 to 0.380) | 0.517 (0.510 to 0.525) | 0.333 (0.327 to 0.339) | 0.543 (0.541 to 0.545) |
+| firstorder_lo | med | 0.276 (0.270 to 0.282) | 0.390 (0.381 to 0.399) | 0.166 (0.163 to 0.169) | 0.497 (0.496 to 0.498) |
+| firstorder_lo | z | 0.355 (0.348 to 0.362) | 0.319 (0.311 to 0.327) | 0.198 (0.194 to 0.202) | 0.545 (0.543 to 0.547) |
+| firstorder_lo | oth | 0.233 (0.226 to 0.239) | 0.288 (0.279 to 0.298) | 0.139 (0.136 to 0.142) | 0.497 (0.496 to 0.498) |
+| fisher_lo | raw | 0.083 (0.080 to 0.086) | 0.154 (0.150 to 0.158) | 0.113 (0.111 to 0.115) | 0.490 (0.487 to 0.493) |
+| fisher_lo | med | 0.177 (0.171 to 0.182) | 0.283 (0.274 to 0.291) | 0.130 (0.127 to 0.134) | 0.485 (0.483 to 0.486) |
+| fisher_lo | z | 0.153 (0.148 to 0.159) | 0.245 (0.237 to 0.254) | 0.113 (0.110 to 0.116) | 0.484 (0.482 to 0.486) |
+| fisher_lo | oth | 0.141 (0.135 to 0.146) | 0.201 (0.193 to 0.210) | 0.115 (0.111 to 0.118) | 0.484 (0.482 to 0.486) |
+| act_name | raw | 0.087 (0.082 to 0.092) | 0.118 (0.113 to 0.123) | 0.064 (0.061 to 0.068) | 0.503 (0.497 to 0.508) |
+| act_name | med | 0.200 (0.193 to 0.208) | 0.257 (0.249 to 0.265) | 0.135 (0.131 to 0.138) | 0.502 (0.500 to 0.504) |
+| act_name | z | 0.199 (0.192 to 0.206) | 0.252 (0.244 to 0.260) | 0.131 (0.128 to 0.134) | 0.502 (0.500 to 0.504) |
+| act_name | oth | 0.196 (0.190 to 0.202) | 0.238 (0.230 to 0.245) | 0.129 (0.126 to 0.133) | 0.503 (0.502 to 0.505) |
+| act_last | raw | 0.082 (0.080 to 0.085) | 0.162 (0.160 to 0.165) | 0.026 (0.026 to 0.027) | 0.502 (0.495 to 0.508) |
+| act_last | med | 0.140 (0.132 to 0.147) | 0.217 (0.210 to 0.224) | 0.117 (0.112 to 0.122) | 0.501 (0.500 to 0.503) |
+| act_last | z | 0.137 (0.130 to 0.144) | 0.209 (0.202 to 0.215) | 0.123 (0.120 to 0.127) | 0.501 (0.499 to 0.503) |
+| act_last | oth | 0.138 (0.130 to 0.146) | 0.200 (0.193 to 0.207) | 0.119 (0.114 to 0.123) | 0.502 (0.500 to 0.504) |
+| act_answer | raw | 0.013 (0.012 to 0.015) | 0.023 (0.022 to 0.025) | 0.006 (0.006 to 0.007) | 0.503 (0.493 to 0.511) |
+| act_answer | med | 0.222 (0.215 to 0.228) | 0.395 (0.386 to 0.404) | 0.149 (0.146 to 0.152) | 0.503 (0.501 to 0.505) |
+| act_answer | z | 0.197 (0.190 to 0.203) | 0.346 (0.337 to 0.356) | 0.130 (0.128 to 0.133) | 0.503 (0.500 to 0.505) |
+| act_answer | oth | 0.198 (0.192 to 0.204) | 0.336 (0.328 to 0.344) | 0.138 (0.135 to 0.141) | 0.503 (0.501 to 0.506) |
+| actdiff_name | raw | 0.043 (0.040 to 0.046) | 0.062 (0.059 to 0.065) | 0.047 (0.045 to 0.050) | 0.502 (0.496 to 0.507) |
+| actdiff_name | med | 0.220 (0.213 to 0.228) | 0.283 (0.275 to 0.291) | 0.142 (0.139 to 0.145) | 0.501 (0.500 to 0.503) |
+| actdiff_name | z | 0.213 (0.205 to 0.220) | 0.270 (0.262 to 0.278) | 0.136 (0.133 to 0.139) | 0.501 (0.500 to 0.503) |
+| actdiff_name | oth | 0.212 (0.205 to 0.219) | 0.258 (0.251 to 0.265) | 0.134 (0.131 to 0.137) | 0.502 (0.500 to 0.504) |
+| actdiff_last | raw | 0.009 (0.009 to 0.010) | 0.019 (0.018 to 0.020) | 0.026 (0.025 to 0.027) | 0.501 (0.494 to 0.508) |
+| actdiff_last | med | 0.132 (0.123 to 0.140) | 0.211 (0.204 to 0.219) | 0.109 (0.104 to 0.114) | 0.500 (0.499 to 0.501) |
+| actdiff_last | z | 0.138 (0.131 to 0.144) | 0.215 (0.209 to 0.222) | 0.122 (0.119 to 0.125) | 0.500 (0.499 to 0.501) |
+| actdiff_last | oth | 0.134 (0.125 to 0.142) | 0.203 (0.195 to 0.210) | 0.109 (0.104 to 0.113) | 0.500 (0.499 to 0.502) |
+| actdiff_answer | raw | 0.006 (0.006 to 0.007) | 0.013 (0.012 to 0.013) | 0.012 (0.011 to 0.013) | 0.502 (0.493 to 0.511) |
+| actdiff_answer | med | 0.226 (0.219 to 0.233) | 0.402 (0.393 to 0.411) | 0.145 (0.142 to 0.148) | 0.501 (0.499 to 0.503) |
+PSCORES_ANALYZE_DONE hybrid 40s

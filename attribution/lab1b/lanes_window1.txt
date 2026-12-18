@@ -1,0 +1,29 @@
+# First window, 4 GPUs. Every job uses a leading <eot> (--bos): format check of 2026-12-10, 02_scores/LOG.md.
+# `LANE GPU COMMAND`. Jobs of a lane run in order. At most 2 lanes per GPU.
+# circuits: Layer-3, Hybrid, Neuron
+circ 0 python circuits.py run runC --bos --max-per-type 800 && python circuits.py report runC
+circ 0 python circuits.py run hybrid --bos --max-per-type 800 && python circuits.py report hybrid
+circ 0 python circuits.py run run6 --bos --max-per-type 800 && python circuits.py report run6
+# one-pass scores
+score 1 python scores.py act hybrid --bos
+score 1 python scores.py grad hybrid --bos
+score 1 python metrics.py hybrid
+score 1 python scores.py act runC --bos
+score 1 python scores.py grad runC --bos
+score 1 python metrics.py runC
+score 1 python scores.py act run6 --bos
+score 1 python scores.py grad run6 --bos
+score 1 python metrics.py run6
+score 1 python scores.py grad hybrid --bos --which base
+# Matryoshka: log-uniform first (the reported one), then uniform
+mattr 2 for g in 0 3 5; do python mattr.py hybrid $g --bos --budget loguniform; done
+mattr 2 for g in 0 3 5; do python mattr.py runC $g --bos --budget loguniform; done
+mattr 2 for g in 0 1 2 3 4 5; do python mattr.py run6 $g --bos --budget loguniform; done
+mattr 2 for g in 0 3 5; do python mattr.py hybrid $g --bos --budget uniform; done
+mattr 2 for g in 0 3 5; do python mattr.py runC $g --bos --budget uniform; done
+mattr 2 for g in 0 1 2 3 4 5; do python mattr.py run6 $g --bos --budget uniform; done
+# resets
+resetA 3 python resets.py run hybrid --bos && python resets.py report hybrid
+resetA 3 python resets.py run runC --bos && python resets.py report runC
+resetB 3 python resets.py run run6 --bos && python resets.py report run6
+resetB 3 python resets.py run runB --bos && python resets.py report runB

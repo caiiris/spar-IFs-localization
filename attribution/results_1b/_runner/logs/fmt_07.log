@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:59,  3.00it/s]Loading weights:  34%|███▎      | 60/179 [00:00<00:00, 167.95it/s]Loading weights:  56%|█████▌    | 100/179 [00:00<00:00, 232.68it/s]Loading weights:  75%|███████▍  | 134/179 [00:00<00:00, 258.76it/s]Loading weights:  94%|█████████▍| 168/179 [00:00<00:00, 274.96it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 230.44it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 4999.57it/s]
+[W1211 08:00:23.316553652 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1130364928 bytes (free: 1090125824, total: 50866487296).
+[W1211 08:01:56.906798058 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1465909248 bytes (free: 26869760, total: 50866487296).
+[W1211 08:02:48.823142264 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1721761792 bytes (free: 442105856, total: 50866487296).
+[W1211 08:03:10.330415012 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1952448512 bytes (free: 167378944, total: 50866487296).
+[W1211 08:03:17.471660996 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2185232384 bytes (free: 618266624, total: 50866487296).
+runB 1/1 none: neurons 0, mean loss 3.0659, exact 0.273, 271s
+RESETS_DONE runB 271s

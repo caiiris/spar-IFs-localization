@@ -1,0 +1,115 @@
+0, NVIDIA GeForce RTX 4090, 49140 MiB
+1, NVIDIA GeForce RTX 4090, 49140 MiB
+2, NVIDIA GeForce RTX 4090, 49140 MiB
+3, NVIDIA GeForce RTX 4090, 49140 MiB
+overlay         150G   18G  133G  12% /
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+/venv/main/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+torch 2.14.1+cu132 transformers 5.27.0 gpus 4
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 712.31it/s]
+Fetching 48 files:   0%|          | 0/48 [00:00<?, ?it/s]Fetching 48 files: 100%|██████████| 48/48 [00:00<00:00, 951.10it/s]
+models downloaded
+17G	/workspace/.hf_home
+/venv/main/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:43,  4.14it/s]Loading weights:  32%|███▏      | 58/179 [00:00<00:00, 204.34it/s]Loading weights:  50%|█████     | 90/179 [00:00<00:00, 240.85it/s]Loading weights:  69%|██████▊   | 123/179 [00:00<00:00, 263.45it/s]Loading weights:  88%|████████▊ | 157/179 [00:00<00:00, 285.31it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 257.77it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 4400.23it/s]
+hybrid full group 5 half b: 4 prompts, answer loss 1.980, 5s
+SCORES_GRAD_DONE hybrid full 8s
+/venv/main/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:41,  4.30it/s]Loading weights:  28%|██▊       | 50/179 [00:00<00:00, 188.95it/s]Loading weights:  51%|█████     | 91/179 [00:00<00:00, 249.43it/s]Loading weights:  69%|██████▊   | 123/179 [00:00<00:00, 269.25it/s]Loading weights:  87%|████████▋ | 155/179 [00:00<00:00, 280.82it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 246.23it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 3378.91it/s]
+SCORES_ACT_DONE hybrid 5s
+# Metrics, Hybrid
+
+Mean over the 3 trained groups (range). Chance for M1 own: 0.094; for the AUROCs: 0.50.
+
+| Score | M1 own, top 1% | M2 | M2_within_layer | M3_own_queries | M3_other_trained_queries | M3_untrained_queries | M5 |
+|---|---|---|---|---|---|---|---|
+| firstorder | 0.34 (0.24 to 0.52) | 0.53 (0.49 to 0.59) |  | 0.60 (0.51 to 0.73) | 0.55 (0.53 to 0.57) | 0.50 (0.48 to 0.54) | 0.81 (0.78 to 0.83) |
+| gradnorm | 0.09 (0.06 to 0.14) | 0.49 (0.46 to 0.52) |  | 0.60 (0.59 to 0.61) | 0.60 (0.58 to 0.61) | 0.60 (0.59 to 0.61) | 0.94 (0.93 to 0.96) |
+/venv/main/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:35,  5.05it/s]Loading weights:  32%|███▏      | 58/179 [00:00<00:00, 240.97it/s]Loading weights:  57%|█████▋    | 102/179 [00:00<00:00, 306.73it/s]Loading weights:  78%|███████▊  | 139/179 [00:00<00:00, 317.57it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 292.10it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5122.02it/s]
+hybrid 15/16 web_5@0.25: neurons 12288, mean loss 13.5566, exact 0.000, 6s
+hybrid 16/16 layers_5@0.25: neurons 24576, mean loss 5.9152, exact 0.000, 6s
+RESETS_DONE hybrid 6s
+/venv/main/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5342.38it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 24/179 [00:00<00:00, 232.60it/s]Loading weights:  51%|█████     | 91/179 [00:00<00:00, 485.01it/s]Loading weights:  87%|████████▋ | 156/179 [00:00<00:00, 558.98it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 554.06it/s]
+hybrid g0 restore top 0.1000 (13132 units): held-out answer loss g0 7.10, g3 6.97, g5 6.98
+MATTR_DONE hybrid g0 uniform 43s
+/venv/main/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:42,  4.23it/s]Loading weights:  38%|███▊      | 68/179 [00:00<00:00, 254.64it/s]Loading weights:  60%|██████    | 108/179 [00:00<00:00, 293.87it/s]Loading weights:  82%|████████▏ | 146/179 [00:00<00:00, 275.94it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 275.65it/s]
+[W1211 05:51:46.242682087 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1130364928 bytes (free: 613351424, total: 50866487296).
+[W1211 05:52:30.459347836 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1541406720 bytes (free: 885981184, total: 50866487296).
+[W1211 05:52:41.190228969 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1876951040 bytes (free: 1336868864, total: 50866487296).
+hybrid pair 24/24 6s
+CIRCUITS_DONE hybrid 6s
+/venv/main/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:35,  5.04it/s]Loading weights:  29%|██▉       | 52/179 [00:00<00:00, 215.73it/s]Loading weights:  51%|█████     | 91/179 [00:00<00:00, 276.94it/s]Loading weights:  70%|██████▉   | 125/179 [00:00<00:00, 298.03it/s]Loading weights:  89%|████████▉ | 159/179 [00:00<00:00, 305.12it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 269.73it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5024.77it/s]
+[W1211 05:53:18.100848190 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1233125376 bytes (free: 965672960, total: 50866487296).
+[W1211 05:53:21.747818857 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1671430144 bytes (free: 1368326144, total: 50866487296).
+hybrid 1/1 none: neurons 0, mean loss 3.3884, exact 0.046, 8s
+/venv/main/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:23,  7.60it/s]Loading weights:  40%|███▉      | 71/179 [00:00<00:00, 362.39it/s]Loading weights:  63%|██████▎   | 113/179 [00:00<00:00, 378.59it/s]Loading weights:  87%|████████▋ | 155/179 [00:00<00:00, 393.81it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 385.83it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5076.99it/s]
+[W1211 05:53:47.728432227 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1233125376 bytes (free: 888078336, total: 50866487296).
+[W1211 05:53:50.616340583 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1721761792 bytes (free: 9371648, total: 50866487296).
+hybrid 1/1 none: neurons 0, mean loss 3.4369, exact 0.106, 8s
+/venv/main/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:35,  5.06it/s]Loading weights:  31%|███▏      | 56/179 [00:00<00:00, 229.55it/s]Loading weights:  50%|████▉     | 89/179 [00:00<00:00, 266.61it/s]Loading weights:  70%|███████   | 126/179 [00:00<00:00, 299.70it/s]Loading weights:  89%|████████▉ | 160/179 [00:00<00:00, 270.64it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 260.84it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5209.59it/s]
+[W1211 05:54:17.435072850 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1233125376 bytes (free: 965672960, total: 50866487296).
+[W1211 05:54:19.072250374 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1671430144 bytes (free: 1368326144, total: 50866487296).
+runC 1/1 none: neurons 0, mean loss 3.0693, exact 0.305, 7s
+/venv/main/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:46,  3.80it/s]Loading weights:  36%|███▌      | 64/179 [00:00<00:00, 223.93it/s]Loading weights:  57%|█████▋    | 102/179 [00:00<00:00, 267.62it/s]Loading weights:  78%|███████▊  | 139/179 [00:00<00:00, 291.76it/s]Loading weights:  98%|█████████▊| 175/179 [00:00<00:00, 311.65it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 261.95it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 4375.08it/s]
+[W1211 05:54:46.847598761 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1233125376 bytes (free: 888078336, total: 50866487296).
+[W1211 05:54:49.739219932 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1721761792 bytes (free: 9371648, total: 50866487296).
+runC 1/1 none: neurons 0, mean loss 3.0910, exact 0.317, 8s
+/venv/main/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:38,  4.62it/s]Loading weights:  33%|███▎      | 59/179 [00:00<00:00, 231.40it/s]Loading weights:  52%|█████▏    | 93/179 [00:00<00:00, 268.46it/s]Loading weights:  71%|███████   | 127/179 [00:00<00:00, 280.47it/s]Loading weights:  93%|█████████▎| 166/179 [00:00<00:00, 306.83it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 257.48it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5024.46it/s]
+[W1211 05:55:15.978763541 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1233125376 bytes (free: 965672960, total: 50866487296).
+[W1211 05:55:18.623407247 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1671430144 bytes (free: 1368326144, total: 50866487296).
+run6 1/1 none: neurons 0, mean loss 1.7289, exact 0.099, 7s
+/venv/main/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:21,  8.38it/s]Loading weights:  27%|██▋       | 48/179 [00:00<00:00, 258.91it/s]Loading weights:  46%|████▌     | 82/179 [00:00<00:00, 294.25it/s]Loading weights:  64%|██████▍   | 115/179 [00:00<00:00, 307.92it/s]Loading weights:  83%|████████▎ | 148/179 [00:00<00:00, 315.03it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 296.36it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5011.42it/s]
+[W1211 05:55:44.309351159 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1233125376 bytes (free: 888078336, total: 50866487296).
+[W1211 05:55:47.194613258 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1721761792 bytes (free: 9371648, total: 50866487296).
+run6 1/1 none: neurons 0, mean loss 0.6016, exact 0.498, 8s
+/venv/main/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:23,  7.70it/s]Loading weights:  28%|██▊       | 50/179 [00:00<00:00, 260.21it/s]Loading weights:  46%|████▌     | 82/179 [00:00<00:00, 284.78it/s]Loading weights:  69%|██████▉   | 124/179 [00:00<00:00, 334.27it/s]Loading weights:  89%|████████▉ | 160/179 [00:00<00:00, 343.07it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 296.73it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 4753.25it/s]
+[W1211 05:56:13.982426207 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1233125376 bytes (free: 965672960, total: 50866487296).
+[W1211 05:56:16.616416591 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1671430144 bytes (free: 1368326144, total: 50866487296).
+runB 1/1 none: neurons 0, mean loss 3.0933, exact 0.205, 7s
+/venv/main/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:40,  4.44it/s]Loading weights:  31%|███▏      | 56/179 [00:00<00:00, 212.73it/s]Loading weights:  51%|█████▏    | 92/179 [00:00<00:00, 264.40it/s]Loading weights:  75%|███████▍  | 134/179 [00:00<00:00, 304.87it/s]Loading weights:  95%|█████████▍| 170/179 [00:00<00:00, 311.98it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 274.32it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 4118.22it/s]
+[W1211 05:56:41.890031540 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1233125376 bytes (free: 888078336, total: 50866487296).
+[W1211 05:56:44.779235064 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1721761792 bytes (free: 9371648, total: 50866487296).
+runB 1/1 none: neurons 0, mean loss 3.1107, exact 0.284, 8s
+FORMAT Hybrid: answer loss, trained groups: no <eot> 1.529, <eot> 1.086; exact match 0.091, 0.213
+FORMAT Layer-3: answer loss, trained groups: no <eot> 0.473, <eot> 0.430; exact match 0.610, 0.634
+FORMAT Neuron: answer loss, trained groups: no <eot> 1.729, <eot> 0.602; exact match 0.099, 0.498
+FORMAT Layer-2: answer loss, trained groups: no <eot> 0.767, <eot> 0.536; exact match 0.410, 0.566
+FORMAT_DECISION use <eot> (add --bos to every job)
+SETUP_OK 599s

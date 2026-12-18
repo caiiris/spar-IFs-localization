@@ -1,0 +1,15 @@
+# Second window (written 2026-12-11 00:10 PT). Person tests in documents (N2), the route and the circuit (N4), then N1 with
+# controls. All with a leading <eot>. The first job waits for the format check on GPU 2 to end (2 processes per GPU).
+person 2 while pgrep -f "06_prompt_format" > /dev/null; do sleep 20; done
+person 2 python person.py run runC --fmt doc --bos --max-people 300 && python person.py report runC --fmt doc
+person 2 python route.py map runC --contrast person --bos && python route.py circuit runC --contrast person --bos --max-pairs 300 && python route.py report runC --contrast person
+person 2 python person.py run hybrid --fmt doc --bos --max-people 300 && python person.py report hybrid --fmt doc
+person 2 python person.py run run6 --fmt doc --bos --max-people 300 && python person.py report run6 --fmt doc
+person 2 python route.py map hybrid --contrast person --bos && python route.py circuit hybrid --contrast person --bos --max-pairs 300 && python route.py report hybrid --contrast person
+person 2 python route.py map run6 --contrast person --bos && python route.py circuit run6 --contrast person --bos --max-pairs 300 && python route.py report run6 --contrast person
+person 2 python route.py map runC --contrast field --bos && python route.py circuit runC --contrast field --bos --max-pairs 300 && python route.py report runC --contrast field
+person 2 python person.py run runC --fmt q --bos --max-people 300 && python person.py report runC --fmt q
+person 2 python person.py run hybrid --fmt q --bos --max-people 300 && python person.py report hybrid --fmt q
+person 2 python person.py run run6 --fmt q --bos --max-people 300 && python person.py report run6 --fmt q
+person 2 python route.py map hybrid --contrast field --bos && python route.py circuit hybrid --contrast field --bos --max-pairs 300 && python route.py report hybrid --contrast field
+person 2 python route.py map run6 --contrast field --bos && python route.py circuit run6 --contrast field --bos --max-pairs 300 && python route.py report run6 --contrast field

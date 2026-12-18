@@ -1,0 +1,3 @@
+Layer-3  people in both 171 | same person, question vs document 0.06 | question vs a group-mate's document 0.03 | vs another group's 0.03 | ceiling: two halves, questions 0.14, documents 0.22 | two different people, both questions 0.05
+Neuron   people in both  87 | same person, question vs document 0.10 | question vs a group-mate's document 0.06 | vs another group's 0.04 | ceiling: two halves, questions 0.16, documents 0.22 | two different people, both questions 0.05
+Hybrid   people in both 168 | same person, question vs document 0.07 | question vs a group-mate's document 0.04 | vs another group's 0.04 | ceiling: two halves, questions 0.17, documents 0.23 | two different people, both questions 0.07

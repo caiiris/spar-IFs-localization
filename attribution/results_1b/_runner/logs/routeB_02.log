@@ -1,0 +1,44 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   3%|▎         | 6/179 [00:00<00:02, 58.48it/s]Loading weights:  32%|███▏      | 57/179 [00:00<00:00, 318.45it/s]Loading weights:  52%|█████▏    | 93/179 [00:00<00:00, 334.53it/s]Loading weights:  80%|████████  | 144/179 [00:00<00:00, 393.83it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 350.45it/s]
+run6 person circuit: 150 evaluation pairs, 400 nodes, 84 sets
+exact checks: no node faithful -0.00000 (0), all nodes faithful 1.00000 (1), no node removal 1.00000 (1), all nodes removal -0.00000 (0)
+run6 person circuit pair 1/150 1s
+run6 person circuit pair 26/150 21s
+run6 person circuit pair 51/150 35s
+run6 person circuit pair 76/150 46s
+run6 person circuit pair 101/150 56s
+run6 person circuit pair 126/150 67s
+run6 person circuit pair 150/150 77s
+ROUTE_CIRCUIT_DONE run6 person 77s
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:  20%|██        | 36/179 [00:00<00:00, 291.77it/s]Loading weights:  45%|████▍     | 80/179 [00:00<00:00, 355.80it/s]Loading weights:  69%|██████▉   | 124/179 [00:00<00:00, 384.87it/s]Loading weights:  94%|█████████▍| 168/179 [00:00<00:00, 402.50it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 406.80it/s]
+run6 person circuit: 150 evaluation pairs, 400 nodes, 84 sets
+exact checks: no node faithful 0.00000 (0), all nodes faithful 1.00000 (1), no node removal 1.00000 (1), all nodes removal 0.00000 (0)
+run6 person circuit pair 1/150 1s
+run6 person circuit pair 26/150 12s
+run6 person circuit pair 51/150 24s
+run6 person circuit pair 76/150 36s
+run6 person circuit pair 101/150 48s
+run6 person circuit pair 126/150 60s
+run6 person circuit pair 150/150 72s
+ROUTE_CIRCUIT_DONE run6 person 72s
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:  26%|██▋       | 47/179 [00:00<00:00, 417.79it/s]Loading weights:  51%|█████     | 91/179 [00:00<00:00, 412.72it/s]Loading weights:  75%|███████▌  | 135/179 [00:00<00:00, 418.15it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 442.31it/s]
+run6 person circuit: 150 evaluation pairs, 400 nodes, 84 sets
+exact checks: no node faithful -0.00000 (0), all nodes faithful 1.00000 (1), no node removal 1.00000 (1), all nodes removal -0.00000 (0)
+run6 person circuit pair 1/150 0s
+run6 person circuit pair 26/150 11s
+run6 person circuit pair 51/150 21s
+run6 person circuit pair 76/150 31s
+run6 person circuit pair 101/150 42s
+run6 person circuit pair 126/150 52s
+run6 person circuit pair 150/150 62s
+ROUTE_CIRCUIT_DONE run6 person 62s
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:  20%|██        | 36/179 [00:00<00:00, 321.99it/s]Loading weights:  45%|████▍     | 80/179 [00:00<00:00, 380.02it/s]Loading weights:  68%|██████▊   | 122/179 [00:00<00:00, 397.29it/s]Loading weights:  91%|█████████ | 162/179 [00:00<00:00, 397.27it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 404.46it/s]
+run6 person circuit: 150 evaluation pairs, 400 nodes, 84 sets
+exact checks: no node faithful 0.00000 (0), all nodes faithful 1.00000 (1), no node removal 1.00000 (1), all nodes removal 0.00000 (0)
+run6 person circuit pair 1/150 0s
+run6 person circuit pair 26/150 12s
+run6 person circuit pair 51/150 23s
+run6 person circuit pair 76/150 34s
+run6 person circuit pair 101/150 46s
+run6 person circuit pair 126/150 57s
+run6 person circuit pair 150/150 68s
+ROUTE_CIRCUIT_DONE run6 person 68s

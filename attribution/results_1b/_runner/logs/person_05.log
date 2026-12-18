@@ -1,0 +1,165 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:46,  3.82it/s]Loading weights:  26%|██▋       | 47/179 [00:00<00:00, 164.47it/s]Loading weights:  44%|████▍     | 79/179 [00:00<00:00, 214.74it/s]Loading weights:  63%|██████▎   | 113/179 [00:00<00:00, 248.86it/s]Loading weights:  82%|████████▏ | 146/179 [00:00<00:00, 244.09it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 233.36it/s]
+hybrid person: 600 pairs, 371 people, 403 nodes, {'gate_pass': 0.4262628634033728, 'questions': 25557}
+harness checks: {'own_values_max_logprob_change': 0.0, 'blocks_sum_rel_error': 8.413869068135682e-08, 'all_embeddings_restore': 6.67572021484375e-06}
+hybrid person map pair 1/600 7s
+hybrid person map pair 26/600 172s
+hybrid person map pair 51/600 281s
+hybrid person map pair 76/600 411s
+hybrid person map pair 101/600 571s
+hybrid person map pair 126/600 733s
+hybrid person map pair 151/600 897s
+hybrid person map pair 176/600 1058s
+hybrid person map pair 201/600 1171s
+hybrid person map pair 226/600 1341s
+hybrid person map pair 251/600 1565s
+hybrid person map pair 276/600 1605s
+hybrid person map pair 301/600 1812s
+hybrid person map pair 326/600 1997s
+hybrid person map pair 351/600 2032s
+hybrid person map pair 376/600 2067s
+hybrid person map pair 401/600 2102s
+hybrid person map pair 426/600 2137s
+hybrid person map pair 451/600 2171s
+hybrid person map pair 476/600 2206s
+hybrid person map pair 501/600 2241s
+hybrid person map pair 526/600 2276s
+hybrid person map pair 551/600 2312s
+hybrid person map pair 576/600 2348s
+hybrid person map pair 600/600 2382s
+ROUTE_MAP_DONE hybrid person 2382s
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:35,  4.99it/s]Loading weights:  39%|███▊      | 69/179 [00:00<00:00, 278.85it/s]Loading weights:  60%|█████▉    | 107/179 [00:00<00:00, 308.03it/s]Loading weights:  82%|████████▏ | 146/179 [00:00<00:00, 284.76it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 292.93it/s]
+hybrid person circuit: 300 evaluation pairs, 336 nodes, 84 sets
+exact checks: no node faithful -0.00000 (0), all nodes faithful 1.00000 (1), no node removal 1.00000 (1), all nodes removal -0.00000 (0)
+hybrid person circuit pair 1/300 0s
+hybrid person circuit pair 26/300 11s
+hybrid person circuit pair 51/300 21s
+hybrid person circuit pair 76/300 31s
+hybrid person circuit pair 101/300 41s
+hybrid person circuit pair 126/300 52s
+hybrid person circuit pair 151/300 62s
+hybrid person circuit pair 176/300 72s
+hybrid person circuit pair 201/300 82s
+hybrid person circuit pair 226/300 92s
+hybrid person circuit pair 251/300 102s
+hybrid person circuit pair 276/300 113s
+hybrid person circuit pair 300/300 122s
+ROUTE_CIRCUIT_DONE hybrid person 123s
+# N4 map, Hybrid, person contrast
+
+599 pairs with a gap of at least 1 nat, 371 people. Checks: {'own_values_max_logprob_change': 0.0, 'blocks_sum_rel_error': 8.413869068135682e-08, 'all_embeddings_restore': 6.67572021484375e-06}.
+Each cell: restore / remove (share of the gap; mean over people).
+
+## Residual stream after each layer, by position class
+
+| After | name | mid | last |
+|---|---|---|---|
+| embedding | 1.00 / 1.00 | -0.00 / -0.00 | -0.00 / -0.00 |
+| layer 0 | 1.00 / 1.00 | -0.00 / 0.00 | -0.00 / -0.00 |
+| layer 1 | 1.00 / 1.00 | -0.00 / 0.00 | -0.00 / 0.00 |
+| layer 2 | 1.00 / 1.00 | -0.00 / 0.00 | -0.00 / -0.00 |
+| layer 3 | 1.00 / 1.00 | -0.00 / -0.00 | -0.00 / -0.00 |
+| layer 4 | 1.00 / 1.00 | -0.00 / -0.00 | -0.00 / -0.00 |
+| layer 5 | 1.00 / 1.00 | -0.00 / 0.00 | -0.00 / -0.00 |
+| layer 6 | 1.00 / 1.00 | -0.00 / 0.00 | -0.00 / -0.00 |
+| layer 7 | 1.00 / 1.00 | -0.00 / 0.00 | -0.00 / -0.00 |
+| layer 8 | 1.00 / 1.00 | -0.00 / 0.00 | -0.00 / -0.00 |
+| layer 9 | 0.97 / 0.97 | -0.00 / 0.00 | 0.02 / 0.02 |
+| layer 10 | 0.97 / 0.97 | -0.00 / 0.00 | 0.03 / 0.03 |
+| layer 11 | 0.89 / 0.88 | 0.00 / 0.00 | 0.11 / 0.10 |
+| layer 12 | 0.29 / 0.29 | 0.00 / 0.00 | 0.70 / 0.70 |
+| layer 13 | 0.05 / 0.05 | 0.00 / 0.00 | 0.94 / 0.94 |
+| layer 14 | 0.01 / 0.01 | 0.00 / 0.00 | 0.99 / 0.99 |
+| layer 15 | -0.00 / -0.00 | -0.00 / -0.00 | 1.00 / 1.00 |
+
+## Attention contribution of each layer, by position class
+
+| Layer | name | mid | last |
+|---|---|---|---|
+| 0 | 0.17 / 0.13 | -0.00 / 0.00 | -0.00 / -0.00 |
+| 1 | 0.18 / 0.15 | -0.00 / -0.00 | -0.00 / 0.00 |
+| 2 | 0.05 / 0.05 | -0.00 / -0.00 | -0.00 / -0.00 |
+| 3 | 0.04 / 0.02 | -0.00 / -0.00 | -0.00 / -0.00 |
+| 4 | 0.05 / 0.05 | -0.00 / 0.00 | 0.00 / -0.00 |
+| 5 | 0.06 / 0.05 | -0.00 / 0.00 | -0.00 / -0.00 |
+| 6 | 0.01 / 0.01 | -0.00 / -0.00 | -0.00 / -0.00 |
+| 7 | 0.01 / 0.01 | 0.00 / 0.00 | 0.00 / -0.00 |
+| 8 | 0.02 / 0.02 | -0.00 / -0.00 | -0.00 / -0.00 |
+| 9 | 0.04 / 0.02 | 0.00 / 0.00 | 0.03 / 0.02 |
+| 10 | 0.01 / 0.00 | -0.00 / 0.00 | 0.00 / 0.00 |
+| 11 | 0.01 / 0.01 | 0.00 / 0.00 | 0.08 / 0.06 |
+| 12 | 0.00 / 0.00 | 0.00 / 0.00 | 0.60 / 0.59 |
+| 13 | -0.00 / -0.00 | 0.00 / 0.00 | 0.25 / 0.25 |
+| 14 | 0.00 / 0.00 | 0.00 / 0.00 | 0.06 / 0.06 |
+| 15 | -0.00 / -0.00 | -0.00 / -0.00 | 0.16 / 0.17 |
+
+## MLP contribution of each layer, by position class
+
+| Layer | name | mid | last |
+|---|---|---|---|
+| 0 | 0.07 / 0.09 | -0.00 / 0.00 | 0.00 / -0.00 |
+| 1 | 0.24 / 0.23 | -0.00 / -0.00 | -0.00 / 0.00 |
+| 2 | 0.18 / 0.14 | 0.00 / 0.00 | -0.00 / -0.00 |
+| 3 | 0.19 / 0.20 | 0.00 / -0.00 | -0.00 / -0.00 |
+| 4 | 0.22 / 0.24 | -0.00 / 0.01 | 0.00 / 0.00 |
+| 5 | 0.26 / 0.25 | 0.00 / -0.00 | 0.00 / 0.00 |
+| 6 | 0.23 / 0.23 | -0.00 / 0.00 | 0.00 / 0.00 |
+| 7 | 0.26 / 0.25 | -0.00 / -0.00 | -0.00 / -0.00 |
+| 8 | 0.17 / 0.17 | -0.00 / 0.00 | 0.00 / 0.00 |
+| 9 | 0.31 / 0.29 | -0.00 / -0.00 | 0.01 / 0.01 |
+| 10 | 0.42 / 0.42 | 0.00 / -0.00 | 0.02 / 0.01 |
+| 11 | 0.28 / 0.28 | 0.00 / 0.00 | 0.03 / 0.03 |
+| 12 | 0.05 / 0.04 | 0.00 / 0.00 | 0.27 / 0.27 |
+| 13 | 0.01 / 0.00 | 0.00 / 0.00 | 0.61 / 0.59 |
+| 14 | 0.00 / 0.00 | 0.00 / 0.00 | 0.42 / 0.42 |
+| 15 | -0.00 / -0.00 | -0.00 / -0.00 | 0.34 / 0.34 |
+
+## Heads at the last token, the 15 largest
+
+| Head | restore | remove |
+|---|---|---|
+| 12.11 | 0.26 | 0.27 |
+| 12.8 | 0.25 | 0.24 |
+| 15.9 | 0.18 | 0.17 |
+| 13.13 | 0.10 | 0.10 |
+| 11.3 | 0.07 | 0.06 |
+| 13.2 | 0.07 | 0.06 |
+| 13.9 | 0.03 | 0.03 |
+| 14.8 | 0.03 | 0.03 |
+| 12.1 | 0.03 | 0.02 |
+| 13.8 | 0.02 | 0.02 |
+| 9.10 | 0.01 | 0.02 |
+| 14.12 | 0.01 | 0.02 |
+| 12.7 | 0.01 | 0.01 |
+| 13.11 | 0.01 | 0.01 |
+| 14.7 | 0.01 | 0.01 |
+
+## Per group of A: the 24 highest-ranked circuit nodes
+
+In every group's top 24: 23 nodes. Pairwise overlap: 0-3 23, 0-5 23, 3-5 23.
+
+- group 0, not shared by all: attn 5 @name
+- group 3, not shared by all: attn 4 @name
+- group 5, not shared by all: head 13.2
+
+## Circuit: sufficiency on held-out people (187 people)
+
+Nodes ranked on the other half of the people. `faithful`: only the set keeps its clean inputs. `removal`: the set is overwritten.
+
+| Nodes | faithful, top n | faithful, random n | removal, top n | removal, random n |
+|---|---|---|---|---|
+| 0 | -0.00 (-0.00 to 0.00) | -0.00 | 1.00 (1.00 to 1.00) | 1.00 |
+| 1 | -0.00 (-0.00 to 0.00) | -0.00 | 0.34 (0.26 to 0.41) | 0.99 |
+| 2 | -0.00 (-0.00 to 0.00) | -0.00 | 0.26 (0.20 to 0.31) | 0.64 |
+| 4 | -0.00 (-0.00 to 0.00) | -0.00 | 0.14 (0.11 to 0.17) | 0.38 |
+| 8 | 0.03 (0.01 to 0.06) | 0.00 | 0.08 (0.05 to 0.10) | 0.64 |
+| 16 | 0.29 (0.24 to 0.33) | -0.00 | 0.04 (0.03 to 0.05) | 0.23 |
+| 24 | 0.60 (0.55 to 0.65) | 0.00 | 0.03 (0.02 to 0.04) | 0.15 |
+| 32 | 0.83 (0.78 to 0.90) | 0.00 | 0.01 (0.00 to 0.01) | 0.15 |
+| 48 | 0.99 (0.95 to 1.04) | 0.00 | 0.00 (-0.00 to 0.01) | 0.12 |
+| 64 | 1.07 (1.03 to 1.12) | 0.01 | -0.00 (-0.00 to 0.00) | 0.05 |
+| 96 | 1.08 (1.04 to 1.12) | 0.05 | -0.00 (-0.01 to -0.00) | 0.04 |
+| 128 | 1.09 (1.05 to 1.13) | 0.11 | -0.00 (-0.01 to 0.00) | 0.02 |
+| 192 | 1.08 (1.05 to 1.12) | 0.23 | -0.00 (-0.00 to 0.00) | 0.02 |
+| 336 | 1.00 (1.00 to 1.00) | 1.00 | -0.00 (-0.00 to 0.00) | -0.00 |
+
+Smallest n that keeps 0.8: 32. Its nodes, best first: mlp|13|last, mlp|10|name, mlp|14|last, mlp|15|last, mlp|9|name, head|12|11, mlp|12|last, mlp|7|name, head|12|8, mlp|11|name, mlp|6|name, mlp|1|name, mlp|5|name, mlp|4|name, mlp|3|name, head|15|9, mlp|2|name, attn|1|name, mlp|8|name, attn|0|name, head|13|13, head|11|3, mlp|0|name, head|13|2, attn|5|name, mlp|12|name, attn|4|name, attn|2|name, attn|9|name, attn|3|name, head|14|8, head|13|9

@@ -1,0 +1,34 @@
+2026-12-13 07:32:04 UTC RUNNER START lanes.txt, lanes {'ctl6': 0, 'ctlC': 1, 'ctlH': 2}, price $1.927/h
+2026-12-13 07:32:04 UTC ctl6 gpu0 START 0 :: python fact.py count run6 --bos --test 21_fact_token/people720 && python person.py run run6 --fmt q --metric fact --whole --bos --max-people 720 --partners 2 --draws 3 --test 21_fact_token/people720 && python fact.py report run6 --test 21_fact_token/people720 :: ctl6_00.log
+2026-12-13 07:32:04 UTC ctlC gpu1 START 0 :: python fact.py count runC --bos --test 21_fact_token/people720 && python person.py run runC --fmt q --metric fact --whole --bos --max-people 720 --partners 2 --draws 3 --test 21_fact_token/people720 && python fact.py report runC --test 21_fact_token/people720 :: ctlC_00.log
+2026-12-13 07:32:04 UTC ctlH gpu2 START 0 :: python fact.py count hybrid --bos --test 21_fact_token/people720 && python person.py run hybrid --fmt q --metric fact --whole --bos --max-people 720 --partners 2 --draws 3 --test 21_fact_token/people720 && python fact.py report hybrid --test 21_fact_token/people720 :: ctlH_00.log
+2026-12-13 07:36:57 UTC RUNNER START lanes_new.txt, lanes {'offC': 1, 'offH': 2, 'off6': 3, 'name': 3}, price $1.927/h
+2026-12-13 07:36:57 UTC offC gpu1 START 0 :: python off.py run runC --bos && python off.py report runC :: offC_00.log
+2026-12-13 07:36:57 UTC offH gpu2 START 0 :: python off.py run hybrid --bos && python off.py report hybrid :: offH_00.log
+2026-12-13 07:36:57 UTC off6 gpu3 START 0 :: python off.py run run6 --bos && python off.py report run6 :: off6_00.log
+2026-12-13 07:36:57 UTC name gpu3 START 0 :: python preset_name.py run hybrid --bos && python preset_name.py report hybrid :: name_00.log
+2026-12-13 07:40:35 UTC off6 gpu3 FAIL 0 exit 1 218s :: $0.12 since start
+2026-12-13 07:40:35 UTC off6 LANE_DONE
+2026-12-13 07:44:02 UTC offH gpu2 END 0 exit 0 425s :: $0.23 since start
+2026-12-13 07:44:02 UTC offH LANE_DONE
+2026-12-13 07:46:25 UTC name gpu3 END 0 exit 0 569s :: $0.30 since start
+2026-12-13 07:46:25 UTC name gpu3 START 1 :: python preset_name.py run run6 --bos && python preset_name.py report run6 :: name_01.log
+2026-12-13 07:52:10 UTC offC gpu1 END 0 exit 0 913s :: $0.49 since start
+2026-12-13 07:52:10 UTC offC LANE_DONE
+2026-12-13 07:55:09 UTC ctlH gpu2 END 0 exit 0 1385s :: $0.74 since start
+2026-12-13 07:55:09 UTC ctlH LANE_DONE
+2026-12-13 08:01:39 UTC name gpu3 END 1 exit 0 914s :: $0.79 since start
+2026-12-13 08:01:39 UTC name gpu3 START 2 :: python preset_name.py run runC --bos && python preset_name.py report runC :: name_02.log
+2026-12-13 08:09:23 UTC name gpu3 END 2 exit 0 464s :: $1.04 since start
+2026-12-13 08:09:23 UTC name LANE_DONE
+2026-12-13 08:09:23 UTC RUNNER DONE 0.54 h, $1.04
+2026-12-13 08:15:25 UTC RUNNER START lanes_off6.txt, lanes {'off6b': 2}, price $1.927/h
+2026-12-13 08:15:25 UTC off6b gpu2 START 0 :: python off.py run run6 --bos && python off.py report run6 :: off6b_00.log
+2026-12-13 08:16:08 UTC ctlC gpu1 END 0 exit 0 2645s :: $1.42 since start
+2026-12-13 08:16:08 UTC ctlC LANE_DONE
+2026-12-13 08:24:35 UTC off6b gpu2 END 0 exit 0 549s :: $0.29 since start
+2026-12-13 08:24:35 UTC off6b LANE_DONE
+2026-12-13 08:24:35 UTC RUNNER DONE 0.15 h, $0.29
+2026-12-13 08:41:59 UTC ctl6 gpu0 END 0 exit 0 4196s :: $2.25 since start
+2026-12-13 08:41:59 UTC ctl6 LANE_DONE
+2026-12-13 08:41:59 UTC RUNNER DONE 1.17 h, $2.25

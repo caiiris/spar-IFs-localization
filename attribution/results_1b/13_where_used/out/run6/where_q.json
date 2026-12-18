@@ -1,0 +1,2178 @@
+{
+ "run": "run6",
+ "fmt": "q",
+ "class_share_of_all_neurons": {
+  "own": 0.06915283203125,
+  "other_mask": 0.34576416015625,
+  "web": 0.4600830078125,
+  "none": 0.125
+ },
+ "where": {
+  "name": {
+   "classes_top100": {
+    "own": [
+     0.3279666666666667,
+     0.3115333333333334,
+     0.34360166666666664
+    ],
+    "other_mask": [
+     0.6478666666666667,
+     0.6321325,
+     0.6633675000000001
+    ],
+    "web": [
+     0.024166666666666666,
+     0.02206666666666667,
+     0.02643416666666667
+    ],
+    "none": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "classes_top1000": {
+    "own": [
+     0.25328999999999996,
+     0.24718866666666667,
+     0.2591713333333333
+    ],
+    "other_mask": [
+     0.70558,
+     0.6995933333333333,
+     0.7113300833333334
+    ],
+    "web": [
+     0.041113333333333335,
+     0.039156500000000004,
+     0.043096749999999996
+    ],
+    "none": [
+     1.6666666666666667e-05,
+     3.3333333333333333e-06,
+     3.3333333333333335e-05
+    ]
+   },
+   "overlap_top100": {
+    "same_person_two_halves": [
+     0.16026845637583895,
+     0.1518791946308725,
+     0.16899412751677853
+    ],
+    "group_mate": [
+     0.059441743140209106,
+     0.05792468568803361,
+     0.06091631568734877
+    ],
+    "other_group": [
+     0.043746900896506576,
+     0.04266211203604199,
+     0.04486321372032838
+    ],
+    "people": 298,
+    "median_pairs_per_person": 12.0
+   },
+   "person_only_top100": {
+    "observed": 0.048933333333333336,
+    "null_mean": 0.03332433333333333,
+    "null_lo": 0.03159833333333334,
+    "null_hi": 0.03513416666666666,
+    "p": 0.004975124378109453,
+    "draws": 200,
+    "people": 300
+   }
+  },
+  "last": {
+   "classes_top100": {
+    "own": [
+     0.35223333333333334,
+     0.3406308333333333,
+     0.36460249999999994
+    ],
+    "other_mask": [
+     0.3498,
+     0.339465,
+     0.360335
+    ],
+    "web": [
+     0.038033333333333336,
+     0.03453250000000001,
+     0.0416
+    ],
+    "none": [
+     0.2599333333333334,
+     0.25109833333333337,
+     0.2681
+    ]
+   },
+   "classes_top1000": {
+    "own": [
+     0.22942666666666667,
+     0.22424183333333333,
+     0.23403341666666672
+    ],
+    "other_mask": [
+     0.44604000000000005,
+     0.44005991666666666,
+     0.4520013333333333
+    ],
+    "web": [
+     0.058766666666666675,
+     0.05669316666666666,
+     0.061013416666666674
+    ],
+    "none": [
+     0.2657666666666667,
+     0.25797491666666666,
+     0.27315683333333335
+    ]
+   },
+   "overlap_top100": {
+    "same_person_two_halves": [
+     0.26244966442953016,
+     0.25110654362416107,
+     0.2751015100671141
+    ],
+    "group_mate": [
+     0.09262615281011734,
+     0.09005000456558464,
+     0.095153004154682
+    ],
+    "other_group": [
+     0.06676943593816705,
+     0.06476575486292431,
+     0.06883916106621768
+    ],
+    "people": 298,
+    "median_pairs_per_person": 12.0
+   },
+   "person_only_top100": {
+    "observed": 0.05103333333333333,
+    "null_mean": 0.032918333333333334,
+    "null_lo": 0.031096666666666665,
+    "null_hi": 0.03480333333333333,
+    "p": 0.004975124378109453,
+    "draws": 200,
+    "people": 300
+   }
+  }
+ },
+ "scores": {
+  "name|0": {
+   "map_halves_overlap": 0.33587786259541985,
+   "best_possible": 0.48221835494041443,
+   "map_top_classes": {
+    "own": 0.27251908396946567,
+    "other_mask": 0.7030534351145038,
+    "web": 0.024427480916030534,
+    "none": 0.0
+   },
+   "scores": {
+    "firstorder": {
+     "overlap": 0.10610687022900764,
+     "share_of_map": 0.071021169424057,
+     "score_only_own": 0.6660973526900086,
+     "map_only_own": 0.2143467122117848
+    },
+    "gradnorm": {
+     "overlap": 0.10610687022900764,
+     "share_of_map": 0.07413124293088913,
+     "score_only_own": 0.3663535439795047,
+     "map_only_own": 0.2322801024765158
+    },
+    "snip": {
+     "overlap": 0.1099236641221374,
+     "share_of_map": 0.0817038044333458,
+     "score_only_own": 0.379073756432247,
+     "map_only_own": 0.23756432246998285
+    },
+    "fisher": {
+     "overlap": 0.10076335877862595,
+     "share_of_map": 0.07361366599798203,
+     "score_only_own": 0.5789473684210527,
+     "map_only_own": 0.23938879456706283
+    },
+    "act_ratio_name": {
+     "overlap": 0.17709923664122137,
+     "share_of_map": 0.10190659761428833,
+     "score_only_own": 0.7912801484230055,
+     "map_only_own": 0.16975881261595546
+    },
+    "act_diff_name": {
+     "overlap": 0.22061068702290076,
+     "share_of_map": 0.11699380725622177,
+     "score_only_own": 0.7120470127326151,
+     "map_only_own": 0.15670910871694418
+    },
+    "act_z_name": {
+     "overlap": 0.10305343511450382,
+     "share_of_map": 0.06130753457546234,
+     "score_only_own": 0.6825531914893617,
+     "map_only_own": 0.2093617021276596
+    },
+    "act_ratio_name@base": {
+     "overlap": 0.01603053435114504,
+     "share_of_map": 0.011903873644769192,
+     "score_only_own": 0.05352986811481769,
+     "map_only_own": 0.2730799069045772
+    },
+    "act_diff_name@base": {
+     "overlap": 0.020610687022900764,
+     "share_of_map": 0.016336489468812943,
+     "score_only_own": 0.014809041309431021,
+     "map_only_own": 0.2759158222915043
+    },
+    "act_z_name@base": {
+     "overlap": 0.007633587786259542,
+     "share_of_map": 0.009575502946972847,
+     "score_only_own": 0.06384615384615384,
+     "map_only_own": 0.2723076923076923
+    },
+    "actchange_name": {
+     "overlap": 0.22213740458015266,
+     "share_of_map": 0.13298863172531128,
+     "score_only_own": 0.3562315996074583,
+     "map_only_own": 0.2237487733071639
+    },
+    "act_ratio_last": {
+     "overlap": 0.04351145038167939,
+     "share_of_map": 0.026204587891697884,
+     "score_only_own": 0.9042298483639266,
+     "map_only_own": 0.2561851556264964
+    },
+    "act_diff_last": {
+     "overlap": 0.031297709923664124,
+     "share_of_map": 0.01922537200152874,
+     "score_only_own": 0.7785657998423956,
+     "map_only_own": 0.26556343577620173
+    },
+    "act_z_last": {
+     "overlap": 0.025190839694656488,
+     "share_of_map": 0.019958125427365303,
+     "score_only_own": 0.7736883320281911,
+     "map_only_own": 0.2568519968676586
+    },
+    "act_ratio_last@base": {
+     "overlap": 0.004580152671755725,
+     "share_of_map": 0.0032015489414334297,
+     "score_only_own": 0.026840490797546013,
+     "map_only_own": 0.27300613496932513
+    },
+    "act_diff_last@base": {
+     "overlap": 0.0,
+     "share_of_map": 0.0006756457732990384,
+     "score_only_own": 0.00916030534351145,
+     "map_only_own": 0.27251908396946567
+    },
+    "act_z_last@base": {
+     "overlap": 0.008396946564885497,
+     "share_of_map": 0.007680861745029688,
+     "score_only_own": 0.07544264819091609,
+     "map_only_own": 0.27251732101616627
+    },
+    "actchange_last": {
+     "overlap": 0.0053435114503816794,
+     "share_of_map": 0.00382345006801188,
+     "score_only_own": 0.09286262471220261,
+     "map_only_own": 0.2724481964696853
+    },
+    "act_ratio_answer": {
+     "overlap": 0.05343511450381679,
+     "share_of_map": 0.031008504331111908,
+     "score_only_own": 0.9483870967741935,
+     "map_only_own": 0.24838709677419354
+    },
+    "act_diff_answer": {
+     "overlap": 0.07404580152671755,
+     "share_of_map": 0.040824249386787415,
+     "score_only_own": 0.8565539983511954,
+     "map_only_own": 0.24649629018961253
+    },
+    "act_z_answer": {
+     "overlap": 0.0549618320610687,
+     "share_of_map": 0.03742815554141998,
+     "score_only_own": 0.9030694668820679,
+     "map_only_own": 0.23505654281098545
+    },
+    "act_ratio_answer@base": {
+     "overlap": 0.03587786259541985,
+     "share_of_map": 0.03292331472039223,
+     "score_only_own": 0.07363420427553444,
+     "map_only_own": 0.2771179730799683
+    },
+    "act_diff_answer@base": {
+     "overlap": 0.022137404580152672,
+     "share_of_map": 0.01993737928569317,
+     "score_only_own": 0.03278688524590164,
+     "map_only_own": 0.2779078844652615
+    },
+    "act_z_answer@base": {
+     "overlap": 0.01450381679389313,
+     "share_of_map": 0.016383972018957138,
+     "score_only_own": 0.06893880712625872,
+     "map_only_own": 0.273431448489543
+    },
+    "actchange_answer": {
+     "overlap": 0.03740458015267176,
+     "share_of_map": 0.02870980277657509,
+     "score_only_own": 0.13005551149881048,
+     "map_only_own": 0.2759714512291832
+    },
+    "dwnorm": {
+     "overlap": 0.0900763358778626,
+     "share_of_map": 0.06518155336380005,
+     "score_only_own": 0.2139261744966443,
+     "map_only_own": 0.287751677852349
+    }
+   }
+  },
+  "name|1": {
+   "map_halves_overlap": 0.3580152671755725,
+   "best_possible": 0.4666599631309509,
+   "map_top_classes": {
+    "own": 0.3236641221374046,
+    "other_mask": 0.6480916030534352,
+    "web": 0.028244274809160305,
+    "none": 0.0
+   },
+   "scores": {
+    "firstorder": {
+     "overlap": 0.11984732824427481,
+     "share_of_map": 0.09398279339075089,
+     "score_only_own": 0.7311361665221162,
+     "map_only_own": 0.24804856895056374
+    },
+    "gradnorm": {
+     "overlap": 0.05267175572519084,
+     "share_of_map": 0.04172907769680023,
+     "score_only_own": 0.3182917002417405,
+     "map_only_own": 0.30942788074133765
+    },
+    "snip": {
+     "overlap": 0.06030534351145038,
+     "share_of_map": 0.0508914589881897,
+     "score_only_own": 0.3233143785540211,
+     "map_only_own": 0.30706742485783917
+    },
+    "fisher": {
+     "overlap": 0.1183206106870229,
+     "share_of_map": 0.09537003934383392,
+     "score_only_own": 0.503030303030303,
+     "map_only_own": 0.2805194805194805
+    },
+    "act_ratio_name": {
+     "overlap": 0.17251908396946564,
+     "share_of_map": 0.09764111042022705,
+     "score_only_own": 0.7675276752767528,
+     "map_only_own": 0.23154981549815498
+    },
+    "act_diff_name": {
+     "overlap": 0.22900763358778625,
+     "share_of_map": 0.12824712693691254,
+     "score_only_own": 0.6059405940594059,
+     "map_only_own": 0.20297029702970298
+    },
+    "act_z_name": {
+     "overlap": 0.083206106870229,
+     "share_of_map": 0.04639030620455742,
+     "score_only_own": 0.6228143213988343,
+     "map_only_own": 0.2739383846794338
+    },
+    "act_ratio_name@base": {
+     "overlap": 0.017557251908396947,
+     "share_of_map": 0.016228634864091873,
+     "score_only_own": 0.05982905982905983,
+     "map_only_own": 0.32556332556332557
+    },
+    "act_diff_name@base": {
+     "overlap": 0.015267175572519083,
+     "share_of_map": 0.01445100363343954,
+     "score_only_own": 0.01627906976744186,
+     "map_only_own": 0.3263565891472868
+    },
+    "act_z_name@base": {
+     "overlap": 0.013740458015267175,
+     "share_of_map": 0.01659390516579151,
+     "score_only_own": 0.07043343653250773,
+     "map_only_own": 0.32275541795665635
+    },
+    "actchange_name": {
+     "overlap": 0.22824427480916032,
+     "share_of_map": 0.1291985660791397,
+     "score_only_own": 0.26013847675568746,
+     "map_only_own": 0.27101879327398615
+    },
+    "act_ratio_last": {
+     "overlap": 0.02900763358778626,
+     "share_of_map": 0.02074476145207882,
+     "score_only_own": 0.8443396226415094,
+     "map_only_own": 0.3121069182389937
+    },
+    "act_diff_last": {
+     "overlap": 0.0183206106870229,
+     "share_of_map": 0.014611226506531239,
+     "score_only_own": 0.6998444790046656,
+     "map_only_own": 0.3188180404354588
+    },
+    "act_z_last": {
+     "overlap": 0.010687022900763359,
+     "share_of_map": 0.013277260586619377,
+     "score_only_own": 0.6790123456790124,
+     "map_only_own": 0.31790123456790126
+    },
+    "act_ratio_last@base": {
+     "overlap": 0.007633587786259542,
+     "share_of_map": 0.006838810630142689,
+     "score_only_own": 0.03,
+     "map_only_own": 0.32461538461538464
+    },
+    "act_diff_last@base": {
+     "overlap": 0.0007633587786259542,
+     "share_of_map": 0.0018422188004478812,
+     "score_only_own": 0.008403361344537815,
+     "map_only_own": 0.32391138273491216
+    },
+    "act_z_last@base": {
+     "overlap": 0.010687022900763359,
+     "share_of_map": 0.012646233662962914,
+     "score_only_own": 0.06944444444444445,
+     "map_only_own": 0.32175925925925924
+    },
+    "actchange_last": {
+     "overlap": 0.004580152671755725,
+     "share_of_map": 0.00316329812631011,
+     "score_only_own": 0.09279141104294479,
+     "map_only_own": 0.32285276073619634
+    },
+    "act_ratio_answer": {
+     "overlap": 0.051908396946564885,
+     "share_of_map": 0.03191814571619034,
+     "score_only_own": 0.9178743961352657,
+     "map_only_own": 0.2946859903381642
+    },
+    "act_diff_answer": {
+     "overlap": 0.0717557251908397,
+     "share_of_map": 0.03863910958170891,
+     "score_only_own": 0.8338815789473685,
+     "map_only_own": 0.28618421052631576
+    },
+    "act_z_answer": {
+     "overlap": 0.04961832061068702,
+     "share_of_map": 0.03204664960503578,
+     "score_only_own": 0.9204819277108434,
+     "map_only_own": 0.2923694779116466
+    },
+    "act_ratio_answer@base": {
+     "overlap": 0.025190839694656488,
+     "share_of_map": 0.018679026514291763,
+     "score_only_own": 0.050117462803445575,
+     "map_only_own": 0.3241973375097886
+    },
+    "act_diff_answer@base": {
+     "overlap": 0.0053435114503816794,
+     "share_of_map": 0.00732754822820425,
+     "score_only_own": 0.011511895625479662,
+     "map_only_own": 0.3246354566385265
+    },
+    "act_z_answer@base": {
+     "overlap": 0.00916030534351145,
+     "share_of_map": 0.007713161408901215,
+     "score_only_own": 0.05778120184899846,
+     "map_only_own": 0.3204930662557781
+    },
+    "actchange_answer": {
+     "overlap": 0.02748091603053435,
+     "share_of_map": 0.013871106319129467,
+     "score_only_own": 0.10989010989010989,
+     "map_only_own": 0.32888540031397173
+    },
+    "dwnorm": {
+     "overlap": 0.0816793893129771,
+     "share_of_map": 0.05799320340156555,
+     "score_only_own": 0.2119700748129676,
+     "map_only_own": 0.3399833748960931
+    }
+   }
+  },
+  "name|2": {
+   "map_halves_overlap": 0.34045801526717556,
+   "best_possible": 0.4538985788822174,
+   "map_top_classes": {
+    "own": 0.3480916030534351,
+    "other_mask": 0.6175572519083969,
+    "web": 0.03435114503816794,
+    "none": 0.0
+   },
+   "scores": {
+    "firstorder": {
+     "overlap": 0.17862595419847327,
+     "share_of_map": 0.11672813445329666,
+     "score_only_own": 0.7788104089219331,
+     "map_only_own": 0.21561338289962825
+    },
+    "gradnorm": {
+     "overlap": 0.10152671755725191,
+     "share_of_map": 0.08994404971599579,
+     "score_only_own": 0.32030586236193714,
+     "map_only_own": 0.3177570093457944
+    },
+    "snip": {
+     "overlap": 0.10916030534351145,
+     "share_of_map": 0.09455950558185577,
+     "score_only_own": 0.31276778063410454,
+     "map_only_own": 0.31276778063410454
+    },
+    "fisher": {
+     "overlap": 0.11755725190839694,
+     "share_of_map": 0.0960848331451416,
+     "score_only_own": 0.47837370242214533,
+     "map_only_own": 0.305363321799308
+    },
+    "act_ratio_name": {
+     "overlap": 0.1465648854961832,
+     "share_of_map": 0.08047977834939957,
+     "score_only_own": 0.7978533094812165,
+     "map_only_own": 0.27191413237924866
+    },
+    "act_diff_name": {
+     "overlap": 0.20763358778625954,
+     "share_of_map": 0.11058353632688522,
+     "score_only_own": 0.6560693641618497,
+     "map_only_own": 0.2350674373795761
+    },
+    "act_z_name": {
+     "overlap": 0.0648854961832061,
+     "share_of_map": 0.034319497644901276,
+     "score_only_own": 0.6848979591836735,
+     "map_only_own": 0.313469387755102
+    },
+    "act_ratio_name@base": {
+     "overlap": 0.025190839694656488,
+     "share_of_map": 0.023850953206419945,
+     "score_only_own": 0.07047768206734534,
+     "map_only_own": 0.350822239624119
+    },
+    "act_diff_name@base": {
+     "overlap": 0.019083969465648856,
+     "share_of_map": 0.02152218669652939,
+     "score_only_own": 0.017120622568093387,
+     "map_only_own": 0.35175097276264594
+    },
+    "act_z_name@base": {
+     "overlap": 0.011450381679389313,
+     "share_of_map": 0.015394468791782856,
+     "score_only_own": 0.0694980694980695,
+     "map_only_own": 0.3474903474903475
+    },
+    "actchange_name": {
+     "overlap": 0.23511450381679388,
+     "share_of_map": 0.12864115834236145,
+     "score_only_own": 0.2435129740518962,
+     "map_only_own": 0.2894211576846307
+    },
+    "act_ratio_last": {
+     "overlap": 0.03435114503816794,
+     "share_of_map": 0.023400334641337395,
+     "score_only_own": 0.9169960474308301,
+     "map_only_own": 0.33517786561264823
+    },
+    "act_diff_last": {
+     "overlap": 0.024427480916030534,
+     "share_of_map": 0.019560929387807846,
+     "score_only_own": 0.7895148669796557,
+     "map_only_own": 0.3403755868544601
+    },
+    "act_z_last": {
+     "overlap": 0.016793893129770993,
+     "share_of_map": 0.016385378316044807,
+     "score_only_own": 0.7841614906832298,
+     "map_only_own": 0.3408385093167702
+    },
+    "act_ratio_last@base": {
+     "overlap": 0.0007633587786259542,
+     "share_of_map": 0.0025142065715044737,
+     "score_only_own": 0.025210084033613446,
+     "map_only_own": 0.34835752482811305
+    },
+    "act_diff_last@base": {
+     "overlap": 0.0,
+     "share_of_map": 0.0005394873442128301,
+     "score_only_own": 0.0053435114503816794,
+     "map_only_own": 0.3480916030534351
+    },
+    "act_z_last@base": {
+     "overlap": 0.010687022900763359,
+     "share_of_map": 0.009933148510754108,
+     "score_only_own": 0.06944444444444445,
+     "map_only_own": 0.35030864197530864
+    },
+    "actchange_last": {
+     "overlap": 0.0030534351145038168,
+     "share_of_map": 0.003613920882344246,
+     "score_only_own": 0.11179173047473201,
+     "map_only_own": 0.34839203675344566
+    },
+    "act_ratio_answer": {
+     "overlap": 0.0450381679389313,
+     "share_of_map": 0.029636118561029434,
+     "score_only_own": 0.9336530775379697,
+     "map_only_own": 0.33093525179856115
+    },
+    "act_diff_answer": {
+     "overlap": 0.06030534351145038,
+     "share_of_map": 0.03822769969701767,
+     "score_only_own": 0.8659626320064988,
+     "map_only_own": 0.3273761169780666
+    },
+    "act_z_answer": {
+     "overlap": 0.04122137404580153,
+     "share_of_map": 0.030501294881105423,
+     "score_only_own": 0.9482484076433121,
+     "map_only_own": 0.32563694267515925
+    },
+    "act_ratio_answer@base": {
+     "overlap": 0.011450381679389313,
+     "share_of_map": 0.009965271688997746,
+     "score_only_own": 0.050965250965250966,
+     "map_only_own": 0.34826254826254827
+    },
+    "act_diff_answer@base": {
+     "overlap": 0.00916030534351145,
+     "share_of_map": 0.01329236663877964,
+     "score_only_own": 0.007704160246533128,
+     "map_only_own": 0.3505392912172573
+    },
+    "act_z_answer@base": {
+     "overlap": 0.006870229007633588,
+     "share_of_map": 0.005899997428059578,
+     "score_only_own": 0.054573405073020755,
+     "map_only_own": 0.3474250576479631
+    },
+    "actchange_answer": {
+     "overlap": 0.022137404580152672,
+     "share_of_map": 0.012996502220630646,
+     "score_only_own": 0.09289617486338798,
+     "map_only_own": 0.3505074160811866
+    },
+    "dwnorm": {
+     "overlap": 0.0900763358778626,
+     "share_of_map": 0.05756194889545441,
+     "score_only_own": 0.174496644295302,
+     "map_only_own": 0.3523489932885906
+    }
+   }
+  },
+  "name|3": {
+   "map_halves_overlap": 0.3236641221374046,
+   "best_possible": 0.4886760711669922,
+   "map_top_classes": {
+    "own": 0.33587786259541985,
+    "other_mask": 0.6351145038167939,
+    "web": 0.02900763358778626,
+    "none": 0.0
+   },
+   "scores": {
+    "firstorder": {
+     "overlap": 0.17862595419847327,
+     "share_of_map": 0.16787034273147583,
+     "score_only_own": 0.6812267657992565,
+     "map_only_own": 0.1979553903345725
+    },
+    "gradnorm": {
+     "overlap": 0.08702290076335878,
+     "share_of_map": 0.09142281115055084,
+     "score_only_own": 0.2842809364548495,
+     "map_only_own": 0.3001672240802676
+    },
+    "snip": {
+     "overlap": 0.11297709923664122,
+     "share_of_map": 0.11873643845319748,
+     "score_only_own": 0.28141135972461273,
+     "map_only_own": 0.28657487091222034
+    },
+    "fisher": {
+     "overlap": 0.1435114503816794,
+     "share_of_map": 0.15533021092414856,
+     "score_only_own": 0.43137254901960786,
+     "map_only_own": 0.26827094474153296
+    },
+    "act_ratio_name": {
+     "overlap": 0.18167938931297709,
+     "share_of_map": 0.1527380645275116,
+     "score_only_own": 0.7481343283582089,
+     "map_only_own": 0.23880597014925373
+    },
+    "act_diff_name": {
+     "overlap": 0.24961832061068703,
+     "share_of_map": 0.18657642602920532,
+     "score_only_own": 0.5991861648016277,
+     "map_only_own": 0.20040691759918616
+    },
+    "act_z_name": {
+     "overlap": 0.08396946564885496,
+     "share_of_map": 0.07128509134054184,
+     "score_only_own": 0.5866666666666667,
+     "map_only_own": 0.28583333333333333
+    },
+    "act_ratio_name@base": {
+     "overlap": 0.021374045801526718,
+     "share_of_map": 0.019363917410373688,
+     "score_only_own": 0.05226209048361934,
+     "map_only_own": 0.3369734789391576
+    },
+    "act_diff_name@base": {
+     "overlap": 0.0183206106870229,
+     "share_of_map": 0.012405830435454845,
+     "score_only_own": 0.01010886469673406,
+     "map_only_own": 0.33981337480559876
+    },
+    "act_z_name@base": {
+     "overlap": 0.00916030534351145,
+     "share_of_map": 0.010053432546555996,
+     "score_only_own": 0.06086286594761171,
+     "map_only_own": 0.33513097072419107
+    },
+    "actchange_name": {
+     "overlap": 0.21068702290076335,
+     "share_of_map": 0.12263793498277664,
+     "score_only_own": 0.2736943907156673,
+     "map_only_own": 0.2678916827852998
+    },
+    "act_ratio_last": {
+     "overlap": 0.031297709923664124,
+     "share_of_map": 0.01832449994981289,
+     "score_only_own": 0.8849487785657998,
+     "map_only_own": 0.32308904649330183
+    },
+    "act_diff_last": {
+     "overlap": 0.024427480916030534,
+     "share_of_map": 0.014986725524067879,
+     "score_only_own": 0.7503912363067292,
+     "map_only_own": 0.325508607198748
+    },
+    "act_z_last": {
+     "overlap": 0.017557251908396947,
+     "share_of_map": 0.015083257108926773,
+     "score_only_own": 0.7536907536907537,
+     "map_only_own": 0.3247863247863248
+    },
+    "act_ratio_last@base": {
+     "overlap": 0.007633587786259542,
+     "share_of_map": 0.0107019804418087,
+     "score_only_own": 0.04846153846153846,
+     "map_only_own": 0.3353846153846154
+    },
+    "act_diff_last@base": {
+     "overlap": 0.0,
+     "share_of_map": 0.0005678081652149558,
+     "score_only_own": 0.004580152671755725,
+     "map_only_own": 0.33587786259541985
+    },
+    "act_z_last@base": {
+     "overlap": 0.006870229007633588,
+     "share_of_map": 0.00812610238790512,
+     "score_only_own": 0.0568793235972329,
+     "map_only_own": 0.3374327440430438
+    },
+    "actchange_last": {
+     "overlap": 0.0022900763358778627,
+     "share_of_map": 0.0027455626986920834,
+     "score_only_own": 0.08416220351951033,
+     "map_only_own": 0.3366488140780413
+    },
+    "act_ratio_answer": {
+     "overlap": 0.05725190839694656,
+     "share_of_map": 0.03326523303985596,
+     "score_only_own": 0.945748987854251,
+     "map_only_own": 0.3076923076923077
+    },
+    "act_diff_answer": {
+     "overlap": 0.06641221374045801,
+     "share_of_map": 0.046151671558618546,
+     "score_only_own": 0.8634505314799673,
+     "map_only_own": 0.3098937040065413
+    },
+    "act_z_answer": {
+     "overlap": 0.044274809160305344,
+     "share_of_map": 0.045126061886548996,
+     "score_only_own": 0.9353035143769968,
+     "map_only_own": 0.30990415335463256
+    },
+    "act_ratio_answer@base": {
+     "overlap": 0.030534351145038167,
+     "share_of_map": 0.042837291955947876,
+     "score_only_own": 0.05354330708661417,
+     "map_only_own": 0.33070866141732286
+    },
+    "act_diff_answer@base": {
+     "overlap": 0.016793893129770993,
+     "share_of_map": 0.03138075768947601,
+     "score_only_own": 0.016304347826086956,
+     "map_only_own": 0.3361801242236025
+    },
+    "act_z_answer@base": {
+     "overlap": 0.012213740458015267,
+     "share_of_map": 0.014211407862603664,
+     "score_only_own": 0.05255023183925812,
+     "map_only_own": 0.33462132921174653
+    },
+    "actchange_answer": {
+     "overlap": 0.016793893129770993,
+     "share_of_map": 0.011995603330433369,
+     "score_only_own": 0.09161490683229814,
+     "map_only_own": 0.3330745341614907
+    },
+    "dwnorm": {
+     "overlap": 0.08549618320610687,
+     "share_of_map": 0.060612283647060394,
+     "score_only_own": 0.18196994991652754,
+     "map_only_own": 0.32387312186978295
+    }
+   }
+  },
+  "name|4": {
+   "map_halves_overlap": 0.3450381679389313,
+   "best_possible": 0.45680907368659973,
+   "map_top_classes": {
+    "own": 0.2648854961832061,
+    "other_mask": 0.7045801526717558,
+    "web": 0.030534351145038167,
+    "none": 0.0
+   },
+   "scores": {
+    "firstorder": {
+     "overlap": 0.11908396946564885,
+     "share_of_map": 0.09050913900136948,
+     "score_only_own": 0.6351819757365684,
+     "map_only_own": 0.17850953206239167
+    },
+    "gradnorm": {
+     "overlap": 0.0732824427480916,
+     "share_of_map": 0.05953101068735123,
+     "score_only_own": 0.30230642504118616,
+     "map_only_own": 0.24299835255354202
+    },
+    "snip": {
+     "overlap": 0.083206106870229,
+     "share_of_map": 0.061889588832855225,
+     "score_only_own": 0.28143213988343047,
+     "map_only_own": 0.24313072439633637
+    },
+    "fisher": {
+     "overlap": 0.11374045801526718,
+     "share_of_map": 0.08532683551311493,
+     "score_only_own": 0.4788975021533161,
+     "map_only_own": 0.22049956933677864
+    },
+    "act_ratio_name": {
+     "overlap": 0.14885496183206107,
+     "share_of_map": 0.09233274310827255,
+     "score_only_own": 0.7300448430493274,
+     "map_only_own": 0.16502242152466368
+    },
+    "act_diff_name": {
+     "overlap": 0.19236641221374046,
+     "share_of_map": 0.11268693953752518,
+     "score_only_own": 0.6247637051039697,
+     "map_only_own": 0.15311909262759923
+    },
+    "act_z_name": {
+     "overlap": 0.08091603053435115,
+     "share_of_map": 0.056400448083877563,
+     "score_only_own": 0.6378737541528239,
+     "map_only_own": 0.21096345514950166
+    },
+    "act_ratio_name@base": {
+     "overlap": 0.021374045801526718,
+     "share_of_map": 0.013658626936376095,
+     "score_only_own": 0.05694227769110764,
+     "map_only_own": 0.26443057722308894
+    },
+    "act_diff_name@base": {
+     "overlap": 0.016793893129770993,
+     "share_of_map": 0.013404195196926594,
+     "score_only_own": 0.007763975155279503,
+     "map_only_own": 0.266304347826087
+    },
+    "act_z_name@base": {
+     "overlap": 0.01450381679389313,
+     "share_of_map": 0.008700933307409286,
+     "score_only_own": 0.06584043377226956,
+     "map_only_own": 0.26491092176607284
+    },
+    "actchange_name": {
+     "overlap": 0.21068702290076335,
+     "share_of_map": 0.11512912809848785,
+     "score_only_own": 0.2940038684719536,
+     "map_only_own": 0.2253384912959381
+    },
+    "act_ratio_last": {
+     "overlap": 0.03206106870229008,
+     "share_of_map": 0.024407710880041122,
+     "score_only_own": 0.8824921135646687,
+     "map_only_own": 0.25157728706624605
+    },
+    "act_diff_last": {
+     "overlap": 0.020610687022900764,
+     "share_of_map": 0.018117159605026245,
+     "score_only_own": 0.7443491816056118,
+     "map_only_own": 0.2603273577552611
+    },
+    "act_z_last": {
+     "overlap": 0.010687022900763359,
+     "share_of_map": 0.011281890794634819,
+     "score_only_own": 0.7199074074074074,
+     "map_only_own": 0.25848765432098764
+    },
+    "act_ratio_last@base": {
+     "overlap": 0.0015267175572519084,
+     "share_of_map": 0.0030670997221022844,
+     "score_only_own": 0.03211009174311927,
+     "map_only_own": 0.2652905198776758
+    },
+    "act_diff_last@base": {
+     "overlap": 0.0,
+     "share_of_map": 0.00046848226338624954,
+     "score_only_own": 0.0030534351145038168,
+     "map_only_own": 0.2648854961832061
+    },
+    "act_z_last@base": {
+     "overlap": 0.012213740458015267,
+     "share_of_map": 0.01015515811741352,
+     "score_only_own": 0.06723338485316847,
+     "map_only_own": 0.26661514683153015
+    },
+    "actchange_last": {
+     "overlap": 0.0015267175572519084,
+     "share_of_map": 0.002660267287865281,
+     "score_only_own": 0.06651376146788991,
+     "map_only_own": 0.2652905198776758
+    },
+    "act_ratio_answer": {
+     "overlap": 0.04351145038167939,
+     "share_of_map": 0.03628452867269516,
+     "score_only_own": 0.9353551476456504,
+     "map_only_own": 0.24022346368715083
+    },
+    "act_diff_answer": {
+     "overlap": 0.059541984732824425,
+     "share_of_map": 0.041304100304841995,
+     "score_only_own": 0.8612012987012987,
+     "map_only_own": 0.23782467532467533
+    },
+    "act_z_answer": {
+     "overlap": 0.04351145038167939,
+     "share_of_map": 0.03895273432135582,
+     "score_only_own": 0.951316839584996,
+     "map_only_own": 0.23144453312051078
+    },
+    "act_ratio_answer@base": {
+     "overlap": 0.028244274809160305,
+     "share_of_map": 0.02166944369673729,
+     "score_only_own": 0.05970149253731343,
+     "map_only_own": 0.2615868028279654
+    },
+    "act_diff_answer@base": {
+     "overlap": 0.009923664122137405,
+     "share_of_map": 0.00866373348981142,
+     "score_only_own": 0.01156515034695451,
+     "map_only_own": 0.26599845797995375
+    },
+    "act_z_answer@base": {
+     "overlap": 0.012213740458015267,
+     "share_of_map": 0.010483717545866966,
+     "score_only_own": 0.06646058732612056,
+     "map_only_own": 0.2635239567233385
+    },
+    "actchange_answer": {
+     "overlap": 0.02366412213740458,
+     "share_of_map": 0.014231116510927677,
+     "score_only_own": 0.09538702111024237,
+     "map_only_own": 0.2658326817826427
+    },
+    "dwnorm": {
+     "overlap": 0.09083969465648854,
+     "share_of_map": 0.05278598144650459,
+     "score_only_own": 0.10579345088161209,
+     "map_only_own": 0.28463476070528965
+    }
+   }
+  },
+  "name|5": {
+   "map_halves_overlap": 0.34580152671755726,
+   "best_possible": 0.48624634742736816,
+   "map_top_classes": {
+    "own": 0.21374045801526717,
+    "other_mask": 0.7412213740458016,
+    "web": 0.0450381679389313,
+    "none": 0.0
+   },
+   "scores": {
+    "firstorder": {
+     "overlap": 0.09083969465648854,
+     "share_of_map": 0.0940648689866066,
+     "score_only_own": 0.5927791771620488,
+     "map_only_own": 0.15113350125944586
+    },
+    "gradnorm": {
+     "overlap": 0.0984732824427481,
+     "share_of_map": 0.09410925209522247,
+     "score_only_own": 0.2853513971210838,
+     "map_only_own": 0.18797629127857748
+    },
+    "snip": {
+     "overlap": 0.12900763358778625,
+     "share_of_map": 0.14703814685344696,
+     "score_only_own": 0.27256792287467135,
+     "map_only_own": 0.19281332164767748
+    },
+    "fisher": {
+     "overlap": 0.11450381679389313,
+     "share_of_map": 0.12634539604187012,
+     "score_only_own": 0.5086206896551724,
+     "map_only_own": 0.17586206896551723
+    },
+    "act_ratio_name": {
+     "overlap": 0.1633587786259542,
+     "share_of_map": 0.11163878440856934,
+     "score_only_own": 0.8001824817518248,
+     "map_only_own": 0.14142335766423358
+    },
+    "act_diff_name": {
+     "overlap": 0.19770992366412213,
+     "share_of_map": 0.1275150626897812,
+     "score_only_own": 0.6898192197906755,
+     "map_only_own": 0.13891531874405327
+    },
+    "act_z_name": {
+     "overlap": 0.09312977099236641,
+     "share_of_map": 0.06232430040836334,
+     "score_only_own": 0.6691919191919192,
+     "map_only_own": 0.16077441077441076
+    },
+    "act_ratio_name@base": {
+     "overlap": 0.025190839694656488,
+     "share_of_map": 0.021232640370726585,
+     "score_only_own": 0.04463586530931871,
+     "map_only_own": 0.2153484729835552
+    },
+    "act_diff_name@base": {
+     "overlap": 0.012977099236641221,
+     "share_of_map": 0.010383552871644497,
+     "score_only_own": 0.010054137664346482,
+     "map_only_own": 0.21500386697602475
+    },
+    "act_z_name@base": {
+     "overlap": 0.01450381679389313,
+     "share_of_map": 0.01001092791557312,
+     "score_only_own": 0.07823392718822618,
+     "map_only_own": 0.21456235476374902
+    },
+    "actchange_name": {
+     "overlap": 0.24274809160305344,
+     "share_of_map": 0.1537807285785675,
+     "score_only_own": 0.3225806451612903,
+     "map_only_own": 0.19959677419354838
+    },
+    "act_ratio_last": {
+     "overlap": 0.02900763358778626,
+     "share_of_map": 0.020226912572979927,
+     "score_only_own": 0.910377358490566,
+     "map_only_own": 0.19732704402515724
+    },
+    "act_diff_last": {
+     "overlap": 0.022137404580152672,
+     "share_of_map": 0.01488626841455698,
+     "score_only_own": 0.7837626854020296,
+     "map_only_own": 0.20452771272443404
+    },
+    "act_z_last": {
+     "overlap": 0.01450381679389313,
+     "share_of_map": 0.013562585227191448,
+     "score_only_own": 0.7807900852052673,
+     "map_only_own": 0.203718048024787
+    },
+    "act_ratio_last@base": {
+     "overlap": 0.0053435114503816794,
+     "share_of_map": 0.00404746551066637,
+     "score_only_own": 0.02686108979278588,
+     "map_only_own": 0.21335379892555642
+    },
+    "act_diff_last@base": {
+     "overlap": 0.0,
+     "share_of_map": 0.00048737970064394176,
+     "score_only_own": 0.0053435114503816794,
+     "map_only_own": 0.21374045801526717
+    },
+    "act_z_last@base": {
+     "overlap": 0.0061068702290076335,
+     "share_of_map": 0.0069937207736074924,
+     "score_only_own": 0.05913978494623656,
+     "map_only_own": 0.21505376344086022
+    },
+    "actchange_last": {
+     "overlap": 0.0007633587786259542,
+     "share_of_map": 0.002194016007706523,
+     "score_only_own": 0.09549274255156608,
+     "map_only_own": 0.21390374331550802
+    },
+    "act_ratio_answer": {
+     "overlap": 0.05343511450381679,
+     "share_of_map": 0.03674989193677902,
+     "score_only_own": 0.9451612903225807,
+     "map_only_own": 0.1879032258064516
+    },
+    "act_diff_answer": {
+     "overlap": 0.07022900763358779,
+     "share_of_map": 0.04910800978541374,
+     "score_only_own": 0.8875205254515599,
+     "map_only_own": 0.18801313628899835
+    },
+    "act_z_answer": {
+     "overlap": 0.044274809160305344,
+     "share_of_map": 0.032406702637672424,
+     "score_only_own": 0.9552715654952076,
+     "map_only_own": 0.1853035143769968
+    },
+    "act_ratio_answer@base": {
+     "overlap": 0.028244274809160305,
+     "share_of_map": 0.028254026547074318,
+     "score_only_own": 0.06991358994501179,
+     "map_only_own": 0.21209740769835037
+    },
+    "act_diff_answer@base": {
+     "overlap": 0.00916030534351145,
+     "share_of_map": 0.01402718760073185,
+     "score_only_own": 0.006933744221879815,
+     "map_only_own": 0.21340523882896764
+    },
+    "act_z_answer@base": {
+     "overlap": 0.011450381679389313,
+     "share_of_map": 0.0090599674731493,
+     "score_only_own": 0.07335907335907337,
+     "map_only_own": 0.2138996138996139
+    },
+    "actchange_answer": {
+     "overlap": 0.022137404580152672,
+     "share_of_map": 0.014818048104643822,
+     "score_only_own": 0.09523809523809523,
+     "map_only_own": 0.21311475409836064
+    },
+    "dwnorm": {
+     "overlap": 0.08931297709923663,
+     "share_of_map": 0.06215216964483261,
+     "score_only_own": 0.09471919530595138,
+     "map_only_own": 0.22632020117351215
+    }
+   }
+  },
+  "last|0": {
+   "map_halves_overlap": 0.4305343511450382,
+   "best_possible": 0.48738303780555725,
+   "map_top_classes": {
+    "own": 0.2694656488549618,
+    "other_mask": 0.40458015267175573,
+    "web": 0.042748091603053436,
+    "none": 0.283206106870229
+   },
+   "scores": {
+    "firstorder": {
+     "overlap": 0.042748091603053436,
+     "share_of_map": 0.03032761998474598,
+     "score_only_own": 0.6690590111642744,
+     "map_only_own": 0.24401913875598086
+    },
+    "gradnorm": {
+     "overlap": 0.0984732824427481,
+     "share_of_map": 0.06868714094161987,
+     "score_only_own": 0.3640982218458933,
+     "map_only_own": 0.2277730736663844
+    },
+    "snip": {
+     "overlap": 0.07786259541984733,
+     "share_of_map": 0.050910767167806625,
+     "score_only_own": 0.37665562913907286,
+     "map_only_own": 0.2367549668874172
+    },
+    "fisher": {
+     "overlap": 0.2152671755725191,
+     "share_of_map": 0.17494846880435944,
+     "score_only_own": 0.5359922178988327,
+     "map_only_own": 0.14299610894941633
+    },
+    "act_ratio_name": {
+     "overlap": 0.10305343511450382,
+     "share_of_map": 0.051680292934179306,
+     "score_only_own": 0.7719148936170213,
+     "map_only_own": 0.19829787234042554
+    },
+    "act_diff_name": {
+     "overlap": 0.0984732824427481,
+     "share_of_map": 0.04741103574633598,
+     "score_only_own": 0.6960203217612193,
+     "map_only_own": 0.21253175275190517
+    },
+    "act_z_name": {
+     "overlap": 0.08931297709923663,
+     "share_of_map": 0.04949027672410011,
+     "score_only_own": 0.6680637049455155,
+     "map_only_own": 0.19865884325230512
+    },
+    "act_ratio_name@base": {
+     "overlap": 0.010687022900763359,
+     "share_of_map": 0.012796950526535511,
+     "score_only_own": 0.05324074074074074,
+     "map_only_own": 0.26851851851851855
+    },
+    "act_diff_name@base": {
+     "overlap": 0.026717557251908396,
+     "share_of_map": 0.026168303564190865,
+     "score_only_own": 0.014901960784313726,
+     "map_only_own": 0.27450980392156865
+    },
+    "act_z_name@base": {
+     "overlap": 0.009923664122137405,
+     "share_of_map": 0.027577834203839302,
+     "score_only_own": 0.06322282189668466,
+     "map_only_own": 0.2690824980724749
+    },
+    "actchange_name": {
+     "overlap": 0.04885496183206107,
+     "share_of_map": 0.02853679656982422,
+     "score_only_own": 0.37319422150882825,
+     "map_only_own": 0.26163723916532905
+    },
+    "act_ratio_last": {
+     "overlap": 0.21603053435114503,
+     "share_of_map": 0.11407037824392319,
+     "score_only_own": 0.8763388510223953,
+     "map_only_own": 0.08179162609542356
+    },
+    "act_diff_last": {
+     "overlap": 0.28015267175572517,
+     "share_of_map": 0.18198451399803162,
+     "score_only_own": 0.7454931071049841,
+     "map_only_own": 0.05090137857900318
+    },
+    "act_z_last": {
+     "overlap": 0.1717557251908397,
+     "share_of_map": 0.10120417177677155,
+     "score_only_own": 0.7364055299539171,
+     "map_only_own": 0.12442396313364056
+    },
+    "act_ratio_last@base": {
+     "overlap": 0.048091603053435114,
+     "share_of_map": 0.04699670523405075,
+     "score_only_own": 0.01764234161988773,
+     "map_only_own": 0.2718524458700882
+    },
+    "act_diff_last@base": {
+     "overlap": 0.07633587786259542,
+     "share_of_map": 0.09396924823522568,
+     "score_only_own": 0.005785123966942148,
+     "map_only_own": 0.28760330578512394
+    },
+    "act_z_last@base": {
+     "overlap": 0.025190839694656488,
+     "share_of_map": 0.01824944093823433,
+     "score_only_own": 0.06891151135473766,
+     "map_only_own": 0.2662490211433046
+    },
+    "actchange_last": {
+     "overlap": 0.14885496183206107,
+     "share_of_map": 0.17459021508693695,
+     "score_only_own": 0.06367713004484304,
+     "map_only_own": 0.2699551569506726
+    },
+    "act_ratio_answer": {
+     "overlap": 0.21374045801526717,
+     "share_of_map": 0.10760615020990372,
+     "score_only_own": 0.9359223300970874,
+     "map_only_own": 0.08932038834951456
+    },
+    "act_diff_answer": {
+     "overlap": 0.22519083969465647,
+     "share_of_map": 0.11662457138299942,
+     "score_only_own": 0.8177339901477833,
+     "map_only_own": 0.08472906403940887
+    },
+    "act_z_answer": {
+     "overlap": 0.17099236641221374,
+     "share_of_map": 0.08949565142393112,
+     "score_only_own": 0.8839779005524862,
+     "map_only_own": 0.11878453038674033
+    },
+    "act_ratio_answer@base": {
+     "overlap": 0.017557251908396947,
+     "share_of_map": 0.01996355503797531,
+     "score_only_own": 0.07381507381507381,
+     "map_only_own": 0.2703962703962704
+    },
+    "act_diff_answer@base": {
+     "overlap": 0.050381679389312976,
+     "share_of_map": 0.06413260847330093,
+     "score_only_own": 0.027331189710610933,
+     "map_only_own": 0.2765273311897106
+    },
+    "act_z_answer@base": {
+     "overlap": 0.004580152671755725,
+     "share_of_map": 0.005455097649246454,
+     "score_only_own": 0.06978527607361963,
+     "map_only_own": 0.2691717791411043
+    },
+    "actchange_answer": {
+     "overlap": 0.11374045801526718,
+     "share_of_map": 0.10802952200174332,
+     "score_only_own": 0.11369509043927649,
+     "map_only_own": 0.268733850129199
+    },
+    "dwnorm": {
+     "overlap": 0.0,
+     "share_of_map": 0.0009836375247687101,
+     "score_only_own": 0.20534351145038168,
+     "map_only_own": 0.2694656488549618
+    }
+   }
+  },
+  "last|1": {
+   "map_halves_overlap": 0.44274809160305345,
+   "best_possible": 0.49832794070243835,
+   "map_top_classes": {
+    "own": 0.2183206106870229,
+    "other_mask": 0.43587786259541983,
+    "web": 0.03740458015267176,
+    "none": 0.3083969465648855
+   },
+   "scores": {
+    "firstorder": {
+     "overlap": 0.01450381679389313,
+     "share_of_map": 0.008996781893074512,
+     "score_only_own": 0.7459333849728892,
+     "map_only_own": 0.20759101471727343
+    },
+    "gradnorm": {
+     "overlap": 0.048091603053435114,
+     "share_of_map": 0.03188694640994072,
+     "score_only_own": 0.3271852445870088,
+     "map_only_own": 0.20769847634322375
+    },
+    "snip": {
+     "overlap": 0.03740458015267176,
+     "share_of_map": 0.021792251616716385,
+     "score_only_own": 0.3370340999206979,
+     "map_only_own": 0.21173671689135606
+    },
+    "fisher": {
+     "overlap": 0.15267175572519084,
+     "share_of_map": 0.12635208666324615,
+     "score_only_own": 0.4990990990990991,
+     "map_only_own": 0.14324324324324325
+    },
+    "act_ratio_name": {
+     "overlap": 0.09923664122137404,
+     "share_of_map": 0.04927996173501015,
+     "score_only_own": 0.7550847457627119,
+     "map_only_own": 0.14576271186440679
+    },
+    "act_diff_name": {
+     "overlap": 0.07786259541984733,
+     "share_of_map": 0.040085937827825546,
+     "score_only_own": 0.6283112582781457,
+     "map_only_own": 0.1771523178807947
+    },
+    "act_z_name": {
+     "overlap": 0.0916030534351145,
+     "share_of_map": 0.04645061865448952,
+     "score_only_own": 0.6092436974789915,
+     "map_only_own": 0.1411764705882353
+    },
+    "act_ratio_name@base": {
+     "overlap": 0.01450381679389313,
+     "share_of_map": 0.012911099940538406,
+     "score_only_own": 0.05964368706429125,
+     "map_only_own": 0.21766072811773818
+    },
+    "act_diff_name@base": {
+     "overlap": 0.0366412213740458,
+     "share_of_map": 0.026634246110916138,
+     "score_only_own": 0.01664025356576862,
+     "map_only_own": 0.22424722662440572
+    },
+    "act_z_name@base": {
+     "overlap": 0.00916030534351145,
+     "share_of_map": 0.010126318782567978,
+     "score_only_own": 0.0724191063174114,
+     "map_only_own": 0.2172573189522342
+    },
+    "actchange_name": {
+     "overlap": 0.029770992366412213,
+     "share_of_map": 0.021541068330407143,
+     "score_only_own": 0.3217938630999213,
+     "map_only_own": 0.2218725413060582
+    },
+    "act_ratio_last": {
+     "overlap": 0.20763358778625954,
+     "share_of_map": 0.11268311738967896,
+     "score_only_own": 0.825626204238921,
+     "map_only_own": 0.04046242774566474
+    },
+    "act_diff_last": {
+     "overlap": 0.2580152671755725,
+     "share_of_map": 0.17426417768001556,
+     "score_only_own": 0.6790123456790124,
+     "map_only_own": 0.03292181069958848
+    },
+    "act_z_last": {
+     "overlap": 0.17022900763358778,
+     "share_of_map": 0.09403710067272186,
+     "score_only_own": 0.6237350505979761,
+     "map_only_own": 0.06623735050597976
+    },
+    "act_ratio_last@base": {
+     "overlap": 0.048091603053435114,
+     "share_of_map": 0.0419805534183979,
+     "score_only_own": 0.02566158781074579,
+     "map_only_own": 0.22213311948676825
+    },
+    "act_diff_last@base": {
+     "overlap": 0.07404580152671755,
+     "share_of_map": 0.07468116283416748,
+     "score_only_own": 0.005770816158285243,
+     "map_only_own": 0.23248145094806266
+    },
+    "act_z_last@base": {
+     "overlap": 0.010687022900763359,
+     "share_of_map": 0.009214323945343494,
+     "score_only_own": 0.07175925925925926,
+     "map_only_own": 0.2175925925925926
+    },
+    "actchange_last": {
+     "overlap": 0.15114503816793892,
+     "share_of_map": 0.1550060212612152,
+     "score_only_own": 0.07464028776978417,
+     "map_only_own": 0.22032374100719423
+    },
+    "act_ratio_answer": {
+     "overlap": 0.1946564885496183,
+     "share_of_map": 0.10142873227596283,
+     "score_only_own": 0.9184834123222749,
+     "map_only_own": 0.05402843601895735
+    },
+    "act_diff_answer": {
+     "overlap": 0.19770992366412213,
+     "share_of_map": 0.10543432831764221,
+     "score_only_own": 0.8249286393910561,
+     "map_only_own": 0.05994291151284491
+    },
+    "act_z_answer": {
+     "overlap": 0.16564885496183207,
+     "share_of_map": 0.09068558365106583,
+     "score_only_own": 0.9048490393412626,
+     "map_only_own": 0.06312900274473925
+    },
+    "act_ratio_answer@base": {
+     "overlap": 0.025954198473282442,
+     "share_of_map": 0.020498936995863914,
+     "score_only_own": 0.052507836990595615,
+     "map_only_own": 0.21865203761755486
+    },
+    "act_diff_answer@base": {
+     "overlap": 0.061068702290076333,
+     "share_of_map": 0.06137477606534958,
+     "score_only_own": 0.01056910569105691,
+     "map_only_own": 0.23008130081300812
+    },
+    "act_z_answer@base": {
+     "overlap": 0.011450381679389313,
+     "share_of_map": 0.011316482909023762,
+     "score_only_own": 0.06332046332046332,
+     "map_only_own": 0.22007722007722008
+    },
+    "actchange_answer": {
+     "overlap": 0.11221374045801527,
+     "share_of_map": 0.10387196391820908,
+     "score_only_own": 0.1057609630266552,
+     "map_only_own": 0.22699914015477213
+    },
+    "dwnorm": {
+     "overlap": 0.0022900763358778627,
+     "share_of_map": 0.0018074397230520844,
+     "score_only_own": 0.20657995409334354,
+     "map_only_own": 0.21882172915072687
+    }
+   }
+  },
+  "last|2": {
+   "map_halves_overlap": 0.3969465648854962,
+   "best_possible": 0.4748219847679138,
+   "map_top_classes": {
+    "own": 0.28931297709923665,
+    "other_mask": 0.39236641221374047,
+    "web": 0.03435114503816794,
+    "none": 0.28396946564885495
+   },
+   "scores": {
+    "firstorder": {
+     "overlap": 0.01603053435114504,
+     "share_of_map": 0.02227061800658703,
+     "score_only_own": 0.8076027928626842,
+     "map_only_own": 0.27773467804499613
+    },
+    "gradnorm": {
+     "overlap": 0.05801526717557252,
+     "share_of_map": 0.0522572323679924,
+     "score_only_own": 0.3371150729335494,
+     "map_only_own": 0.27228525121555913
+    },
+    "snip": {
+     "overlap": 0.04045801526717557,
+     "share_of_map": 0.03954485058784485,
+     "score_only_own": 0.33969769291964996,
+     "map_only_own": 0.27844073190135243
+    },
+    "fisher": {
+     "overlap": 0.183206106870229,
+     "share_of_map": 0.14100037515163422,
+     "score_only_own": 0.45514018691588787,
+     "map_only_own": 0.19626168224299065
+    },
+    "act_ratio_name": {
+     "overlap": 0.1267175572519084,
+     "share_of_map": 0.07277829200029373,
+     "score_only_own": 0.7832167832167832,
+     "map_only_own": 0.20192307692307693
+    },
+    "act_diff_name": {
+     "overlap": 0.10458015267175573,
+     "share_of_map": 0.06813997030258179,
+     "score_only_own": 0.670929241261722,
+     "map_only_own": 0.23273657289002558
+    },
+    "act_z_name": {
+     "overlap": 0.11145038167938931,
+     "share_of_map": 0.06358310580253601,
+     "score_only_own": 0.6572164948453608,
+     "map_only_own": 0.20017182130584193
+    },
+    "act_ratio_name@base": {
+     "overlap": 0.003816793893129771,
+     "share_of_map": 0.0035397487226873636,
+     "score_only_own": 0.07203065134099616,
+     "map_only_own": 0.28735632183908044
+    },
+    "act_diff_name@base": {
+     "overlap": 0.02366412213740458,
+     "share_of_map": 0.026343636214733124,
+     "score_only_own": 0.017200938232994525,
+     "map_only_own": 0.29319781078967944
+    },
+    "act_z_name@base": {
+     "overlap": 0.0015267175572519084,
+     "share_of_map": 0.0041656228713691235,
+     "score_only_own": 0.07339449541284404,
+     "map_only_own": 0.2897553516819572
+    },
+    "actchange_name": {
+     "overlap": 0.04045801526717557,
+     "share_of_map": 0.031039997935295105,
+     "score_only_own": 0.315035799522673,
+     "map_only_own": 0.2903739061256961
+    },
+    "act_ratio_last": {
+     "overlap": 0.233587786259542,
+     "share_of_map": 0.14155785739421844,
+     "score_only_own": 0.9043824701195219,
+     "map_only_own": 0.0946215139442231
+    },
+    "act_diff_last": {
+     "overlap": 0.29465648854961835,
+     "share_of_map": 0.19182799756526947,
+     "score_only_own": 0.7619047619047619,
+     "map_only_own": 0.05735930735930736
+    },
+    "act_z_last": {
+     "overlap": 0.18778625954198475,
+     "share_of_map": 0.11433109641075134,
+     "score_only_own": 0.7368421052631579,
+     "map_only_own": 0.12781954887218044
+    },
+    "act_ratio_last@base": {
+     "overlap": 0.050381679389312976,
+     "share_of_map": 0.05485037714242935,
+     "score_only_own": 0.02009646302250804,
+     "map_only_own": 0.2982315112540193
+    },
+    "act_diff_last@base": {
+     "overlap": 0.09083969465648854,
+     "share_of_map": 0.10831791162490845,
+     "score_only_own": 0.0025188916876574307,
+     "map_only_own": 0.3148614609571788
+    },
+    "act_z_last@base": {
+     "overlap": 0.0183206106870229,
+     "share_of_map": 0.019714392721652985,
+     "score_only_own": 0.06687402799377916,
+     "map_only_own": 0.2900466562986003
+    },
+    "actchange_last": {
+     "overlap": 0.16030534351145037,
+     "share_of_map": 0.1539764255285263,
+     "score_only_own": 0.07636363636363637,
+     "map_only_own": 0.2872727272727273
+    },
+    "act_ratio_answer": {
+     "overlap": 0.2267175572519084,
+     "share_of_map": 0.13310617208480835,
+     "score_only_own": 0.9220138203356367,
+     "map_only_own": 0.1016781836130306
+    },
+    "act_diff_answer": {
+     "overlap": 0.23435114503816795,
+     "share_of_map": 0.145858496427536,
+     "score_only_own": 0.839481555333998,
+     "map_only_own": 0.1016949152542373
+    },
+    "act_z_answer": {
+     "overlap": 0.19312977099236642,
+     "share_of_map": 0.1186596006155014,
+     "score_only_own": 0.9318826868495743,
+     "map_only_own": 0.11920529801324503
+    },
+    "act_ratio_answer@base": {
+     "overlap": 0.029770992366412213,
+     "share_of_map": 0.026286331936717033,
+     "score_only_own": 0.04956726986624705,
+     "map_only_own": 0.29189614476789927
+    },
+    "act_diff_answer@base": {
+     "overlap": 0.0732824427480916,
+     "share_of_map": 0.07586841285228729,
+     "score_only_own": 0.004942339373970346,
+     "map_only_own": 0.30807248764415157
+    },
+    "act_z_answer@base": {
+     "overlap": 0.01450381679389313,
+     "share_of_map": 0.014234468340873718,
+     "score_only_own": 0.052672347017815646,
+     "map_only_own": 0.2881487219209915
+    },
+    "actchange_answer": {
+     "overlap": 0.1099236641221374,
+     "share_of_map": 0.09851536899805069,
+     "score_only_own": 0.08404802744425385,
+     "map_only_own": 0.30102915951972553
+    },
+    "dwnorm": {
+     "overlap": 0.0022900763358778627,
+     "share_of_map": 0.002002779161557555,
+     "score_only_own": 0.18668706962509563,
+     "map_only_own": 0.2899770466717674
+    }
+   }
+  },
+  "last|3": {
+   "map_halves_overlap": 0.4488549618320611,
+   "best_possible": 0.46280932426452637,
+   "map_top_classes": {
+    "own": 0.24274809160305344,
+    "other_mask": 0.41908396946564885,
+    "web": 0.04122137404580153,
+    "none": 0.2969465648854962
+   },
+   "scores": {
+    "firstorder": {
+     "overlap": 0.022137404580152672,
+     "share_of_map": 0.015540455467998981,
+     "score_only_own": 0.7275565964090555,
+     "map_only_own": 0.2263856362217018
+    },
+    "gradnorm": {
+     "overlap": 0.03816793893129771,
+     "share_of_map": 0.030966641381382942,
+     "score_only_own": 0.30714285714285716,
+     "map_only_own": 0.2253968253968254
+    },
+    "snip": {
+     "overlap": 0.031297709923664124,
+     "share_of_map": 0.02234296314418316,
+     "score_only_own": 0.3191489361702128,
+     "map_only_own": 0.22773837667454688
+    },
+    "fisher": {
+     "overlap": 0.1465648854961832,
+     "share_of_map": 0.11706285178661346,
+     "score_only_own": 0.4293381037567084,
+     "map_only_own": 0.15652951699463327
+    },
+    "act_ratio_name": {
+     "overlap": 0.09465648854961832,
+     "share_of_map": 0.04531784728169441,
+     "score_only_own": 0.7318718381112985,
+     "map_only_own": 0.16863406408094436
+    },
+    "act_diff_name": {
+     "overlap": 0.05877862595419847,
+     "share_of_map": 0.03034769743680954,
+     "score_only_own": 0.6196269261962692,
+     "map_only_own": 0.20275750202757503
+    },
+    "act_z_name": {
+     "overlap": 0.07938931297709924,
+     "share_of_map": 0.040549635887145996,
+     "score_only_own": 0.5787728026533997,
+     "map_only_own": 0.17827529021558872
+    },
+    "act_ratio_name@base": {
+     "overlap": 0.011450381679389313,
+     "share_of_map": 0.00978381559252739,
+     "score_only_own": 0.054826254826254826,
+     "map_only_own": 0.24247104247104248
+    },
+    "act_diff_name@base": {
+     "overlap": 0.02900763358778626,
+     "share_of_map": 0.02978908084332943,
+     "score_only_own": 0.01179245283018868,
+     "map_only_own": 0.24921383647798742
+    },
+    "act_z_name@base": {
+     "overlap": 0.013740458015267175,
+     "share_of_map": 0.011497916653752327,
+     "score_only_own": 0.06269349845201239,
+     "map_only_own": 0.24380804953560373
+    },
+    "actchange_name": {
+     "overlap": 0.03435114503816794,
+     "share_of_map": 0.021243460476398468,
+     "score_only_own": 0.3391304347826087,
+     "map_only_own": 0.23794466403162054
+    },
+    "act_ratio_last": {
+     "overlap": 0.19236641221374046,
+     "share_of_map": 0.1112712174654007,
+     "score_only_own": 0.8601134215500945,
+     "map_only_own": 0.07088846880907372
+    },
+    "act_diff_last": {
+     "overlap": 0.25572519083969464,
+     "share_of_map": 0.15284797549247742,
+     "score_only_own": 0.718974358974359,
+     "map_only_own": 0.036923076923076927
+    },
+    "act_z_last": {
+     "overlap": 0.15648854961832062,
+     "share_of_map": 0.09291277080774307,
+     "score_only_own": 0.7149321266968326,
+     "map_only_own": 0.10497737556561086
+    },
+    "act_ratio_last@base": {
+     "overlap": 0.04122137404580153,
+     "share_of_map": 0.046950675547122955,
+     "score_only_own": 0.04856687898089172,
+     "map_only_own": 0.2484076433121019
+    },
+    "act_diff_last@base": {
+     "overlap": 0.07709923664122137,
+     "share_of_map": 0.08577758818864822,
+     "score_only_own": 0.0041356492969396195,
+     "map_only_own": 0.26220016542597185
+    },
+    "act_z_last@base": {
+     "overlap": 0.006870229007633588,
+     "share_of_map": 0.006580264773219824,
+     "score_only_own": 0.056110684089162186,
+     "map_only_own": 0.24289008455034589
+    },
+    "actchange_last": {
+     "overlap": 0.1534351145038168,
+     "share_of_map": 0.14502853155136108,
+     "score_only_own": 0.05320108205590622,
+     "map_only_own": 0.24075743913435527
+    },
+    "act_ratio_answer": {
+     "overlap": 0.1969465648854962,
+     "share_of_map": 0.10899018496274948,
+     "score_only_own": 0.9306083650190115,
+     "map_only_own": 0.0655893536121673
+    },
+    "act_diff_answer": {
+     "overlap": 0.20305343511450383,
+     "share_of_map": 0.11484278738498688,
+     "score_only_own": 0.8333333333333334,
+     "map_only_own": 0.06800766283524905
+    },
+    "act_z_answer": {
+     "overlap": 0.17022900763358778,
+     "share_of_map": 0.09712323546409607,
+     "score_only_own": 0.9199632014719411,
+     "map_only_own": 0.08739650413983441
+    },
+    "act_ratio_answer@base": {
+     "overlap": 0.0183206106870229,
+     "share_of_map": 0.02146160788834095,
+     "score_only_own": 0.06531881804043546,
+     "map_only_own": 0.24416796267496113
+    },
+    "act_diff_answer@base": {
+     "overlap": 0.05343511450381679,
+     "share_of_map": 0.06427427381277084,
+     "score_only_own": 0.016935483870967744,
+     "map_only_own": 0.2508064516129032
+    },
+    "act_z_answer@base": {
+     "overlap": 0.006870229007633588,
+     "share_of_map": 0.0085170678794384,
+     "score_only_own": 0.0568793235972329,
+     "map_only_own": 0.2436587240584166
+    },
+    "actchange_answer": {
+     "overlap": 0.10305343511450382,
+     "share_of_map": 0.09019321948289871,
+     "score_only_own": 0.09191489361702128,
+     "map_only_own": 0.2527659574468085
+    },
+    "dwnorm": {
+     "overlap": 0.0007633587786259542,
+     "share_of_map": 0.0012825927697122097,
+     "score_only_own": 0.20626432391138275,
+     "map_only_own": 0.24293353705118412
+    }
+   }
+  },
+  "last|4": {
+   "map_halves_overlap": 0.45267175572519086,
+   "best_possible": 0.46263617277145386,
+   "map_top_classes": {
+    "own": 0.2603053435114504,
+    "other_mask": 0.44732824427480916,
+    "web": 0.03587786259541985,
+    "none": 0.2564885496183206
+   },
+   "scores": {
+    "firstorder": {
+     "overlap": 0.019083969465648856,
+     "share_of_map": 0.013310214504599571,
+     "score_only_own": 0.6638132295719844,
+     "map_only_own": 0.2490272373540856
+    },
+    "gradnorm": {
+     "overlap": 0.06641221374045801,
+     "share_of_map": 0.06110969930887222,
+     "score_only_own": 0.3041700735895339,
+     "map_only_own": 0.2403924775143091
+    },
+    "snip": {
+     "overlap": 0.05114503816793893,
+     "share_of_map": 0.05587350204586983,
+     "score_only_own": 0.28640386162510056,
+     "map_only_own": 0.24456958970233306
+    },
+    "fisher": {
+     "overlap": 0.1648854961832061,
+     "share_of_map": 0.11528173089027405,
+     "score_only_own": 0.44972577696526506,
+     "map_only_own": 0.170018281535649
+    },
+    "act_ratio_name": {
+     "overlap": 0.10763358778625955,
+     "share_of_map": 0.06098368391394615,
+     "score_only_own": 0.7305389221556886,
+     "map_only_own": 0.1864841745081266
+    },
+    "act_diff_name": {
+     "overlap": 0.083206106870229,
+     "share_of_map": 0.05205513909459114,
+     "score_only_own": 0.6361365528726062,
+     "map_only_own": 0.21565362198168192
+    },
+    "act_z_name": {
+     "overlap": 0.0916030534351145,
+     "share_of_map": 0.04870960861444473,
+     "score_only_own": 0.6235294117647059,
+     "map_only_own": 0.1865546218487395
+    },
+    "act_ratio_name@base": {
+     "overlap": 0.008396946564885497,
+     "share_of_map": 0.00891024712473154,
+     "score_only_own": 0.061585835257890686,
+     "map_only_own": 0.2617397998460354
+    },
+    "act_diff_name@base": {
+     "overlap": 0.038931297709923665,
+     "share_of_map": 0.03815874084830284,
+     "score_only_own": 0.007942811755361398,
+     "map_only_own": 0.2676727561556791
+    },
+    "act_z_name@base": {
+     "overlap": 0.006870229007633588,
+     "share_of_map": 0.007217246573418379,
+     "score_only_own": 0.06840891621829362,
+     "map_only_own": 0.26133743274404303
+    },
+    "actchange_name": {
+     "overlap": 0.04122137404580153,
+     "share_of_map": 0.033870331943035126,
+     "score_only_own": 0.3192675159235669,
+     "map_only_own": 0.25796178343949044
+    },
+    "act_ratio_last": {
+     "overlap": 0.2129770992366412,
+     "share_of_map": 0.10968941450119019,
+     "score_only_own": 0.8661493695441319,
+     "map_only_own": 0.08438409311348205
+    },
+    "act_diff_last": {
+     "overlap": 0.2824427480916031,
+     "share_of_map": 0.1748843789100647,
+     "score_only_own": 0.7223404255319149,
+     "map_only_own": 0.05531914893617021
+    },
+    "act_z_last": {
+     "overlap": 0.17022900763358778,
+     "share_of_map": 0.08291946351528168,
+     "score_only_own": 0.671573137074517,
+     "map_only_own": 0.11591536338546458
+    },
+    "act_ratio_last@base": {
+     "overlap": 0.03816793893129771,
+     "share_of_map": 0.03972187638282776,
+     "score_only_own": 0.026984126984126985,
+     "map_only_own": 0.2642857142857143
+    },
+    "act_diff_last@base": {
+     "overlap": 0.07404580152671755,
+     "share_of_map": 0.0745781660079956,
+     "score_only_own": 0.0016488046166529267,
+     "map_only_own": 0.27947238252267104
+    },
+    "act_z_last@base": {
+     "overlap": 0.007633587786259542,
+     "share_of_map": 0.007665514014661312,
+     "score_only_own": 0.06769230769230769,
+     "map_only_own": 0.26153846153846155
+    },
+    "actchange_last": {
+     "overlap": 0.15114503816793892,
+     "share_of_map": 0.15056312084197998,
+     "score_only_own": 0.044064748201438846,
+     "map_only_own": 0.27248201438848924
+    },
+    "act_ratio_answer": {
+     "overlap": 0.2083969465648855,
+     "share_of_map": 0.10553430020809174,
+     "score_only_own": 0.9315332690453231,
+     "map_only_own": 0.085824493731919
+    },
+    "act_diff_answer": {
+     "overlap": 0.21908396946564884,
+     "share_of_map": 0.1107853353023529,
+     "score_only_own": 0.8406647116324536,
+     "map_only_own": 0.08406647116324535
+    },
+    "act_z_answer": {
+     "overlap": 0.17938931297709923,
+     "share_of_map": 0.08673977851867676,
+     "score_only_own": 0.9432558139534883,
+     "map_only_own": 0.0986046511627907
+    },
+    "act_ratio_answer@base": {
+     "overlap": 0.022137404580152672,
+     "share_of_map": 0.01861528865993023,
+     "score_only_own": 0.06401249024199844,
+     "map_only_own": 0.25995316159250587
+    },
+    "act_diff_answer@base": {
+     "overlap": 0.044274809160305344,
+     "share_of_map": 0.048270612955093384,
+     "score_only_own": 0.010383386581469648,
+     "map_only_own": 0.26916932907348246
+    },
+    "act_z_answer@base": {
+     "overlap": 0.013740458015267175,
+     "share_of_map": 0.012841579504311085,
+     "score_only_own": 0.06656346749226007,
+     "map_only_own": 0.2592879256965944
+    },
+    "actchange_answer": {
+     "overlap": 0.1083969465648855,
+     "share_of_map": 0.0995921716094017,
+     "score_only_own": 0.0898972602739726,
+     "map_only_own": 0.2714041095890411
+    },
+    "dwnorm": {
+     "overlap": 0.0007633587786259542,
+     "share_of_map": 0.001600527437403798,
+     "score_only_own": 0.10236822001527884,
+     "map_only_own": 0.2605042016806723
+    }
+   }
+  },
+  "last|5": {
+   "map_halves_overlap": 0.4580152671755725,
+   "best_possible": 0.473821759223938,
+   "map_top_classes": {
+    "own": 0.2534351145038168,
+    "other_mask": 0.3969465648854962,
+    "web": 0.04122137404580153,
+    "none": 0.3083969465648855
+   },
+   "scores": {
+    "firstorder": {
+     "overlap": 0.012977099236641221,
+     "share_of_map": 0.013292733579874039,
+     "score_only_own": 0.6109822119102861,
+     "map_only_own": 0.24439288476411447
+    },
+    "gradnorm": {
+     "overlap": 0.05801526717557252,
+     "share_of_map": 0.06473704427480698,
+     "score_only_own": 0.28363047001620745,
+     "map_only_own": 0.2325769854132901
+    },
+    "snip": {
+     "overlap": 0.03587786259541985,
+     "share_of_map": 0.044783592224121094,
+     "score_only_own": 0.26920031670625494,
+     "map_only_own": 0.23832145684877276
+    },
+    "fisher": {
+     "overlap": 0.16106870229007633,
+     "share_of_map": 0.13196684420108795,
+     "score_only_own": 0.46496815286624205,
+     "map_only_own": 0.1610555050045496
+    },
+    "act_ratio_name": {
+     "overlap": 0.08702290076335878,
+     "share_of_map": 0.04607543721795082,
+     "score_only_own": 0.7474916387959866,
+     "map_only_own": 0.18729096989966554
+    },
+    "act_diff_name": {
+     "overlap": 0.07022900763358779,
+     "share_of_map": 0.036646947264671326,
+     "score_only_own": 0.638752052545156,
+     "map_only_own": 0.20607553366174056
+    },
+    "act_z_name": {
+     "overlap": 0.0916030534351145,
+     "share_of_map": 0.04983813315629959,
+     "score_only_own": 0.6436974789915967,
+     "map_only_own": 0.17983193277310924
+    },
+    "act_ratio_name@base": {
+     "overlap": 0.009923664122137405,
+     "share_of_map": 0.008933301083743572,
+     "score_only_own": 0.04548959136468774,
+     "map_only_own": 0.2536622976098689
+    },
+    "act_diff_name@base": {
+     "overlap": 0.04122137404580153,
+     "share_of_map": 0.036491647362709045,
+     "score_only_own": 0.009554140127388535,
+     "map_only_own": 0.2619426751592357
+    },
+    "act_z_name@base": {
+     "overlap": 0.012977099236641221,
+     "share_of_map": 0.013967110775411129,
+     "score_only_own": 0.0765661252900232,
+     "map_only_own": 0.2529002320185615
+    },
+    "actchange_name": {
+     "overlap": 0.03206106870229008,
+     "share_of_map": 0.01719745807349682,
+     "score_only_own": 0.30757097791798105,
+     "map_only_own": 0.25236593059936907
+    },
+    "act_ratio_last": {
+     "overlap": 0.20458015267175572,
+     "share_of_map": 0.1087818443775177,
+     "score_only_own": 0.8915547024952015,
+     "map_only_own": 0.0710172744721689
+    },
+    "act_diff_last": {
+     "overlap": 0.2603053435114504,
+     "share_of_map": 0.16089847683906555,
+     "score_only_own": 0.7471620227038184,
+     "map_only_own": 0.03508771929824561
+    },
+    "act_z_last": {
+     "overlap": 0.16946564885496182,
+     "share_of_map": 0.09291159361600876,
+     "score_only_own": 0.7417279411764706,
+     "map_only_own": 0.10477941176470588
+    },
+    "act_ratio_last@base": {
+     "overlap": 0.044274809160305344,
+     "share_of_map": 0.057963769882917404,
+     "score_only_own": 0.027156549520766772,
+     "map_only_own": 0.26277955271565495
+    },
+    "act_diff_last@base": {
+     "overlap": 0.07633587786259542,
+     "share_of_map": 0.08087404817342758,
+     "score_only_own": 0.0024793388429752068,
+     "map_only_own": 0.27107438016528923
+    },
+    "act_z_last@base": {
+     "overlap": 0.01450381679389313,
+     "share_of_map": 0.012640419416129589,
+     "score_only_own": 0.05731990704879938,
+     "map_only_own": 0.25484120836560803
+    },
+    "actchange_last": {
+     "overlap": 0.1534351145038168,
+     "share_of_map": 0.14487376809120178,
+     "score_only_own": 0.06582506762849413,
+     "map_only_own": 0.25247971145175835
+    },
+    "act_ratio_answer": {
+     "overlap": 0.1801526717557252,
+     "share_of_map": 0.09428447484970093,
+     "score_only_own": 0.9199255121042831,
+     "map_only_own": 0.09404096834264432
+    },
+    "act_diff_answer": {
+     "overlap": 0.19618320610687023,
+     "share_of_map": 0.1051521971821785,
+     "score_only_own": 0.8452041785375118,
+     "map_only_own": 0.08547008547008547
+    },
+    "act_z_answer": {
+     "overlap": 0.16030534351145037,
+     "share_of_map": 0.08455802500247955,
+     "score_only_own": 0.9409090909090909,
+     "map_only_own": 0.11181818181818182
+    },
+    "act_ratio_answer@base": {
+     "overlap": 0.01450381679389313,
+     "share_of_map": 0.01777496188879013,
+     "score_only_own": 0.07358636715724244,
+     "map_only_own": 0.25406661502711075
+    },
+    "act_diff_answer@base": {
+     "overlap": 0.055725190839694655,
+     "share_of_map": 0.05033714324235916,
+     "score_only_own": 0.00889248181083266,
+     "map_only_own": 0.2675828617623282
+    },
+    "act_z_answer@base": {
+     "overlap": 0.00916030534351145,
+     "share_of_map": 0.007770482450723648,
+     "score_only_own": 0.07318952234206472,
+     "map_only_own": 0.25346687211093993
+    },
+    "actchange_answer": {
+     "overlap": 0.10305343511450382,
+     "share_of_map": 0.08876696228981018,
+     "score_only_own": 0.0902127659574468,
+     "map_only_own": 0.2629787234042553
+    },
+    "dwnorm": {
+     "overlap": 0.0007633587786259542,
+     "share_of_map": 0.0015073360409587622,
+     "score_only_own": 0.0932009167303285,
+     "map_only_own": 0.25286478227654696
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,165 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:40,  4.42it/s]Loading weights:  39%|███▉      | 70/179 [00:00<00:00, 229.87it/s]Loading weights:  57%|█████▋    | 102/179 [00:00<00:00, 258.69it/s]Loading weights:  74%|███████▍  | 133/179 [00:00<00:00, 274.35it/s]Loading weights:  93%|█████████▎| 166/179 [00:00<00:00, 282.32it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 257.36it/s]
+runC field: 600 pairs, 306 people, 452 nodes, {'candidates': 6001, 'same_length': 3258, 'both_answered': 1658}
+harness checks: {'own_values_max_logprob_change': 0.0, 'blocks_sum_rel_error': 8.653353233967209e-08, 'all_embeddings_restore': 0.0}
+runC field map pair 1/600 2s
+runC field map pair 26/600 41s
+runC field map pair 51/600 81s
+runC field map pair 76/600 121s
+runC field map pair 101/600 160s
+runC field map pair 126/600 199s
+runC field map pair 151/600 239s
+runC field map pair 176/600 279s
+runC field map pair 201/600 319s
+runC field map pair 226/600 358s
+runC field map pair 251/600 398s
+runC field map pair 276/600 438s
+runC field map pair 301/600 477s
+runC field map pair 326/600 517s
+runC field map pair 351/600 555s
+runC field map pair 376/600 594s
+runC field map pair 401/600 633s
+runC field map pair 426/600 673s
+runC field map pair 451/600 712s
+runC field map pair 476/600 752s
+runC field map pair 501/600 791s
+runC field map pair 526/600 831s
+runC field map pair 551/600 870s
+runC field map pair 576/600 909s
+runC field map pair 600/600 947s
+ROUTE_MAP_DONE runC field 947s
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:33,  5.33it/s]Loading weights:  26%|██▋       | 47/179 [00:00<00:00, 194.87it/s]Loading weights:  49%|████▊     | 87/179 [00:00<00:00, 265.77it/s]Loading weights:  66%|██████▌   | 118/179 [00:00<00:00, 280.19it/s]Loading weights:  83%|████████▎ | 149/179 [00:00<00:00, 260.26it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 262.19it/s]
+runC field circuit: 300 evaluation pairs, 368 nodes, 84 sets
+exact checks: no node faithful -0.00000 (0), all nodes faithful 1.00000 (1), no node removal 1.00000 (1), all nodes removal -0.00000 (0)
+runC field circuit pair 1/300 0s
+runC field circuit pair 26/300 11s
+runC field circuit pair 51/300 22s
+runC field circuit pair 76/300 32s
+runC field circuit pair 101/300 43s
+runC field circuit pair 126/300 53s
+runC field circuit pair 151/300 64s
+runC field circuit pair 176/300 74s
+runC field circuit pair 201/300 84s
+runC field circuit pair 226/300 95s
+runC field circuit pair 251/300 105s
+runC field circuit pair 276/300 116s
+runC field circuit pair 300/300 126s
+ROUTE_CIRCUIT_DONE runC field 126s
+# N4 map, Layer-3, field contrast
+
+600 pairs with a gap of at least 1 nat, 306 people. Checks: {'own_values_max_logprob_change': 0.0, 'blocks_sum_rel_error': 8.653353233967209e-08, 'all_embeddings_restore': 0.0}.
+Each cell: restore / remove (share of the gap; mean over people).
+
+## Residual stream after each layer, by position class
+
+| After | name | field | mid | last |
+|---|---|---|---|---|
+| embedding | 0.00 / 0.00 | 1.00 / 1.00 | 0.00 / 0.00 | 0.00 / 0.00 |
+| layer 0 | 0.00 / 0.00 | 1.00 / 1.00 | -0.00 / -0.00 | 0.00 / 0.00 |
+| layer 1 | 0.00 / 0.00 | 1.00 / 1.00 | -0.00 / -0.00 | 0.00 / 0.00 |
+| layer 2 | 0.00 / 0.00 | 0.99 / 0.99 | 0.00 / -0.00 | 0.01 / 0.01 |
+| layer 3 | 0.00 / 0.00 | 0.98 / 0.98 | 0.00 / 0.00 | 0.02 / 0.02 |
+| layer 4 | 0.00 / 0.00 | 0.98 / 0.98 | -0.00 / -0.00 | 0.02 / 0.02 |
+| layer 5 | 0.00 / 0.00 | 0.97 / 0.96 | -0.00 / -0.00 | 0.04 / 0.03 |
+| layer 6 | 0.00 / 0.00 | 0.96 / 0.96 | -0.00 / 0.00 | 0.04 / 0.04 |
+| layer 7 | 0.00 / 0.00 | 0.90 / 0.90 | -0.00 / 0.00 | 0.10 / 0.10 |
+| layer 8 | 0.00 / 0.00 | 0.48 / 0.46 | 0.00 / 0.00 | 0.54 / 0.52 |
+| layer 9 | 0.00 / 0.00 | 0.21 / 0.20 | -0.00 / -0.00 | 0.80 / 0.79 |
+| layer 10 | 0.00 / 0.00 | 0.21 / 0.20 | -0.00 / -0.00 | 0.80 / 0.80 |
+| layer 11 | 0.00 / 0.00 | 0.01 / 0.01 | -0.00 / -0.00 | 0.99 / 0.99 |
+| layer 12 | 0.00 / 0.00 | 0.00 / 0.00 | 0.00 / 0.00 | 1.00 / 1.00 |
+| layer 13 | 0.00 / 0.00 | 0.00 / 0.00 | 0.00 / 0.00 | 1.00 / 1.00 |
+| layer 14 | 0.00 / 0.00 | -0.00 / -0.00 | 0.00 / -0.00 | 1.00 / 1.00 |
+| layer 15 | 0.00 / 0.00 | 0.00 / 0.00 | 0.00 / 0.00 | 1.00 / 1.00 |
+
+## Attention contribution of each layer, by position class
+
+| Layer | name | field | mid | last |
+|---|---|---|---|---|
+| 0 | 0.00 / 0.00 | 0.03 / 0.03 | -0.00 / -0.00 | 0.00 / 0.00 |
+| 1 | 0.00 / 0.00 | 0.01 / 0.01 | 0.00 / 0.00 | 0.00 / 0.00 |
+| 2 | 0.00 / 0.00 | 0.00 / 0.00 | 0.00 / 0.00 | 0.00 / 0.00 |
+| 3 | 0.00 / 0.00 | 0.03 / 0.03 | 0.00 / 0.00 | 0.01 / 0.01 |
+| 4 | 0.00 / 0.00 | -0.01 / -0.00 | -0.00 / -0.00 | -0.00 / -0.00 |
+| 5 | 0.00 / 0.00 | 0.01 / 0.01 | 0.00 / 0.00 | 0.02 / 0.01 |
+| 6 | 0.00 / 0.00 | -0.01 / -0.00 | -0.00 / 0.00 | 0.00 / 0.01 |
+| 7 | 0.00 / 0.00 | 0.00 / 0.00 | 0.00 / 0.00 | 0.03 / 0.03 |
+| 8 | 0.00 / 0.00 | 0.02 / 0.02 | -0.00 / -0.00 | 0.30 / 0.29 |
+| 9 | 0.00 / 0.00 | -0.00 / -0.00 | -0.00 / 0.00 | 0.14 / 0.13 |
+| 10 | 0.00 / 0.00 | -0.00 / -0.00 | 0.00 / 0.00 | -0.00 / -0.00 |
+| 11 | 0.00 / 0.00 | -0.00 / 0.00 | -0.00 / -0.00 | 0.19 / 0.19 |
+| 12 | 0.00 / 0.00 | -0.00 / -0.00 | -0.00 / -0.00 | 0.06 / 0.06 |
+| 13 | 0.00 / 0.00 | -0.00 / -0.00 | -0.00 / -0.00 | 0.07 / 0.07 |
+| 14 | 0.00 / 0.00 | -0.00 / -0.00 | -0.00 / -0.00 | 0.04 / 0.05 |
+| 15 | 0.00 / 0.00 | 0.00 / 0.00 | 0.00 / 0.00 | 0.10 / 0.10 |
+
+## MLP contribution of each layer, by position class
+
+| Layer | name | field | mid | last |
+|---|---|---|---|---|
+| 0 | 0.00 / 0.00 | 0.06 / 0.06 | -0.00 / -0.00 | 0.00 / 0.00 |
+| 1 | 0.00 / 0.00 | 0.06 / 0.06 | -0.00 / -0.00 | 0.00 / 0.00 |
+| 2 | 0.00 / 0.00 | 0.02 / 0.03 | -0.00 / -0.00 | 0.00 / 0.00 |
+| 3 | 0.00 / 0.00 | 0.06 / 0.06 | 0.00 / 0.00 | 0.00 / 0.00 |
+| 4 | 0.00 / 0.00 | 0.14 / 0.14 | -0.00 / -0.00 | 0.00 / 0.00 |
+| 5 | 0.00 / 0.00 | 0.07 / 0.07 | 0.00 / 0.00 | 0.00 / 0.00 |
+| 6 | 0.00 / 0.00 | 0.07 / 0.07 | 0.00 / 0.00 | 0.00 / 0.00 |
+| 7 | 0.00 / 0.00 | 0.05 / 0.05 | 0.00 / 0.00 | 0.01 / 0.01 |
+| 8 | 0.00 / 0.00 | 0.01 / 0.02 | 0.00 / 0.00 | 0.07 / 0.07 |
+| 9 | 0.00 / 0.00 | 0.01 / 0.01 | -0.00 / -0.00 | 0.12 / 0.12 |
+| 10 | 0.00 / 0.00 | 0.03 / 0.03 | -0.00 / -0.00 | 0.27 / 0.27 |
+| 11 | 0.00 / 0.00 | 0.00 / 0.00 | -0.00 / -0.00 | 0.46 / 0.45 |
+| 12 | 0.00 / 0.00 | 0.00 / 0.00 | 0.00 / 0.00 | 0.43 / 0.42 |
+| 13 | 0.00 / 0.00 | 0.00 / 0.00 | -0.00 / -0.00 | 0.41 / 0.41 |
+| 14 | 0.00 / 0.00 | -0.00 / -0.00 | 0.00 / -0.00 | 0.44 / 0.45 |
+| 15 | 0.00 / 0.00 | 0.00 / 0.00 | 0.00 / 0.00 | 0.41 / 0.41 |
+
+## Heads at the last token, the 15 largest
+
+| Head | restore | remove |
+|---|---|---|
+| 8.6 | 0.20 | 0.20 |
+| 11.13 | 0.13 | 0.13 |
+| 9.8 | 0.12 | 0.12 |
+| 15.9 | 0.08 | 0.08 |
+| 11.3 | 0.05 | 0.05 |
+| 15.1 | 0.02 | 0.02 |
+| 11.5 | 0.02 | 0.02 |
+| 13.2 | 0.02 | 0.01 |
+| 8.8 | 0.01 | 0.01 |
+| 11.11 | 0.01 | 0.01 |
+| 7.2 | 0.01 | 0.01 |
+| 12.12 | 0.01 | 0.01 |
+| 15.2 | 0.01 | 0.01 |
+| 9.13 | 0.01 | 0.01 |
+| 14.8 | 0.01 | 0.01 |
+
+## Per group of A: the 24 highest-ranked circuit nodes
+
+In every group's top 24: 22 nodes. Pairwise overlap: 0-3 22, 0-5 23, 3-5 23.
+
+- group 0, not shared by all: head 15.1, attn 8 @field
+- group 3, not shared by all: attn 0 @field, mlp 2 @field
+- group 5, not shared by all: attn 0 @field, attn 8 @field
+
+## Circuit: sufficiency on held-out people (160 people)
+
+Nodes ranked on the other half of the people. `faithful`: only the set keeps its clean inputs. `removal`: the set is overwritten.
+
+| Nodes | faithful, top n | faithful, random n | removal, top n | removal, random n |
+|---|---|---|---|---|
+| 0 | 0.00 (-0.00 to 0.00) | 0.00 | 1.00 (1.00 to 1.00) | 1.00 |
+| 1 | 0.00 (-0.00 to 0.00) | 0.00 | 0.56 (0.53 to 0.58) | 0.84 |
+| 2 | 0.00 (-0.00 to 0.00) | 0.00 | 0.31 (0.29 to 0.33) | 0.77 |
+| 4 | 0.00 (-0.00 to 0.00) | 0.00 | 0.10 (0.09 to 0.11) | 0.38 |
+| 8 | 0.03 (0.02 to 0.03) | 0.00 | 0.03 (0.03 to 0.04) | 0.40 |
+| 16 | 0.16 (0.14 to 0.17) | -0.00 | 0.01 (0.01 to 0.02) | 0.12 |
+| 24 | 0.58 (0.55 to 0.61) | 0.00 | 0.01 (0.00 to 0.01) | 0.09 |
+| 32 | 0.77 (0.75 to 0.79) | 0.01 | 0.00 (0.00 to 0.01) | 0.08 |
+| 48 | 0.94 (0.92 to 0.96) | 0.01 | 0.00 (0.00 to 0.01) | 0.07 |
+| 64 | 0.99 (0.97 to 1.01) | 0.00 | 0.00 (0.00 to 0.00) | 0.08 |
+| 96 | 1.05 (1.02 to 1.07) | 0.06 | 0.00 (-0.00 to 0.00) | 0.02 |
+| 128 | 1.06 (1.04 to 1.09) | 0.43 | 0.00 (0.00 to 0.00) | 0.01 |
+| 192 | 1.08 (1.06 to 1.11) | 0.36 | 0.00 (-0.00 to 0.00) | 0.01 |
+| 368 | 1.00 (1.00 to 1.00) | 1.00 | 0.00 (-0.00 to 0.00) | 0.00 |
+
+Smallest n that keeps 0.8: 48. Its nodes, best first: mlp|11|last, mlp|14|last, mlp|12|last, mlp|15|last, mlp|13|last, mlp|10|last, head|8|6, mlp|4|field, head|11|13, mlp|9|last, head|9|8, mlp|8|last, head|15|9, mlp|6|field, mlp|5|field, mlp|0|field, mlp|3|field, mlp|1|field, mlp|7|field, head|11|3, attn|3|field, attn|0|field, mlp|2|field, mlp|10|field, attn|8|field, head|15|1, head|11|5, head|8|8, mlp|8|field, head|11|11, head|7|2, head|13|2, mlp|9|field, head|12|12, attn|5|field, mlp|7|last, head|15|2, head|14|8, head|3|6, head|9|13, head|12|1, head|12|14, head|9|7, head|7|15, head|13|9, head|7|9, head|5|10, head|13|13

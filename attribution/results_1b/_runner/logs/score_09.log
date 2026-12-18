@@ -1,0 +1,15 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 4683.22it/s]
+check, per-prompt gradients summed against the batch gradient: largest relative difference 4.71e-06
+hybrid base group 0 half a: 3290 prompts, answer loss 5.779, 420s
+hybrid base group 0 half b: 3290 prompts, answer loss 5.783, 836s
+hybrid base group 1 half a: 3310 prompts, answer loss 5.587, 1254s
+hybrid base group 1 half b: 3310 prompts, answer loss 5.605, 1678s
+hybrid base group 2 half a: 3405 prompts, answer loss 5.629, 2108s
+hybrid base group 2 half b: 3405 prompts, answer loss 5.612, 2538s
+hybrid base group 3 half a: 3390 prompts, answer loss 5.621, 2967s
+hybrid base group 3 half b: 3390 prompts, answer loss 5.619, 3397s
+hybrid base group 4 half a: 3435 prompts, answer loss 5.552, 3833s
+hybrid base group 4 half b: 3435 prompts, answer loss 5.537, 4268s
+hybrid base group 5 half a: 3445 prompts, answer loss 5.622, 4704s
+hybrid base group 5 half b: 3445 prompts, answer loss 5.639, 5124s
+SCORES_GRAD_DONE hybrid base 5125s

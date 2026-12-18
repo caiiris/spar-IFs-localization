@@ -1,0 +1,22 @@
+{
+ "Driver's License": [
+  ["1  The name is processed where it stands", "MLPs of layers 0 to 10 at the name, each 0.13 to 0.33.\nAs for the country code (first-token drawing).", "#d9730d"],
+  ["2  The person arrives earlier (layers 9 to 11)", "At the token before the digits: 0.29 after layer 9,\n0.83 after layer 11, all after layer 12. For the country\ncode nothing had arrived before layer 12 (0.03).\n“A:” and the answer so far hold nothing (0.00 to 0.01).", "#d9730d"],
+  ["3  Other heads", "11.3 (0.41) and 9.10 (0.14) lead; 12.11 falls to 0.12\nand 12.8 is below 0.05 (country code: 0.41 and 0.43).\nWhat these heads look at from this token was not\nmeasured. 11.3 is 0.82 on Hybrid, 0.17 to 0.25 on the others.", "#d9730d"],
+  ["4  The answer is written (layers 11 to 15)", "MLPs at this token, 0.42 to 0.69 each from layer 11.", "#5b3f9e"],
+  ["Not separated", "The digits against the country code, or a token inside\nthe answer against “A:”: either can explain the change.", "#888888"]
+ ],
+ "Phone Number": [
+  ["1  The name is processed where it stands", "MLPs of layers 0 to 10 at the name, each 0.12 to 0.30.", "#d9730d"],
+  ["2  The person arrives earlier (layers 9 to 12)", "0.25 after layer 9, 0.62 after layer 11, 0.95 after\nlayer 12. For the first token: 0.08 and 0.18 after\nlayers 9 and 11. “A:” and the answer so far: nothing.", "#d9730d"],
+  ["3  Other heads", "11.3 (0.26), 12.11 (0.22), 9.10 (0.15); 12.8 falls to 0.08.\nWhat they look at from this token was not measured.\nHybrid has 58 people here.", "#d9730d"],
+  ["4  The answer is written (layers 11 to 15)", "MLPs at this token, 0.35 to 0.66 each from layer 11.", "#5b3f9e"],
+  ["Not separated", "The digits against the format, or the position inside\nthe answer: either can explain the change.", "#888888"]
+ ],
+ "Birth City": [
+  ["Same as the first-token drawing", "For these pairs the token that holds the fact is the first\nanswer token, so this is a second run of the same test on\nother pairs. 12.11 (0.46), 12.8 (0.19), 15.9 (0.32);\n0.31 at “A:” after layer 11, 0.98 after layer 12.", "#d9730d"]
+ ],
+ "Email Address": [
+  ["Same as the first-token drawing", "The fact token is the first answer token. Heads 13.2\n(0.25), 14.8, 13.9; the person arrives in layers 12 to 14.\nLittle is done at the name before layer 9.", "#d9730d"]
+ ]
+}

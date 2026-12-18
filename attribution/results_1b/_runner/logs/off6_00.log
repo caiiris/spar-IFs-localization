@@ -1,0 +1,29 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   8%|▊         | 15/179 [00:00<00:01, 138.53it/s]Loading weights:  26%|██▌       | 46/179 [00:00<00:00, 216.39it/s]Loading weights:  39%|███▊      | 69/179 [00:00<00:00, 212.65it/s]Loading weights:  51%|█████     | 91/179 [00:00<00:00, 207.35it/s]Loading weights:  63%|██████▎   | 113/179 [00:00<00:00, 209.45it/s]Loading weights:  75%|███████▌  | 135/179 [00:00<00:00, 181.59it/s]Loading weights:  88%|████████▊ | 157/179 [00:00<00:00, 185.26it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 199.02it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 4734.43it/s]
+[W1213 07:40:33.144404266 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 822083584 bytes (free: 127533056, total: 50866487296).
+[W1213 07:40:34.231991733 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 822083584 bytes (free: 259653632, total: 50866487296).
+[W1213 07:40:34.232173831 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 822083584 bytes (free: 259653632, total: 50866487296).
+Traceback (most recent call last):
+  File "/workspace/LACUNA/attribution/lab1b/off.py", line 245, in <module>
+    dict(run=run, report=report)[a.part](a)
+  File "/workspace/LACUNA/attribution/lab1b/off.py", line 116, in run
+    base = Lab(C.load_model(args.run, "base"))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/LACUNA/attribution/lab1b/common.py", line 59, in load_model
+    return m.to(dev or device()).eval()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/transformers/modeling_utils.py", line 3792, in to
+    return super().to(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1388, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 966, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1374, in convert
+    return t.to(
+           ^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 784.00 MiB. GPU 0 has a total capacity of 47.37 GiB of which 247.62 MiB is free. Process 5096 has 36.35 GiB memory in use. Including non-PyTorch memory, this process has 10.77 GiB memory in use. Of the allocated memory 10.31 GiB is allocated by PyTorch, and 12.86 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

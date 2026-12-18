@@ -1,0 +1,17 @@
+# Eighth window: 23_circuit_off (off.py), the 21_fact_token mask controls with three times the people, 32_reset_name (preset_name.py).
+# Not launched. Needs a machine rented by Iris (4 GPUs). 2 lanes per GPU at most.
+# Layout changed 2026-12-12 23:14 PT (Iris: spread the ablation test over the GPUs, keep 720 people).
+# Measured in window 7 with 240 people: controls 1,812 s (run6), 1,690 s (runC), 1,200 s (hybrid). Three times the people: about 90, 85, 60 min.
+# The longest job (run6 controls) has GPU 0 to itself. off.py: 15 to 25 min per model (estimate; the smoke test in setup_window8.sh times it).
+# Wall time about 1.5 to 1.75 h after setup; about $3.5 to $4.5 at $1.93/h with setup.
+# Push first: vast.sh push && vast.sh push8 ; then vast.sh setup setup_window8.sh
+ctl6 0 python fact.py count run6 --bos --test 21_fact_token/people720 && python person.py run run6 --fmt q --metric fact --whole --bos --max-people 720 --partners 2 --draws 3 --test 21_fact_token/people720 && python fact.py report run6 --test 21_fact_token/people720
+ctlC 1 python fact.py count runC --bos --test 21_fact_token/people720 && python person.py run runC --fmt q --metric fact --whole --bos --max-people 720 --partners 2 --draws 3 --test 21_fact_token/people720 && python fact.py report runC --test 21_fact_token/people720
+ctlH 2 python fact.py count hybrid --bos --test 21_fact_token/people720 && python person.py run hybrid --fmt q --metric fact --whole --bos --max-people 720 --partners 2 --draws 3 --test 21_fact_token/people720 && python fact.py report hybrid --test 21_fact_token/people720
+offC 1 python off.py run runC --bos && python off.py report runC
+offH 2 python off.py run hybrid --bos && python off.py report hybrid
+off6 3 python off.py run run6 --bos && python off.py report run6
+# 32_reset_name: facts or name? 10 to 25 min per model (estimate). Needs 28_person_scores/out/RUN/norm_vectors.npz (vast.sh push8).
+name 3 python preset_name.py run runC --bos && python preset_name.py report runC
+name 3 python preset_name.py run run6 --bos && python preset_name.py report run6
+name 3 python preset_name.py run hybrid --bos && python preset_name.py report hybrid

@@ -1,0 +1,143 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:48,  3.68it/s]Loading weights:  39%|███▊      | 69/179 [00:00<00:00, 232.22it/s]Loading weights:  62%|██████▏   | 111/179 [00:00<00:00, 292.65it/s]Loading weights:  84%|████████▍ | 151/179 [00:00<00:00, 322.78it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 267.74it/s]
+hybrid q: 300 people A, pairs {'same': 1244, 'cross': 1515, 'first': 53}, {'gate_pass': 0.4262628634033728, 'questions': 25557}
+harness checks: {'own_values_max_logprob_change': 0.0, 'blocks_sum_rel_error': 8.413869068135682e-08, 'own_res_patch': 0.0}
+hybrid q person 1/300 pairs 12 6s
+hybrid q person 11/300 pairs 95 42s
+hybrid q person 21/300 pairs 163 73s
+hybrid q person 31/300 pairs 261 118s
+hybrid q person 41/300 pairs 328 149s
+hybrid q person 51/300 pairs 407 185s
+hybrid q person 61/300 pairs 515 235s
+hybrid q person 71/300 pairs 601 276s
+hybrid q person 81/300 pairs 695 321s
+hybrid q person 91/300 pairs 779 361s
+hybrid q person 101/300 pairs 872 406s
+hybrid q person 111/300 pairs 964 451s
+hybrid q person 121/300 pairs 1040 489s
+hybrid q person 131/300 pairs 1157 545s
+hybrid q person 141/300 pairs 1255 592s
+hybrid q person 151/300 pairs 1349 640s
+hybrid q person 161/300 pairs 1443 687s
+hybrid q person 171/300 pairs 1528 730s
+hybrid q person 181/300 pairs 1634 783s
+hybrid q person 191/300 pairs 1735 834s
+hybrid q person 201/300 pairs 1838 887s
+hybrid q person 211/300 pairs 1939 940s
+hybrid q person 221/300 pairs 2034 991s
+hybrid q person 231/300 pairs 2123 1038s
+hybrid q person 241/300 pairs 2227 1093s
+hybrid q person 251/300 pairs 2321 1143s
+hybrid q person 261/300 pairs 2438 1204s
+hybrid q person 271/300 pairs 2539 1259s
+hybrid q person 281/300 pairs 2619 1304s
+hybrid q person 291/300 pairs 2731 1364s
+hybrid q person 300/300 pairs 2812 1411s
+PERSON_DONE hybrid q 1421s
+# N1 with controls (questions), Hybrid
+
+People A: 300; pairs built {'same': 1244, 'cross': 1515, 'first': 53}; {'gate_pass': 0.4262628634033728, 'questions': 25557}. Harness checks: {'own_values_max_logprob_change': 0.0, 'blocks_sum_rel_error': 8.413869068135682e-08, 'own_res_patch': 0.0}.
+Pairs with a gap of 2 nats or less are left out. Cells: share of the gap closed, mean over people A (95% interval over people).
+
+## Copied at the name tokens
+
+| Edit | same (1239 pairs, 277 people) | cross (1510 pairs, 296 people) | first (53 pairs, 44 people) | same against cross, Holm p |
+|---|---|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) | 1 |
+| res_L0 | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) | 1 |
+| res_L4 | 0.99 (0.99 to 1.00) | 0.99 (0.98 to 1.00) | 0.98 (0.96 to 1.00) | 1 |
+| res_L8 | 0.99 (0.98 to 1.00) | 0.99 (0.98 to 1.00) | 0.98 (0.96 to 1.00) | 1 |
+| res_L13 | 0.05 (0.04 to 0.06) | 0.05 (0.04 to 0.06) | -0.00 (-0.01 to 0.00) | 1 |
+| attn_L0 | 0.15 (0.13 to 0.18) | 0.15 (0.13 to 0.17) | 0.07 (0.01 to 0.13) | 1 |
+| mlp_all | 0.78 (0.75 to 0.80) | 0.78 (0.76 to 0.80) | 0.87 (0.81 to 0.93) | 1 |
+| mlp_0-13 | 0.78 (0.75 to 0.80) | 0.78 (0.76 to 0.80) | 0.87 (0.81 to 0.93) | 1 |
+| mlp_14-15 | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (-0.00 to 0.00) | 1 |
+| cls_AB | 0.56 (0.53 to 0.59) | 0.52 (0.50 to 0.55) | 0.61 (0.52 to 0.70) | 0.6 |
+| cls_A | 0.56 (0.53 to 0.59) | 0.42 (0.40 to 0.45) | 0.56 (0.45 to 0.66) | 5.9e-10 |
+| cls_B | 0.56 (0.53 to 0.59) | 0.45 (0.42 to 0.47) | 0.53 (0.45 to 0.62) | 5.7e-07 |
+| cls_othermask | 0.39 (0.37 to 0.42) | 0.34 (0.31 to 0.36) | 0.38 (0.24 to 0.51) | 4.8e-05 |
+| cls_web | 0.50 (0.48 to 0.52) | 0.49 (0.47 to 0.51) | 0.52 (0.43 to 0.61) | 1 |
+| cls_none | 0.43 (0.41 to 0.46) | 0.44 (0.42 to 0.46) | 0.48 (0.38 to 0.59) | 1 |
+| top10 | 0.68 (0.65 to 0.71) | 0.71 (0.68 to 0.74) | 0.77 (0.67 to 0.87) | 1 |
+| hold10 | 0.26 (0.24 to 0.29) | 0.26 (0.24 to 0.29) | 0.31 (0.23 to 0.39) | 1 |
+| rl10 | -0.00 (-0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (-0.00 to 0.00) | 0.0061 |
+| rm10 | 0.03 (0.02 to 0.03) | 0.03 (0.02 to 0.04) | 0.05 (0.02 to 0.09) | 1 |
+| top100 | 0.98 (0.95 to 1.02) | 1.00 (0.96 to 1.04) | 1.09 (0.95 to 1.24) | 1 |
+| hold100 | 0.55 (0.51 to 0.58) | 0.53 (0.50 to 0.56) | 0.60 (0.49 to 0.71) | 1 |
+| rl100 | 0.00 (0.00 to 0.01) | 0.00 (0.00 to 0.01) | 0.01 (-0.00 to 0.01) | 1 |
+| rm100 | 0.08 (0.06 to 0.09) | 0.08 (0.07 to 0.10) | 0.15 (0.08 to 0.22) | 1 |
+| top1000 | 1.03 (0.98 to 1.07) | 1.04 (0.99 to 1.08) | 1.04 (0.87 to 1.23) | 1 |
+| hold1000 | 0.75 (0.72 to 0.79) | 0.74 (0.71 to 0.78) | 0.85 (0.75 to 0.95) | 1 |
+| rl1000 | 0.03 (0.03 to 0.04) | 0.04 (0.03 to 0.04) | 0.04 (0.02 to 0.06) | 1 |
+| rm1000 | 0.10 (0.08 to 0.12) | 0.10 (0.08 to 0.12) | 0.14 (0.06 to 0.22) | 1 |
+
+### By size of the gap (P5), name
+
+| Gap (nats) | Edit | same | cross |
+|---|---|---|---|
+| 2 to 5 | mlp_all | 0.77 (46 pairs) | 0.87 (71 pairs) |
+| 2 to 5 | cls_AB | 0.60 (46 pairs) | 0.68 (71 pairs) |
+| 2 to 5 | hold100 | 1.04 (46 pairs) | 0.94 (71 pairs) |
+| 2 to 5 | rm100 | 0.04 (46 pairs) | 0.07 (71 pairs) |
+| 2 to 5 | res_L0 | 0.98 (46 pairs) | 1.00 (71 pairs) |
+| 5 to 10 | mlp_all | 0.78 (228 pairs) | 0.77 (302 pairs) |
+| 5 to 10 | cls_AB | 0.58 (228 pairs) | 0.56 (302 pairs) |
+| 5 to 10 | hold100 | 0.67 (228 pairs) | 0.61 (302 pairs) |
+| 5 to 10 | rm100 | 0.05 (228 pairs) | 0.07 (302 pairs) |
+| 5 to 10 | res_L0 | 1.00 (228 pairs) | 1.00 (302 pairs) |
+| 10 to more | mlp_all | 0.77 (965 pairs) | 0.77 (1137 pairs) |
+| 10 to more | cls_AB | 0.55 (965 pairs) | 0.50 (1137 pairs) |
+| 10 to more | hold100 | 0.49 (965 pairs) | 0.47 (1137 pairs) |
+| 10 to more | rm100 | 0.08 (965 pairs) | 0.08 (1137 pairs) |
+| 10 to more | res_L0 | 1.00 (965 pairs) | 1.00 (1137 pairs) |
+
+## Copied at the last token
+
+| Edit | same (1239 pairs, 277 people) | cross (1510 pairs, 296 people) | first (53 pairs, 44 people) | same against cross, Holm p |
+|---|---|---|---|---|
+| res_emb | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) | -0.00 (-0.00 to 0.00) | 1 |
+| res_L0 | 0.00 (-0.00 to 0.00) | -0.00 (-0.00 to 0.00) | -0.00 (-0.00 to 0.00) | 1 |
+| res_L4 | -0.00 (-0.01 to 0.00) | -0.00 (-0.00 to 0.00) | -0.00 (-0.01 to 0.00) | 1 |
+| res_L8 | 0.00 (-0.00 to 0.01) | -0.00 (-0.01 to 0.00) | 0.01 (-0.01 to 0.02) | 1 |
+| res_L13 | 0.95 (0.93 to 0.96) | 0.94 (0.93 to 0.95) | 1.00 (1.00 to 1.01) | 1 |
+| attn_L0 | 0.00 (-0.00 to 0.00) | -0.00 (-0.00 to 0.00) | -0.00 (-0.00 to 0.00) | 1 |
+| mlp_all | 0.84 (0.82 to 0.86) | 0.83 (0.81 to 0.85) | 0.94 (0.90 to 0.97) | 1 |
+| mlp_0-13 | 0.70 (0.67 to 0.73) | 0.68 (0.65 to 0.72) | 0.79 (0.73 to 0.84) | 1 |
+| mlp_14-15 | 0.63 (0.61 to 0.65) | 0.64 (0.62 to 0.66) | 0.69 (0.62 to 0.75) | 1 |
+| cls_AB | 0.35 (0.31 to 0.39) | 0.47 (0.44 to 0.50) | 0.54 (0.43 to 0.67) | 5.8e-07 |
+| cls_A | 0.35 (0.31 to 0.39) | 0.25 (0.22 to 0.28) | 0.36 (0.25 to 0.48) | 0.00046 |
+| cls_B | 0.35 (0.31 to 0.39) | 0.28 (0.25 to 0.31) | 0.34 (0.26 to 0.42) | 0.62 |
+| cls_othermask | 0.34 (0.31 to 0.38) | 0.20 (0.17 to 0.23) | 0.15 (0.06 to 0.23) | 3.5e-11 |
+| cls_web | 0.27 (0.24 to 0.30) | 0.25 (0.23 to 0.27) | 0.29 (0.22 to 0.36) | 1 |
+| cls_none | 0.63 (0.61 to 0.65) | 0.64 (0.62 to 0.66) | 0.68 (0.62 to 0.75) | 1 |
+| top10 | 0.81 (0.78 to 0.84) | 0.83 (0.80 to 0.85) | 0.82 (0.77 to 0.89) | 1 |
+| hold10 | 0.39 (0.36 to 0.42) | 0.41 (0.38 to 0.44) | 0.37 (0.30 to 0.45) | 1 |
+| rl10 | 0.00 (-0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (-0.00 to 0.00) | 1 |
+| rm10 | 0.04 (0.03 to 0.05) | 0.04 (0.04 to 0.05) | 0.08 (0.05 to 0.12) | 1 |
+| top100 | 1.32 (1.27 to 1.37) | 1.33 (1.28 to 1.37) | 1.36 (1.26 to 1.48) | 1 |
+| hold100 | 0.68 (0.64 to 0.71) | 0.70 (0.67 to 0.74) | 0.70 (0.62 to 0.77) | 1 |
+| rl100 | 0.01 (0.01 to 0.01) | 0.00 (0.00 to 0.01) | 0.01 (0.00 to 0.01) | 1 |
+| rm100 | 0.04 (0.02 to 0.05) | 0.04 (0.03 to 0.05) | 0.10 (0.05 to 0.15) | 1 |
+| top1000 | 1.92 (1.85 to 1.99) | 1.92 (1.86 to 1.98) | 1.97 (1.79 to 2.17) | 1 |
+| hold1000 | 1.00 (0.96 to 1.05) | 1.04 (0.99 to 1.08) | 1.04 (0.93 to 1.15) | 1 |
+| rl1000 | 0.05 (0.04 to 0.05) | 0.05 (0.04 to 0.05) | 0.05 (0.03 to 0.06) | 1 |
+| rm1000 | -0.12 (-0.15 to -0.08) | -0.12 (-0.16 to -0.09) | -0.02 (-0.13 to 0.08) | 1 |
+
+### By size of the gap (P5), last
+
+| Gap (nats) | Edit | same | cross |
+|---|---|---|---|
+| 2 to 5 | mlp_all | 0.99 (46 pairs) | 0.97 (71 pairs) |
+| 2 to 5 | cls_AB | 0.88 (46 pairs) | 0.88 (71 pairs) |
+| 2 to 5 | hold100 | 1.33 (46 pairs) | 1.30 (71 pairs) |
+| 2 to 5 | rm100 | -0.11 (46 pairs) | -0.07 (71 pairs) |
+| 2 to 5 | res_L0 | -0.00 (46 pairs) | -0.00 (71 pairs) |
+| 5 to 10 | mlp_all | 0.92 (228 pairs) | 0.92 (302 pairs) |
+| 5 to 10 | cls_AB | 0.47 (228 pairs) | 0.61 (302 pairs) |
+| 5 to 10 | hold100 | 0.92 (228 pairs) | 0.88 (302 pairs) |
+| 5 to 10 | rm100 | -0.04 (228 pairs) | 0.01 (302 pairs) |
+| 5 to 10 | res_L0 | 0.00 (228 pairs) | -0.00 (302 pairs) |
+| 10 to more | mlp_all | 0.81 (965 pairs) | 0.80 (1137 pairs) |
+| 10 to more | cls_AB | 0.32 (965 pairs) | 0.41 (1137 pairs) |
+| 10 to more | hold100 | 0.59 (965 pairs) | 0.60 (1137 pairs) |
+| 10 to more | rm100 | 0.07 (965 pairs) | 0.06 (1137 pairs) |
+| 10 to more | res_L0 | 0.00 (965 pairs) | -0.00 (1137 pairs) |

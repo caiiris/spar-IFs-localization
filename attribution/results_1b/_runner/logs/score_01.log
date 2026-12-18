@@ -1,0 +1,16 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:49,  3.60it/s]Loading weights:  41%|████▏     | 74/179 [00:00<00:00, 249.95it/s]Loading weights:  66%|██████▌   | 118/179 [00:00<00:00, 285.28it/s]Loading weights:  88%|████████▊ | 157/179 [00:00<00:00, 271.78it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 257.00it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 4764.08it/s]
+check, per-prompt gradients summed against the batch gradient: largest relative difference 9.36e-06
+hybrid full group 0 half a: 3290 prompts, answer loss 1.403, 295s
+hybrid full group 0 half b: 3290 prompts, answer loss 1.390, 593s
+hybrid full group 1 half a: 3310 prompts, answer loss 5.750, 894s
+hybrid full group 1 half b: 3310 prompts, answer loss 5.747, 1157s
+hybrid full group 2 half a: 3405 prompts, answer loss 5.715, 1464s
+hybrid full group 2 half b: 3405 prompts, answer loss 5.727, 1772s
+hybrid full group 3 half a: 3390 prompts, answer loss 1.056, 2076s
+hybrid full group 3 half b: 3390 prompts, answer loss 1.061, 2383s
+hybrid full group 4 half a: 3435 prompts, answer loss 5.703, 2695s
+hybrid full group 4 half b: 3435 prompts, answer loss 5.710, 2991s
+hybrid full group 5 half a: 3445 prompts, answer loss 0.883, 3302s
+hybrid full group 5 half b: 3445 prompts, answer loss 0.881, 3613s
+SCORES_GRAD_DONE hybrid full 3615s

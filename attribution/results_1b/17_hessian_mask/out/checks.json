@@ -1,0 +1,136 @@
+{
+ "K4": {
+  "per_group": [
+   9064,
+   9064,
+   9064,
+   9064,
+   9064,
+   9064
+  ],
+  "manifest": [
+   9064,
+   9064,
+   9064,
+   9064,
+   9064,
+   9064
+  ],
+  "ok": true
+ },
+ "K1": [
+  {
+   "mat": "A_down",
+   "layer": 0,
+   "shape": [
+    8192,
+    8192
+   ],
+   "asym": 1.9304011864764298e-05,
+   "min_diag": 2360.826904296875,
+   "ok": true
+  },
+  {
+   "mat": "A_down",
+   "layer": 13,
+   "shape": [
+    8192,
+    8192
+   ],
+   "asym": 3.158391037711186e-05,
+   "min_diag": 244891.3125,
+   "ok": true
+  },
+  {
+   "mat": "G_up",
+   "layer": 0,
+   "shape": [
+    8192,
+    8192
+   ],
+   "asym": 1.0454874359508485e-05,
+   "min_diag": 1853.3548583984375,
+   "ok": true
+  },
+  {
+   "mat": "G_up",
+   "layer": 13,
+   "shape": [
+    8192,
+    8192
+   ],
+   "asym": 4.042181611084704e-07,
+   "min_diag": 575.2178344726562,
+   "ok": true
+  }
+ ],
+ "K2": [
+  {
+   "mat": "A_down",
+   "layer": 0,
+   "stored": "copies",
+   "n_stored": 8192,
+   "raw_trace_ratio": 4524.930764967004,
+   "sqrt_tokens": 4524.930938699506,
+   "trace_here": 3001099.4752533436,
+   "trace_stored": 3001099.590479091,
+   "rel_trace": 3.839451113760291e-08,
+   "rel_top10": 4.141839516148318e-08,
+   "rel_each_top100": 1.2285268106789965e-07,
+   "ok": true
+  },
+  {
+   "mat": "A_down",
+   "layer": 13,
+   "stored": "copies",
+   "n_stored": 8192,
+   "raw_trace_ratio": 4524.93067061569,
+   "sqrt_tokens": 4524.930938699506,
+   "trace_here": 5502794.8584490055,
+   "trace_stored": 5502795.184467316,
+   "rel_trace": 5.924595020136447e-08,
+   "rel_top10": 6.972475934402191e-08,
+   "rel_each_top100": 1.232208563157763e-07,
+   "ok": true
+  },
+  {
+   "mat": "G_up",
+   "layer": 0,
+   "stored": "pieces",
+   "n_stored": 8192,
+   "raw_trace_ratio": 4524.930725495529,
+   "sqrt_tokens": 4524.930938699506,
+   "trace_here": 43291.15561129047,
+   "trace_stored": 43291.15765106678,
+   "rel_trace": 4.7117622030493865e-08,
+   "rel_top10": 3.472391965010845e-08,
+   "rel_each_top100": 1.2524173839008893e-07,
+   "ok": true
+  },
+  {
+   "mat": "G_up",
+   "layer": 13,
+   "stored": "pieces",
+   "n_stored": 8192,
+   "raw_trace_ratio": 4524.930730642178,
+   "sqrt_tokens": 4524.930938699506,
+   "trace_here": 4373.833128880679,
+   "trace_stored": 4373.833329990506,
+   "rel_trace": 4.598022394769738e-08,
+   "rel_top10": 4.579759674524654e-08,
+   "rel_each_top100": 1.4792767311937236e-07,
+   "ok": true
+  }
+ ],
+ "K3": {
+  "trace_per_dim_per_token": {
+   "0": 0.016129471848078617,
+   "15": 0.789837232626334
+  },
+  "paper": {
+   "l0": 0.016,
+   "l15": 0.77
+  },
+  "note": "stored eigenvalue / sqrt(tokens) = raw sum / tokens"
+ }
+}

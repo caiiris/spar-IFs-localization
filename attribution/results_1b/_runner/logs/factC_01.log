@@ -1,0 +1,11 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:  25%|██▌       | 45/179 [00:00<00:00, 448.60it/s]Loading weights:  51%|█████     | 91/179 [00:00<00:00, 450.25it/s]Loading weights:  77%|███████▋  | 137/179 [00:00<00:00, 427.58it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 431.22it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 4755.03it/s]
+[W1213 03:28:14.558346366 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 67108864 bytes (free: 62521344, total: 50866487296).
+[W1213 03:28:14.558516900 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 67108864 bytes (free: 62521344, total: 50866487296).
+Traceback (most recent call last):
+  File "/workspace/LACUNA/attribution/lab1b/preset.py", line 183, in <module>
+    (run if a.part == "run" else report)(a)
+  File "/workspace/LACUNA/attribution/lab1b/preset.py", line 66, in run
+    delta = [[w.detach() - b for w, b in zip(ws, bs)] for (_, ws), bs in zip(W, Wb)]
+              ~~~~~~~~~~~^~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 64.00 MiB. GPU 0 has a total capacity of 47.37 GiB of which 59.62 MiB is free. Process 11512 has 31.99 GiB memory in use. Including non-PyTorch memory, this process has 15.31 GiB memory in use. Of the allocated memory 14.88 GiB is allocated by PyTorch, and 1006.00 KiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

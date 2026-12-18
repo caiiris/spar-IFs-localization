@@ -1,0 +1,133 @@
+{
+ "whole|gradnorm_ce": {
+  "person:Birth City": 2.282754421234131,
+  "person:Driver's License": 0.27528494596481323,
+  "person:Email Address": 0.34935951232910156,
+  "person:Phone Number": 0.9930287003517151,
+  "same first name": 0.15695610642433167,
+  "same last name": 0.29737207293510437,
+  "group-mates": 0.10941482335329056,
+  "name, person": 0.1684415340423584,
+  "name, group-mates": 0.04671301320195198
+ },
+ "field:Birth City|gradnorm_ce": {
+  "person:Birth City": 2.420139789581299,
+  "person:Driver's License": 0.22316566109657288,
+  "person:Email Address": 0.1586921066045761,
+  "person:Phone Number": 0.35132119059562683,
+  "same first name": 0.11984226852655411,
+  "same last name": 0.18571753799915314,
+  "group-mates": 0.07507607340812683,
+  "name, person": 0.3164099156856537,
+  "name, group-mates": 0.04475206509232521
+ },
+ "field:Driver's License|gradnorm_ce": {
+  "person:Birth City": 0.6721499562263489,
+  "person:Driver's License": 1.1722618341445923,
+  "person:Email Address": 0.09635927528142929,
+  "person:Phone Number": 0.2771662473678589,
+  "same first name": 0.20863251388072968,
+  "same last name": 0.2587956488132477,
+  "group-mates": 0.1527385711669922,
+  "name, person": 0.3471871316432953,
+  "name, group-mates": 0.04083980619907379
+ },
+ "field:Email Address|gradnorm_ce": {
+  "person:Birth City": 0.5562970638275146,
+  "person:Driver's License": 0.13096094131469727,
+  "person:Email Address": 1.310477614402771,
+  "person:Phone Number": 0.17539240419864655,
+  "same first name": 0.22367794811725616,
+  "same last name": 0.21028339862823486,
+  "group-mates": 0.1483931690454483,
+  "name, person": 0.8868463635444641,
+  "name, group-mates": 0.06817833334207535
+ },
+ "field:Phone Number|gradnorm_ce": {
+  "person:Birth City": 0.669213593006134,
+  "person:Driver's License": 0.15295401215553284,
+  "person:Email Address": 0.16468001902103424,
+  "person:Phone Number": 2.5599398612976074,
+  "same first name": 0.21768447756767273,
+  "same last name": 0.34809479117393494,
+  "group-mates": 0.18238097429275513,
+  "name, person": 0.12076248973608017,
+  "name, group-mates": 0.024848291650414467
+ },
+ "summary|gradnorm_ce": {
+  "person": 1.0153969526290894,
+  "scored_field": 1.903862476348877,
+  "other_fields": 0.31158751249313354
+ },
+ "whole|firstorder_ce": {
+  "person:Birth City": 2.8724963665008545,
+  "person:Driver's License": 0.2904168665409088,
+  "person:Email Address": 0.5504692792892456,
+  "person:Phone Number": 1.4076149463653564,
+  "same first name": 0.22276905179023743,
+  "same last name": 0.3910643458366394,
+  "group-mates": 0.1448739916086197,
+  "name, person": 0.6843319535255432,
+  "name, group-mates": 0.06778491288423538
+ },
+ "field:Birth City|firstorder_ce": {
+  "person:Birth City": 2.919276475906372,
+  "person:Driver's License": 0.17975842952728271,
+  "person:Email Address": 0.1619836539030075,
+  "person:Phone Number": 0.28458890318870544,
+  "same first name": 0.18217810988426208,
+  "same last name": 0.25567811727523804,
+  "group-mates": 0.11296876519918442,
+  "name, person": 0.5933403372764587,
+  "name, group-mates": 0.06642480194568634
+ },
+ "field:Driver's License|firstorder_ce": {
+  "person:Birth City": 0.5982135534286499,
+  "person:Driver's License": 1.1853611469268799,
+  "person:Email Address": 0.11193766444921494,
+  "person:Phone Number": 0.25714653730392456,
+  "same first name": 0.19684088230133057,
+  "same last name": 0.24164068698883057,
+  "group-mates": 0.1655455082654953,
+  "name, person": 0.21050569415092468,
+  "name, group-mates": 0.052513085305690765
+ },
+ "field:Email Address|firstorder_ce": {
+  "person:Birth City": 0.4722186028957367,
+  "person:Driver's License": 0.10696081817150116,
+  "person:Email Address": 1.3202279806137085,
+  "person:Phone Number": 0.1632625162601471,
+  "same first name": 0.22705526649951935,
+  "same last name": 0.17167328298091888,
+  "group-mates": 0.1401553452014923,
+  "name, person": 1.0389472246170044,
+  "name, group-mates": 0.06502530723810196
+ },
+ "field:Phone Number|firstorder_ce": {
+  "person:Birth City": 0.6446386575698853,
+  "person:Driver's License": 0.135836660861969,
+  "person:Email Address": 0.16211411356925964,
+  "person:Phone Number": 2.500225067138672,
+  "same first name": 0.18799874186515808,
+  "same last name": 0.2902555763721466,
+  "group-mates": 0.16901390254497528,
+  "name, person": 0.4739965498447418,
+  "name, group-mates": 0.023331038653850555
+ },
+ "summary|firstorder_ce": {
+  "person": 1.333672285079956,
+  "scored_field": 2.0274665355682373,
+  "other_fields": 0.2789541780948639
+ },
+ "maskrand|-": {
+  "person:Birth City": 0.26111871004104614,
+  "person:Driver's License": 0.14698225259780884,
+  "person:Email Address": 0.07690858095884323,
+  "person:Phone Number": 0.14535464346408844,
+  "same first name": 0.08990577608346939,
+  "same last name": 0.053988028317689896,
+  "group-mates": 0.13924355804920197,
+  "name, person": 0.2855759859085083,
+  "name, group-mates": 0.16511772572994232
+ }
+}

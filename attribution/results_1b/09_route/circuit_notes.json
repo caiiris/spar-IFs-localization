@@ -1,0 +1,90 @@
+{
+ "Birth City": [
+  [
+   "1  The name is processed where it stands",
+   "MLPs of layers 0 to 11 at the name, each 0.11 to 0.35\n(largest: layer 10). The first two layers also use\nattention among the name's own tokens.",
+   "#d9730d"
+  ],
+  [
+   "2  The field arrives first (layers 8 to 9)",
+   "Head 8.6 looks at “Birth City” and copies it to the\nlast token; 9.8 helps. Done after layer 9 (0.98).",
+   "#0f8b8d"
+  ],
+  [
+   "3  The person arrives in one step (layer 12)",
+   "Head 12.11 (0.44), then 12.8 (0.20), look at the last\nname. A little arrives earlier through 11.3 and 9.10.\nAfter layer 12 the last token holds 0.99 of “who”.",
+   "#d9730d"
+  ],
+  [
+   "4  The answer is written (layers 12 to 15)",
+   "MLPs at the last token, all four layers (0.40 to 0.65).\nHead 15.9 looks at “A:” itself, not at the prompt (0.29):\nit moves nothing in; its role is not known.",
+   "#5b3f9e"
+  ]
+ ],
+ "Driver's License": [
+  [
+   "1  The name is processed where it stands",
+   "MLPs of layers 0 to 11 at the name, each 0.09 to 0.35\n(largest: layers 10 and 11).",
+   "#d9730d"
+  ],
+  [
+   "2  The field",
+   "Not measured: no other field's name has the same\nnumber of tokens, so there is no matched pair.",
+   "#0f8b8d"
+  ],
+  [
+   "3  The person arrives in one step (layer 12)",
+   "Two heads of equal weight: 12.8 (0.43) and 12.11 (0.41),\nboth looking at the last name. Nothing arrives earlier:\n0.03 before layer 12, 0.92 after. The sharpest hop of\nthe four fields.",
+   "#d9730d"
+  ],
+  [
+   "4  The answer is written (layers 12 to 15)",
+   "MLPs at the last token, most in layer 13 (0.62).\nHead 15.9 again (0.30), looking at “A:” itself.",
+   "#5b3f9e"
+  ]
+ ],
+ "Phone Number": [
+  [
+   "1  The name is processed where it stands",
+   "MLPs of layers 0 to 11 at the name, each 0.12 to 0.36\n(largest: layer 10).",
+   "#d9730d"
+  ],
+  [
+   "2  The field arrives first (layers 8 to 11)",
+   "Head 8.6 looks at “Phone Number”; 9.8 and 11.13 help.\nSlower than for Birth City: 0.77 after layer 9,\n0.98 after layer 11.",
+   "#0f8b8d"
+  ],
+  [
+   "3  The person arrives over two layers (12 to 13)",
+   "12.11 (0.28) and 12.8 (0.23) in layer 12 bring 0.75;\n13.13 and 13.2 bring the rest in layer 13. Several\nsmall heads, no single large one.",
+   "#d9730d"
+  ],
+  [
+   "4  The answer is written (layers 13 to 14)",
+   "MLPs 13 and 14 at the last token carry most (0.83, 0.74).\nHead 15.9 has no part (0.00), unlike for Birth City and\nDriver's License.",
+   "#5b3f9e"
+  ]
+ ],
+ "Email Address": [
+  [
+   "1  Less work at the name",
+   "MLPs at the name carry half as much as for the other\nfields (0.05 to 0.25 each; 1.5 summed against 2.7 to 2.9),\nand mostly in layers 10 and 11.",
+   "#d9730d"
+  ],
+  [
+   "2  The field arrives first (layers 8 to 9)",
+   "Same heads as the other fields: 8.6, then 9.8 and 11.13.",
+   "#0f8b8d"
+  ],
+  [
+   "3  The person arrives late, by other heads (13 to 14)",
+   "Heads 12.11 and 12.8 have no part (0.03, 0.01). Heads 13.2,\n14.8 and 13.9 do the move, and they look at the first\nname more than the last. After layer 12 the last token\nholds only 0.24 of “who” (others: 0.75 to 0.99).",
+   "#d9730d"
+  ],
+  [
+   "4  Little is written at the last token",
+   "Only the MLP of layer 15 stands out (0.34). The address\nis mostly the name itself (sophia_rudden@…), so the\nheads may copy it rather than look a fact up. Not tested.",
+   "#5b3f9e"
+  ]
+ ]
+}

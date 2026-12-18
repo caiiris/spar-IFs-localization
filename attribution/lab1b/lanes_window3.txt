@@ -1,0 +1,9 @@
+# Third window (2026-12-11): N5, N7, N8 on GPU 0, after the circuits lane has finished its last job (2 processes per GPU).
+fwd 0 until grep -q "circ gpu0 [A-Z]* 2 exit" ../results_1b/_runner/runner.log; do sleep 30; done
+fwd 0 python norm.py run hybrid --bos && python norm.py report hybrid
+fwd 0 for r in runC hybrid run6 runB; do python lens.py run $r --bos; done; python lens.py run runC --bos --which base; for r in runC hybrid run6 runB; do python lens.py report $r; done
+fwd 0 python norm.py run run6 --bos --per-group 100 --draws 1 && python norm.py report run6
+fwd 0 python direct.py run runC --bos && python direct.py report runC
+fwd 0 python direct.py run hybrid --bos && python direct.py report hybrid
+fwd 0 python norm.py run runC --bos && python norm.py report runC
+fwd 0 python direct.py run run6 --bos --per-group 60 && python direct.py report run6

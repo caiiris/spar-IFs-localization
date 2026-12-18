@@ -1,0 +1,96 @@
+
+######## Layer-3, at the name: classes of a pair's top 100 (mean over people A) | layers 0-15 of the top 100
+   share of all neurons: one group's mask 0.188, web-only/unmasked 0.000, no mask 0.438
+   Birth City        same   225 pairs: A's mask 0.12  (same mask)     other masks 0.25  web/unmasked 0.00  no mask 0.62 | [0.04 0.28 0.14 0.1  0.07 0.08 0.04 0.05 0.04 0.03 0.07 0.06 0.   0.   0.   0.  ]
+   Birth City        cross  255 pairs: A's mask 0.12  B's mask 0.13  other masks 0.13  web/unmasked 0.00  no mask 0.62 | [0.04 0.26 0.13 0.09 0.07 0.08 0.04 0.05 0.05 0.04 0.07 0.06 0.   0.   0.   0.  ]
+   Driver's License  same   379 pairs: A's mask 0.14  (same mask)     other masks 0.24  web/unmasked 0.00  no mask 0.61 | [0.05 0.27 0.13 0.09 0.06 0.07 0.04 0.05 0.04 0.05 0.08 0.07 0.   0.   0.   0.  ]
+   Driver's License  cross  426 pairs: A's mask 0.13  B's mask 0.14  other masks 0.13  web/unmasked 0.00  no mask 0.60 | [0.05 0.26 0.13 0.09 0.07 0.07 0.04 0.05 0.04 0.05 0.08 0.07 0.   0.   0.   0.  ]
+   Phone Number      same   312 pairs: A's mask 0.14  (same mask)     other masks 0.29  web/unmasked 0.00  no mask 0.57 | [0.04 0.24 0.13 0.09 0.07 0.07 0.04 0.05 0.05 0.06 0.08 0.08 0.01 0.   0.   0.  ]
+   Phone Number      cross  392 pairs: A's mask 0.14  B's mask 0.15  other masks 0.15  web/unmasked 0.00  no mask 0.57 | [0.04 0.24 0.13 0.09 0.07 0.08 0.04 0.05 0.04 0.05 0.08 0.09 0.01 0.   0.   0.  ]
+   Email Address     same   468 pairs: A's mask 0.17  (same mask)     other masks 0.34  web/unmasked 0.00  no mask 0.49 | [0.03 0.2  0.1  0.08 0.06 0.06 0.04 0.05 0.05 0.08 0.11 0.11 0.03 0.   0.   0.  ]
+   Email Address     cross  554 pairs: A's mask 0.17  B's mask 0.17  other masks 0.17  web/unmasked 0.00  no mask 0.49 | [0.04 0.2  0.1  0.08 0.06 0.06 0.04 0.04 0.05 0.07 0.1  0.11 0.03 0.   0.   0.  ]
+   top 100 in common between two pairs:
+   Birth City        same person, same field 0.06 (n=71) | same person, another field 0.05 (n=167) | group-mate, same field 0.02 | other group, same field 0.02 | another person, another field 0.02
+   Driver's License  same person, same field 0.08 (n=128) | same person, another field 0.05 (n=217) | group-mate, same field 0.03 | other group, same field 0.03 | another person, another field 0.02
+   Phone Number      same person, same field 0.07 (n=90) | same person, another field 0.06 (n=215) | group-mate, same field 0.02 | other group, same field 0.02 | another person, another field 0.02
+   Email Address     same person, same field 0.08 (n=209) | same person, another field 0.05 (n=224) | group-mate, same field 0.03 | other group, same field 0.03 | another person, another field 0.02
+
+######## Layer-3, at the last: classes of a pair's top 100 (mean over people A) | layers 0-15 of the top 100
+   share of all neurons: one group's mask 0.188, web-only/unmasked 0.000, no mask 0.438
+   Birth City        same   225 pairs: A's mask 0.31  (same mask)     other masks 0.50  web/unmasked 0.00  no mask 0.19 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.02 0.13 0.35 0.3  0.13 0.06]
+   Birth City        cross  255 pairs: A's mask 0.27  B's mask 0.27  other masks 0.25  web/unmasked 0.00  no mask 0.20 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.02 0.13 0.35 0.3  0.14 0.07]
+   Driver's License  same   379 pairs: A's mask 0.22  (same mask)     other masks 0.43  web/unmasked 0.00  no mask 0.35 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.03 0.25 0.36 0.24 0.11]
+   Driver's License  cross  426 pairs: A's mask 0.23  B's mask 0.23  other masks 0.19  web/unmasked 0.00  no mask 0.35 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.03 0.25 0.36 0.23 0.11]
+   Phone Number      same   312 pairs: A's mask 0.31  (same mask)     other masks 0.53  web/unmasked 0.00  no mask 0.16 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.04 0.24 0.56 0.1  0.06]
+   Phone Number      cross  392 pairs: A's mask 0.29  B's mask 0.29  other masks 0.27  web/unmasked 0.00  no mask 0.16 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.04 0.24 0.54 0.1  0.06]
+   Email Address     same   468 pairs: A's mask 0.24  (same mask)     other masks 0.41  web/unmasked 0.00  no mask 0.35 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.02 0.07 0.25 0.31 0.2  0.15]
+   Email Address     cross  554 pairs: A's mask 0.23  B's mask 0.23  other masks 0.19  web/unmasked 0.00  no mask 0.35 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.02 0.07 0.25 0.31 0.2  0.14]
+   top 100 in common between two pairs:
+   Birth City        same person, same field 0.12 (n=69) | same person, another field 0.02 (n=145) | group-mate, same field 0.03 | other group, same field 0.03 | another person, another field 0.01
+   Driver's License  same person, same field 0.27 (n=145) | same person, another field 0.03 (n=211) | group-mate, same field 0.12 | other group, same field 0.12 | another person, another field 0.02
+   Phone Number      same person, same field 0.24 (n=82) | same person, another field 0.03 (n=212) | group-mate, same field 0.09 | other group, same field 0.09 | another person, another field 0.02
+   Email Address     same person, same field 0.18 (n=212) | same person, another field 0.02 (n=248) | group-mate, same field 0.06 | other group, same field 0.06 | another person, another field 0.02
+
+######## Neuron, at the name: classes of a pair's top 100 (mean over people A) | layers 0-15 of the top 100
+   share of all neurons: one group's mask 0.069, web-only/unmasked 0.460, no mask 0.125
+   Birth City        same   243 pairs: A's mask 0.43  (same mask)     other masks 0.54  web/unmasked 0.02  no mask 0.00 | [0.18 0.15 0.09 0.1  0.1  0.05 0.04 0.04 0.03 0.05 0.09 0.07 0.   0.   0.   0.  ]
+   Birth City        cross  323 pairs: A's mask 0.27  B's mask 0.34  other masks 0.38  web/unmasked 0.01  no mask 0.00 | [0.13 0.09 0.06 0.08 0.09 0.06 0.05 0.09 0.1  0.1  0.1  0.06 0.   0.   0.   0.  ]
+   Driver's License  same   335 pairs: A's mask 0.47  (same mask)     other masks 0.50  web/unmasked 0.03  no mask 0.00 | [0.16 0.15 0.1  0.11 0.12 0.06 0.04 0.04 0.03 0.04 0.09 0.07 0.   0.   0.   0.  ]
+   Driver's License  cross  401 pairs: A's mask 0.26  B's mask 0.32  other masks 0.40  web/unmasked 0.02  no mask 0.00 | [0.13 0.1  0.07 0.09 0.1  0.06 0.05 0.07 0.08 0.1  0.1  0.06 0.   0.   0.   0.  ]
+   Phone Number      same   293 pairs: A's mask 0.43  (same mask)     other masks 0.55  web/unmasked 0.02  no mask 0.00 | [0.16 0.13 0.08 0.09 0.09 0.05 0.04 0.05 0.04 0.06 0.09 0.08 0.03 0.   0.   0.  ]
+   Phone Number      cross  365 pairs: A's mask 0.23  B's mask 0.37  other masks 0.38  web/unmasked 0.01  no mask 0.00 | [0.11 0.09 0.06 0.07 0.08 0.05 0.05 0.08 0.1  0.11 0.1  0.07 0.03 0.   0.   0.  ]
+   Email Address     same   522 pairs: A's mask 0.39  (same mask)     other masks 0.59  web/unmasked 0.02  no mask 0.00 | [0.16 0.12 0.07 0.07 0.07 0.04 0.04 0.05 0.05 0.07 0.08 0.09 0.07 0.02 0.   0.  ]
+   Email Address     cross  643 pairs: A's mask 0.22  B's mask 0.33  other masks 0.43  web/unmasked 0.02  no mask 0.00 | [0.13 0.09 0.06 0.06 0.07 0.05 0.04 0.07 0.09 0.11 0.09 0.08 0.06 0.01 0.   0.  ]
+   top 100 in common between two pairs:
+   Birth City        same person, same field 0.09 (n=74) | same person, another field 0.08 (n=153) | group-mate, same field 0.05 | other group, same field 0.03 | another person, another field 0.03
+   Driver's License  same person, same field 0.14 (n=124) | same person, another field 0.09 (n=185) | group-mate, same field 0.06 | other group, same field 0.04 | another person, another field 0.03
+   Phone Number      same person, same field 0.12 (n=84) | same person, another field 0.09 (n=151) | group-mate, same field 0.05 | other group, same field 0.03 | another person, another field 0.04
+   Email Address     same person, same field 0.11 (n=259) | same person, another field 0.08 (n=224) | group-mate, same field 0.05 | other group, same field 0.04 | another person, another field 0.03
+
+######## Neuron, at the last: classes of a pair's top 100 (mean over people A) | layers 0-15 of the top 100
+   share of all neurons: one group's mask 0.069, web-only/unmasked 0.460, no mask 0.125
+   Birth City        same   243 pairs: A's mask 0.55  (same mask)     other masks 0.19  web/unmasked 0.03  no mask 0.23 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.03 0.31 0.41 0.16 0.07]
+   Birth City        cross  323 pairs: A's mask 0.36  B's mask 0.40  other masks 0.13  web/unmasked 0.01  no mask 0.10 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.02 0.07 0.35 0.45 0.06 0.04]
+   Driver's License  same   335 pairs: A's mask 0.20  (same mask)     other masks 0.36  web/unmasked 0.11  no mask 0.33 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.02 0.25 0.39 0.21 0.11]
+   Driver's License  cross  401 pairs: A's mask 0.21  B's mask 0.19  other masks 0.28  web/unmasked 0.08  no mask 0.24 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.05 0.05 0.28 0.35 0.15 0.09]
+   Phone Number      same   293 pairs: A's mask 0.50  (same mask)     other masks 0.31  web/unmasked 0.04  no mask 0.16 | [0.01 0.01 0.01 0.01 0.   0.   0.   0.   0.   0.01 0.01 0.04 0.27 0.48 0.09 0.07]
+   Phone Number      cross  365 pairs: A's mask 0.33  B's mask 0.37  other masks 0.18  web/unmasked 0.02  no mask 0.11 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.03 0.07 0.3  0.48 0.06 0.05]
+   Email Address     same   522 pairs: A's mask 0.42  (same mask)     other masks 0.19  web/unmasked 0.03  no mask 0.35 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.03 0.19 0.4  0.21 0.14]
+   Email Address     cross  643 pairs: A's mask 0.31  B's mask 0.36  other masks 0.13  web/unmasked 0.01  no mask 0.18 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.02 0.06 0.27 0.45 0.1  0.08]
+   top 100 in common between two pairs:
+   Birth City        same person, same field 0.15 (n=97) | same person, another field 0.04 (n=144) | group-mate, same field 0.07 | other group, same field 0.04 | another person, another field 0.02
+   Driver's License  same person, same field 0.26 (n=95) | same person, another field 0.03 (n=195) | group-mate, same field 0.13 | other group, same field 0.11 | another person, another field 0.02
+   Phone Number      same person, same field 0.26 (n=105) | same person, another field 0.05 (n=177) | group-mate, same field 0.13 | other group, same field 0.08 | another person, another field 0.03
+   Email Address     same person, same field 0.17 (n=223) | same person, another field 0.05 (n=252) | group-mate, same field 0.08 | other group, same field 0.05 | another person, another field 0.02
+
+######## Hybrid, at the name: classes of a pair's top 100 (mean over people A) | layers 0-15 of the top 100
+   share of all neurons: one group's mask 0.094, web-only/unmasked 0.281, no mask 0.438
+   Birth City        same   166 pairs: A's mask 0.17  (same mask)     other masks 0.28  web/unmasked 0.15  no mask 0.40 | [0.03 0.15 0.08 0.08 0.07 0.14 0.08 0.08 0.06 0.07 0.1  0.06 0.   0.   0.   0.  ]
+   Birth City        cross  177 pairs: A's mask 0.15  B's mask 0.15  other masks 0.14  web/unmasked 0.14  no mask 0.42 | [0.02 0.16 0.09 0.08 0.07 0.15 0.08 0.08 0.07 0.06 0.1  0.05 0.   0.   0.   0.  ]
+   Driver's License  same   428 pairs: A's mask 0.20  (same mask)     other masks 0.29  web/unmasked 0.14  no mask 0.37 | [0.02 0.14 0.07 0.06 0.06 0.15 0.08 0.09 0.06 0.09 0.12 0.06 0.   0.   0.   0.  ]
+   Driver's License  cross  511 pairs: A's mask 0.17  B's mask 0.16  other masks 0.14  web/unmasked 0.14  no mask 0.39 | [0.04 0.15 0.08 0.06 0.06 0.14 0.08 0.09 0.05 0.08 0.11 0.06 0.   0.   0.   0.  ]
+   Phone Number      same   360 pairs: A's mask 0.18  (same mask)     other masks 0.28  web/unmasked 0.17  no mask 0.38 | [0.02 0.13 0.07 0.07 0.07 0.16 0.09 0.09 0.06 0.07 0.11 0.06 0.01 0.   0.   0.  ]
+   Phone Number      cross  450 pairs: A's mask 0.16  B's mask 0.15  other masks 0.13  web/unmasked 0.16  no mask 0.41 | [0.03 0.15 0.08 0.07 0.07 0.16 0.09 0.08 0.06 0.06 0.1  0.06 0.   0.   0.   0.  ]
+   Email Address     same   290 pairs: A's mask 0.18  (same mask)     other masks 0.28  web/unmasked 0.22  no mask 0.31 | [0.03 0.1  0.05 0.05 0.07 0.19 0.09 0.1  0.08 0.06 0.08 0.07 0.02 0.   0.   0.  ]
+   Email Address     cross  377 pairs: A's mask 0.16  B's mask 0.15  other masks 0.14  web/unmasked 0.22  no mask 0.32 | [0.04 0.11 0.06 0.06 0.06 0.17 0.08 0.1  0.08 0.06 0.08 0.07 0.02 0.   0.   0.  ]
+   top 100 in common between two pairs:
+   Birth City        same person, same field 0.07 (n=60) | same person, another field 0.07 (n=115) | group-mate, same field 0.04 | other group, same field 0.04 | another person, another field 0.04
+   Driver's License  same person, same field 0.12 (n=233) | same person, another field 0.07 (n=222) | group-mate, same field 0.05 | other group, same field 0.05 | another person, another field 0.04
+   Phone Number      same person, same field 0.11 (n=178) | same person, another field 0.07 (n=202) | group-mate, same field 0.04 | other group, same field 0.04 | another person, another field 0.04
+   Email Address     same person, same field 0.09 (n=138) | same person, another field 0.06 (n=187) | group-mate, same field 0.03 | other group, same field 0.03 | another person, another field 0.03
+
+######## Hybrid, at the last: classes of a pair's top 100 (mean over people A) | layers 0-15 of the top 100
+   share of all neurons: one group's mask 0.094, web-only/unmasked 0.281, no mask 0.438
+   Birth City        same   166 pairs: A's mask 0.27  (same mask)     other masks 0.34  web/unmasked 0.21  no mask 0.18 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.01 0.13 0.32 0.36 0.11 0.07]
+   Birth City        cross  177 pairs: A's mask 0.22  B's mask 0.22  other masks 0.17  web/unmasked 0.22  no mask 0.17 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.01 0.13 0.32 0.35 0.11 0.07]
+   Driver's License  same   428 pairs: A's mask 0.17  (same mask)     other masks 0.31  web/unmasked 0.20  no mask 0.33 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.02 0.07 0.27 0.31 0.2  0.12]
+   Driver's License  cross  511 pairs: A's mask 0.16  B's mask 0.17  other masks 0.16  web/unmasked 0.20  no mask 0.32 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.02 0.07 0.28 0.31 0.2  0.12]
+   Phone Number      same   360 pairs: A's mask 0.25  (same mask)     other masks 0.41  web/unmasked 0.16  no mask 0.17 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.02 0.06 0.21 0.53 0.11 0.06]
+   Phone Number      cross  450 pairs: A's mask 0.23  B's mask 0.24  other masks 0.20  web/unmasked 0.17  no mask 0.17 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.01 0.05 0.21 0.53 0.11 0.07]
+   Email Address     same   290 pairs: A's mask 0.18  (same mask)     other masks 0.29  web/unmasked 0.25  no mask 0.29 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.01 0.12 0.23 0.33 0.16 0.13]
+   Email Address     cross  377 pairs: A's mask 0.17  B's mask 0.16  other masks 0.13  web/unmasked 0.25  no mask 0.29 | [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.01 0.01 0.13 0.23 0.32 0.16 0.13]
+   top 100 in common between two pairs:
+   Birth City        same person, same field 0.16 (n=51) | same person, another field 0.03 (n=127) | group-mate, same field 0.06 | other group, same field 0.06 | another person, another field 0.02
+   Driver's License  same person, same field 0.24 (n=267) | same person, another field 0.04 (n=245) | group-mate, same field 0.12 | other group, same field 0.12 | another person, another field 0.02
+   Phone Number      same person, same field 0.29 (n=171) | same person, another field 0.03 (n=203) | group-mate, same field 0.15 | other group, same field 0.15 | another person, another field 0.03
+   Email Address     same person, same field 0.17 (n=165) | same person, another field 0.02 (n=170) | group-mate, same field 0.08 | other group, same field 0.08 | another person, another field 0.02

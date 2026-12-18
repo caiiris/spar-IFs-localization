@@ -1,0 +1,2 @@
+# Third runner, 2026-12-10 23:13 PT: the Neuron reset run moved from GPU 2 (memory full next to Matryoshka) to GPU 0 (next to circuits).
+resetN0 0 python resets.py run run6 --bos && python resets.py report run6

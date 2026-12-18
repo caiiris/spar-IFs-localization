@@ -1,0 +1,6 @@
+# Fifth window (2026-12-11): extraction with <eot> on GPU 3 (slot freed by pausing the Layer-2 resets), then the resets resume.
+ext 3 python extract.py run run6 && python extract.py report run6
+ext 3 python extract.py run hybrid && python extract.py report hybrid
+ext 3 python extract.py run runC && python extract.py report runC
+ext 3 python extract.py run runB && python extract.py report runB
+ext 3 python resets.py run runB --bos && python resets.py report runB

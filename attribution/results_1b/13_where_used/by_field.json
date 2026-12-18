@@ -1,0 +1,506 @@
+{
+"runC|name|Birth City|same|classes": {
+"A": 0.12205555555555557,
+"B": 0.12205555555555557,
+"other": 0.25416239316239314,
+"web": 0.0,
+"none": 0.6237820512820514
+},
+"runC|name|Birth City|cross|classes": {
+"A": 0.11880490956072351,
+"B": 0.12644444444444444,
+"other": 0.13431007751937982,
+"web": 0.0,
+"none": 0.6204405684754521
+},
+"runC|name|Driver's License|same|classes": {
+"A": 0.1418020202020202,
+"B": 0.1418020202020202,
+"other": 0.24409595959595962,
+"web": 0.0,
+"none": 0.6141020202020202
+},
+"runC|name|Driver's License|cross|classes": {
+"A": 0.13244954954954957,
+"B": 0.13779369369369368,
+"other": 0.12991711711711712,
+"web": 0.0,
+"none": 0.5998396396396397
+},
+"runC|name|Phone Number|same|classes": {
+"A": 0.14490098039215688,
+"B": 0.14490098039215688,
+"other": 0.28811274509803925,
+"web": 0.0,
+"none": 0.566986274509804
+},
+"runC|name|Phone Number|cross|classes": {
+"A": 0.1367346600331675,
+"B": 0.1465257048092869,
+"other": 0.1492346600331675,
+"web": 0.0,
+"none": 0.5675049751243781
+},
+"runC|name|Email Address|same|classes": {
+"A": 0.16843382352941177,
+"B": 0.16843382352941177,
+"other": 0.337562908496732,
+"web": 0.0,
+"none": 0.49400326797385624
+},
+"runC|name|Email Address|cross|classes": {
+"A": 0.16856605222734256,
+"B": 0.16904301075268816,
+"other": 0.16954301075268816,
+"web": 0.0,
+"none": 0.49284792626728113
+},
+"runC|name|Birth City|overlap": {
+"same_person": 0.06380281690140845,
+"same_person_other_field": 0.05137724550898204,
+"group_mate": 0.02183338309943267,
+"other_group": 0.0218075,
+"other_field": 0.0206425
+},
+"runC|name|Driver's License|overlap": {
+"same_person": 0.08375,
+"same_person_other_field": 0.05327188940092167,
+"group_mate": 0.029870000000000004,
+"other_group": 0.029347500000000002,
+"other_field": 0.021215
+},
+"runC|name|Phone Number|overlap": {
+"same_person": 0.07077777777777777,
+"same_person_other_field": 0.0572093023255814,
+"group_mate": 0.0242875,
+"other_group": 0.0237325,
+"other_field": 0.02214
+},
+"runC|name|Email Address|overlap": {
+"same_person": 0.07985645933014354,
+"same_person_other_field": 0.05,
+"group_mate": 0.02678,
+"other_group": 0.027375,
+"other_field": 0.020085000000000002
+},
+"runC|last|Birth City|same|classes": {
+"A": 0.3077663817663817,
+"B": 0.3077663817663817,
+"other": 0.4994330484330484,
+"web": 0.0,
+"none": 0.19280056980056975
+},
+"runC|last|Birth City|cross|classes": {
+"A": 0.2726744186046512,
+"B": 0.27452971576227386,
+"other": 0.2508475452196383,
+"web": 0.0,
+"none": 0.2019483204134367
+},
+"runC|last|Driver's License|same|classes": {
+"A": 0.2179747474747475,
+"B": 0.2179747474747475,
+"other": 0.4301585858585859,
+"web": 0.0,
+"none": 0.35186666666666666
+},
+"runC|last|Driver's License|cross|classes": {
+"A": 0.22603783783783785,
+"B": 0.23069189189189188,
+"other": 0.19255765765765767,
+"web": 0.0,
+"none": 0.3507126126126126
+},
+"runC|last|Phone Number|same|classes": {
+"A": 0.3081205882352941,
+"B": 0.3081205882352941,
+"other": 0.5329049019607843,
+"web": 0.0,
+"none": 0.15897450980392155
+},
+"runC|last|Phone Number|cross|classes": {
+"A": 0.28631011608623547,
+"B": 0.2856077943615257,
+"other": 0.2662155887230514,
+"web": 0.0,
+"none": 0.1618665008291874
+},
+"runC|last|Email Address|same|classes": {
+"A": 0.2399411764705882,
+"B": 0.2399411764705882,
+"other": 0.41030065359477125,
+"web": 0.0,
+"none": 0.3497581699346405
+},
+"runC|last|Email Address|cross|classes": {
+"A": 0.23449308755760367,
+"B": 0.22735330261136713,
+"other": 0.18953840245775727,
+"web": 0.0,
+"none": 0.3486152073732719
+},
+"runC|last|Birth City|overlap": {
+"same_person": 0.11840579710144927,
+"same_person_other_field": 0.017793103448275862,
+"group_mate": 0.03326440177252585,
+"other_group": 0.03299000000000001,
+"other_field": 0.013145
+},
+"runC|last|Driver's License|overlap": {
+"same_person": 0.2673103448275862,
+"same_person_other_field": 0.025639810426540285,
+"group_mate": 0.11649000000000001,
+"other_group": 0.11667250000000001,
+"other_field": 0.017902500000000002
+},
+"runC|last|Phone Number|overlap": {
+"same_person": 0.24146341463414636,
+"same_person_other_field": 0.02566037735849057,
+"group_mate": 0.09239000000000001,
+"other_group": 0.0915275,
+"other_field": 0.0174525
+},
+"runC|last|Email Address|overlap": {
+"same_person": 0.17665094339622642,
+"same_person_other_field": 0.0225,
+"group_mate": 0.06037500000000001,
+"other_group": 0.05984000000000001,
+"other_field": 0.0161575
+},
+"run6|name|Birth City|same|classes": {
+"A": 0.4332165354330708,
+"B": 0.4332165354330708,
+"other": 0.5443320209973752,
+"web": 0.022451443569553805,
+"none": 0.0
+},
+"run6|name|Birth City|cross|classes": {
+"A": 0.2678074324324324,
+"B": 0.3360349099099099,
+"other": 0.38144144144144143,
+"web": 0.014716216216216216,
+"none": 0.0
+},
+"run6|name|Driver's License|same|classes": {
+"A": 0.47202908277404926,
+"B": 0.47202908277404926,
+"other": 0.5000425055928412,
+"web": 0.027928411633109614,
+"none": 0.0
+},
+"run6|name|Driver's License|cross|classes": {
+"A": 0.2605534759358289,
+"B": 0.32094295900178255,
+"other": 0.396836898395722,
+"web": 0.021666666666666667,
+"none": 0.0
+},
+"run6|name|Phone Number|same|classes": {
+"A": 0.42551273885350316,
+"B": 0.42551273885350316,
+"other": 0.5549203821656051,
+"web": 0.01956687898089172,
+"none": 0.0
+},
+"run6|name|Phone Number|cross|classes": {
+"A": 0.2322972972972973,
+"B": 0.3723828828828828,
+"other": 0.38262702702702706,
+"web": 0.012692792792792793,
+"none": 0.0
+},
+"run6|name|Email Address|same|classes": {
+"A": 0.3860531045751634,
+"B": 0.3860531045751634,
+"other": 0.5897230392156863,
+"web": 0.02409967320261438,
+"none": 0.00012418300653594771
+},
+"run6|name|Email Address|cross|classes": {
+"A": 0.219971615720524,
+"B": 0.3270451237263464,
+"other": 0.43368995633187774,
+"web": 0.019256914119359533,
+"none": 3.6390101892285295e-05
+},
+"run6|name|Birth City|overlap": {
+"same_person": 0.09310810810810811,
+"same_person_other_field": 0.08450980392156864,
+"group_mate": 0.04900630150266602,
+"other_group": 0.03317000000000001,
+"other_field": 0.0332075
+},
+"run6|name|Driver's License|overlap": {
+"same_person": 0.14064516129032262,
+"same_person_other_field": 0.08913513513513514,
+"group_mate": 0.05994778067885118,
+"other_group": 0.04025750000000001,
+"other_field": 0.031860000000000006
+},
+"run6|name|Phone Number|overlap": {
+"same_person": 0.12416666666666669,
+"same_person_other_field": 0.08794701986754967,
+"group_mate": 0.05079959169785642,
+"other_group": 0.03397000000000001,
+"other_field": 0.0357475
+},
+"run6|name|Email Address|overlap": {
+"same_person": 0.1110810810810811,
+"same_person_other_field": 0.0824107142857143,
+"group_mate": 0.052065000000000014,
+"other_group": 0.04114750000000001,
+"other_field": 0.032535
+},
+"run6|last|Birth City|same|classes": {
+"A": 0.5473280839895012,
+"B": 0.5473280839895012,
+"other": 0.1934698162729659,
+"web": 0.028964566929133857,
+"none": 0.23023753280839895
+},
+"run6|last|Birth City|cross|classes": {
+"A": 0.36124324324324325,
+"B": 0.4041407657657658,
+"other": 0.1251846846846847,
+"web": 0.009688063063063064,
+"none": 0.09974324324324324
+},
+"run6|last|Driver's License|same|classes": {
+"A": 0.20472930648769574,
+"B": 0.20472930648769574,
+"other": 0.3619284116331096,
+"web": 0.1063434004474273,
+"none": 0.32699888143176736
+},
+"run6|last|Driver's License|cross|classes": {
+"A": 0.20508556149732624,
+"B": 0.19103475935828879,
+"other": 0.2792219251336898,
+"web": 0.08139304812834225,
+"none": 0.24326470588235294
+},
+"run6|last|Phone Number|same|classes": {
+"A": 0.49552441613588116,
+"B": 0.49552441613588116,
+"other": 0.3108057324840765,
+"web": 0.03861995753715499,
+"none": 0.15504989384288748
+},
+"run6|last|Phone Number|cross|classes": {
+"A": 0.3324621621621622,
+"B": 0.36934054054054055,
+"other": 0.17579909909909908,
+"web": 0.016998198198198197,
+"none": 0.10540000000000001
+},
+"run6|last|Email Address|same|classes": {
+"A": 0.4240343137254901,
+"B": 0.4240343137254901,
+"other": 0.19110049019607842,
+"web": 0.03038235294117647,
+"none": 0.3544828431372548
+},
+"run6|last|Email Address|cross|classes": {
+"A": 0.3118740902474527,
+"B": 0.3623588064046579,
+"other": 0.1331331877729258,
+"web": 0.013897379912663757,
+"none": 0.17873653566229988
+},
+"run6|last|Birth City|overlap": {
+"same_person": 0.14814432989690723,
+"same_person_other_field": 0.039375,
+"group_mate": 0.07381233000906617,
+"other_group": 0.038555000000000006,
+"other_field": 0.019267500000000003
+},
+"run6|last|Driver's License|overlap": {
+"same_person": 0.2621052631578948,
+"same_person_other_field": 0.0337948717948718,
+"group_mate": 0.12565816857440168,
+"other_group": 0.11473500000000002,
+"other_field": 0.0205525
+},
+"run6|last|Phone Number|overlap": {
+"same_person": 0.2582857142857143,
+"same_person_other_field": 0.05305084745762712,
+"group_mate": 0.12672938761546357,
+"other_group": 0.08480750000000001,
+"other_field": 0.0269425
+},
+"run6|last|Email Address|overlap": {
+"same_person": 0.16511210762331838,
+"same_person_other_field": 0.04642857142857142,
+"group_mate": 0.07530500000000001,
+"other_group": 0.04675750000000001,
+"other_field": 0.0233175
+},
+"hybrid|name|Birth City|same|classes": {
+"A": 0.16596278317152108,
+"B": 0.16596278317152108,
+"other": 0.2823220064724919,
+"web": 0.150962783171521,
+"none": 0.40075242718446596
+},
+"hybrid|name|Birth City|cross|classes": {
+"A": 0.15006554307116104,
+"B": 0.15099625468164796,
+"other": 0.13889700374531835,
+"web": 0.1427078651685393,
+"none": 0.4173333333333334
+},
+"hybrid|name|Driver's License|same|classes": {
+"A": 0.20229576107899808,
+"B": 0.20229576107899808,
+"other": 0.28668593448940266,
+"web": 0.13626974951830442,
+"none": 0.37474855491329484
+},
+"hybrid|name|Driver's License|cross|classes": {
+"A": 0.1674858906525573,
+"B": 0.1624320987654321,
+"other": 0.14098677248677247,
+"web": 0.13596649029982366,
+"none": 0.39312874779541446
+},
+"hybrid|name|Phone Number|same|classes": {
+"A": 0.175125,
+"B": 0.175125,
+"other": 0.2792869318181818,
+"web": 0.16738257575757576,
+"none": 0.3782054924242424
+},
+"hybrid|name|Phone Number|cross|classes": {
+"A": 0.15732148900169204,
+"B": 0.14552199661590526,
+"other": 0.13126903553299493,
+"web": 0.15845008460236887,
+"none": 0.4074373942470389
+},
+"hybrid|name|Email Address|same|classes": {
+"A": 0.18438930348258703,
+"B": 0.18438930348258703,
+"other": 0.2836542288557214,
+"web": 0.22375248756218905,
+"none": 0.30820398009950245
+},
+"hybrid|name|Email Address|cross|classes": {
+"A": 0.16430065359477122,
+"B": 0.15196732026143792,
+"other": 0.13814596949891067,
+"web": 0.22146732026143792,
+"none": 0.3241187363834423
+},
+"hybrid|name|Birth City|overlap": {
+"same_person": 0.07383333333333333,
+"same_person_other_field": 0.06695652173913043,
+"group_mate": 0.03725259189443921,
+"other_group": 0.035472500000000004,
+"other_field": 0.0350675
+},
+"hybrid|name|Driver's License|overlap": {
+"same_person": 0.12141630901287553,
+"same_person_other_field": 0.07306306306306308,
+"group_mate": 0.050945000000000004,
+"other_group": 0.049697500000000006,
+"other_field": 0.036777500000000005
+},
+"hybrid|name|Phone Number|overlap": {
+"same_person": 0.11275280898876405,
+"same_person_other_field": 0.07331683168316833,
+"group_mate": 0.041717500000000005,
+"other_group": 0.03993000000000001,
+"other_field": 0.036785000000000005
+},
+"hybrid|name|Email Address|overlap": {
+"same_person": 0.09231884057971014,
+"same_person_other_field": 0.06069518716577541,
+"group_mate": 0.033355,
+"other_group": 0.0325575,
+"other_field": 0.0286875
+},
+"hybrid|last|Birth City|same|classes": {
+"A": 0.26725728155339806,
+"B": 0.26725728155339806,
+"other": 0.3448300970873786,
+"web": 0.21075242718446602,
+"none": 0.1771601941747573
+},
+"hybrid|last|Birth City|cross|classes": {
+"A": 0.215438202247191,
+"B": 0.22206741573033711,
+"other": 0.17140074906367045,
+"web": 0.21877153558052434,
+"none": 0.17232209737827714
+},
+"hybrid|last|Driver's License|same|classes": {
+"A": 0.16822928709055876,
+"B": 0.16822928709055876,
+"other": 0.3063583815028902,
+"web": 0.1997967244701349,
+"none": 0.3256156069364162
+},
+"hybrid|last|Driver's License|cross|classes": {
+"A": 0.15649382716049384,
+"B": 0.16501410934744268,
+"other": 0.15867195767195766,
+"web": 0.2019514991181658,
+"none": 0.31786860670194006
+},
+"hybrid|last|Phone Number|same|classes": {
+"A": 0.24865624999999997,
+"B": 0.24865624999999997,
+"other": 0.41459469696969703,
+"web": 0.16222348484848484,
+"none": 0.1745255681818182
+},
+"hybrid|last|Phone Number|cross|classes": {
+"A": 0.22552453468697123,
+"B": 0.23899069373942466,
+"other": 0.19807783417935704,
+"web": 0.1658917089678511,
+"none": 0.17151522842639594
+},
+"hybrid|last|Email Address|same|classes": {
+"A": 0.18009203980099503,
+"B": 0.18009203980099503,
+"other": 0.2862114427860697,
+"web": 0.24502736318407964,
+"none": 0.28866915422885575
+},
+"hybrid|last|Email Address|cross|classes": {
+"A": 0.16628540305010894,
+"B": 0.16196840958605666,
+"other": 0.13453703703703704,
+"web": 0.2466677559912854,
+"none": 0.290541394335512
+},
+"hybrid|last|Birth City|overlap": {
+"same_person": 0.15823529411764706,
+"same_person_other_field": 0.028188976377952753,
+"group_mate": 0.059687950072011525,
+"other_group": 0.05982500000000001,
+"other_field": 0.018580000000000006
+},
+"hybrid|last|Driver's License|overlap": {
+"same_person": 0.24250936329588016,
+"same_person_other_field": 0.035265306122448985,
+"group_mate": 0.11617250000000001,
+"other_group": 0.11526750000000001,
+"other_field": 0.024865
+},
+"hybrid|last|Phone Number|overlap": {
+"same_person": 0.2890058479532164,
+"same_person_other_field": 0.032906403940886696,
+"group_mate": 0.149055,
+"other_group": 0.148675,
+"other_field": 0.025020000000000004
+},
+"hybrid|last|Email Address|overlap": {
+"same_person": 0.17466666666666666,
+"same_person_other_field": 0.023470588235294118,
+"group_mate": 0.080335,
+"other_group": 0.0799325,
+"other_field": 0.018155
+}
+}

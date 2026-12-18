@@ -1,0 +1,3 @@
+# Second runner, 2026-12-10 23:10 PT: the two long reset runs, restarted with the controls ordered draw by draw and resumed from what was already read.
+resetH 1 python resets.py run hybrid --bos && python resets.py report hybrid
+resetN 2 python resets.py run run6 --bos && python resets.py report run6

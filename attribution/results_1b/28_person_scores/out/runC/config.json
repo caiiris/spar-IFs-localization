@@ -1,0 +1,42 @@
+{
+ "repo": "MrGonao/lacuna-olmo2-1b-masked",
+ "repo_commit": "a670a79b052d033d87d2d26be8230b14cca7e51e",
+ "base": "allenai/OLMo-2-0425-1B",
+ "base_revision": "stage1-step1907359-tokens4001B",
+ "script_commit": "6411c483a9aaa6e52f6ad2b61d2dd3a45c1156d1",
+ "torch": "2.14.1+cu132",
+ "device": "cuda",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "tf32": false,
+ "started": "2026-12-13 03:03:26 UTC",
+ "part": "run",
+ "run": "runC",
+ "bos": true,
+ "dtype": "float32",
+ "people": 1050,
+ "prompts": 40550,
+ "dropped": 0,
+ "scores": [
+  "gradnorm_ce",
+  "snip_ce",
+  "firstorder_ce",
+  "fisher_ce",
+  "gradnorm_lo",
+  "snip_lo",
+  "firstorder_lo",
+  "fisher_lo",
+  "act_name",
+  "act_last",
+  "act_answer",
+  "actdiff_name",
+  "actdiff_last",
+  "actdiff_answer"
+ ],
+ "check": {
+  "fisher_ce": 1.586288090038579e-05,
+  "gradnorm_ce": 7.786901733197737e-06,
+  "fisher_lo": 3.44348995895416e-06,
+  "gradnorm_lo": 1.7305208075413248e-06
+ },
+ "limit": 0
+}

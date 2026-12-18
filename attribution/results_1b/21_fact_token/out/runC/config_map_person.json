@@ -1,0 +1,163 @@
+{
+ "repo": "MrGonao/lacuna-olmo2-1b-masked",
+ "repo_commit": "a670a79b052d033d87d2d26be8230b14cca7e51e",
+ "base": "allenai/OLMo-2-0425-1B",
+ "base_revision": "stage1-step1907359-tokens4001B",
+ "script_commit": "6411c483a9aaa6e52f6ad2b61d2dd3a45c1156d1",
+ "torch": "2.14.1+cu132",
+ "device": "cuda",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "tf32": false,
+ "started": "2026-12-13 02:45:35 UTC",
+ "run": "runC",
+ "contrast": "person",
+ "metric": "fact",
+ "bos": true,
+ "dtype": "float32",
+ "n_pairs": 600,
+ "stats": {
+  "questions": 25557,
+  "known_file": true,
+  "people_known": {
+   "Birth City": 281,
+   "Driver's License": 334,
+   "Email Address": 395,
+   "Phone Number": 352
+  },
+  "counts": {
+   "Birth City": {
+    "allowed": [
+     6800,
+     450
+    ],
+    "k_median": 0.0,
+    "loose": [
+     1416,
+     263
+    ],
+    "fact": [
+     1498,
+     279
+    ],
+    "known": [
+     1742,
+     212
+    ],
+    "fact+known": [
+     1045,
+     184
+    ],
+    "fact+known, same group": [
+     374,
+     126
+    ],
+    "fact+known+plain": [
+     1045,
+     184
+    ]
+   },
+   "Driver's License": {
+    "allowed": [
+     3484,
+     386
+    ],
+    "k_median": 4.0,
+    "loose": [
+     3260,
+     378
+    ],
+    "fact": [
+     1466,
+     262
+    ],
+    "known": [
+     1796,
+     271
+    ],
+    "fact+known": [
+     1182,
+     228
+    ],
+    "fact+known, same group": [
+     422,
+     151
+    ],
+    "fact+known+plain": [
+     1182,
+     228
+    ]
+   },
+   "Email Address": {
+    "allowed": [
+     15784,
+     505
+    ],
+    "k_median": 0.0,
+    "loose": [
+     8907,
+     423
+    ],
+    "fact": [
+     8915,
+     430
+    ],
+    "known": [
+     9156,
+     377
+    ],
+    "fact+known": [
+     7764,
+     370
+    ],
+    "fact+known, same group": [
+     2548,
+     336
+    ],
+    "fact+known+plain": [
+     530,
+     97
+    ]
+   },
+   "Phone Number": {
+    "allowed": [
+     648,
+     178
+    ],
+    "k_median": 3.0,
+    "loose": [
+     604,
+     161
+    ],
+    "fact": [
+     340,
+     135
+    ],
+    "known": [
+     402,
+     105
+    ],
+    "fact+known": [
+     282,
+     99
+    ],
+    "fact+known, same group": [
+     116,
+     60
+    ],
+    "fact+known+plain": [
+     282,
+     99
+    ]
+   }
+  }
+ },
+ "classes": [
+  "name",
+  "mid",
+  "colon",
+  "prefix",
+  "last"
+ ],
+ "heads": 16,
+ "max_pairs": 150
+}

@@ -1,0 +1,29 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:41,  4.27it/s]Loading weights:  32%|███▏      | 58/179 [00:00<00:00, 203.86it/s]Loading weights:  57%|█████▋    | 102/179 [00:00<00:00, 276.24it/s]Loading weights:  82%|████████▏ | 146/179 [00:00<00:00, 320.55it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 277.23it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 4266.31it/s]
+runC act 0/40550 0s
+runC act 1600/40550 7s
+runC act 3200/40550 14s
+runC act 4800/40550 22s
+runC act 6400/40550 30s
+runC act 8000/40550 39s
+runC act 9600/40550 48s
+runC act 11200/40550 58s
+runC act 12800/40550 69s
+runC act 14400/40550 79s
+runC act 16000/40550 90s
+runC act 17600/40550 100s
+runC act 19200/40550 112s
+runC act 20800/40550 124s
+runC act 22400/40550 136s
+runC act 24000/40550 163s
+runC act 25600/40550 196s
+runC act 27200/40550 232s
+runC act 28800/40550 270s
+runC act 30400/40550 313s
+runC act 32000/40550 354s
+runC act 33600/40550 391s
+runC act 35200/40550 429s
+runC act 36800/40550 469s
+runC act 38400/40550 512s
+runC act 40000/40550 558s
+SCORES_ACT_DONE runC 579s

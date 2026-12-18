@@ -1,0 +1,96 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5363.48it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:23,  7.56it/s]Loading weights:  39%|███▊      | 69/179 [00:00<00:00, 286.31it/s]Loading weights:  68%|██████▊   | 122/179 [00:00<00:00, 369.02it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 370.14it/s]
+hybrid g0 uniform step 0 k 11726 loss 6.677 1s
+hybrid g0 uniform step 100 k 50174 loss 2.785 46s
+hybrid g0 uniform step 200 k 7174 loss 2.841 88s
+hybrid g0 uniform step 300 k 74779 loss 2.675 129s
+hybrid g0 uniform step 400 k 96854 loss 2.930 175s
+hybrid g0 uniform step 500 k 105938 loss 3.112 204s
+hybrid g0 uniform step 600 k 75186 loss 2.804 252s
+hybrid g0 uniform step 700 k 17918 loss 2.219 302s
+hybrid g0 uniform step 800 k 114655 loss 2.630 345s
+hybrid g0 uniform step 900 k 121927 loss 3.434 382s
+hybrid g0 uniform step 1000 k 11476 loss 2.166 419s
+hybrid g0 uniform step 1100 k 94421 loss 2.501 456s
+hybrid g0 uniform step 1200 k 24008 loss 2.286 492s
+hybrid g0 uniform step 1300 k 44354 loss 2.114 530s
+hybrid g0 uniform step 1400 k 45498 loss 2.023 569s
+hybrid g0 uniform step 1500 k 29883 loss 1.884 607s
+hybrid g0 uniform step 1600 k 37975 loss 2.041 646s
+hybrid g0 uniform step 1700 k 3884 loss 2.557 684s
+hybrid g0 uniform step 1800 k 38748 loss 1.833 722s
+hybrid g0 uniform step 1900 k 23798 loss 1.742 761s
+hybrid g0 restore top 0.0000 (0 units): held-out answer loss g0 1.42, g3 1.07, g5 0.88
+hybrid g0 restore top 0.0005 (65 units): held-out answer loss g0 2.79, g3 2.46, g5 2.32
+hybrid g0 restore top 0.0010 (131 units): held-out answer loss g0 2.84, g3 2.41, g5 2.29
+hybrid g0 restore top 0.0020 (262 units): held-out answer loss g0 2.64, g3 2.20, g5 2.03
+hybrid g0 restore top 0.0050 (656 units): held-out answer loss g0 3.20, g3 2.67, g5 2.47
+hybrid g0 restore top 0.0100 (1313 units): held-out answer loss g0 3.76, g3 3.23, g5 3.09
+hybrid g0 restore top 0.0200 (2626 units): held-out answer loss g0 4.88, g3 4.29, g5 4.21
+hybrid g0 restore top 0.0500 (6566 units): held-out answer loss g0 5.84, g3 5.62, g5 5.56
+hybrid g0 restore top 0.1000 (13132 units): held-out answer loss g0 6.34, g3 6.11, g5 6.07
+MATTR_DONE hybrid g0 uniform 848s
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 5530.16it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 2/179 [00:00<00:09, 19.22it/s]Loading weights:  39%|███▊      | 69/179 [00:00<00:00, 392.01it/s]Loading weights:  64%|██████▎   | 114/179 [00:00<00:00, 416.25it/s]Loading weights:  94%|█████████▍| 169/179 [00:00<00:00, 461.46it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 432.21it/s]
+hybrid g3 uniform step 0 k 103250 loss 4.487 1s
+hybrid g3 uniform step 100 k 4364 loss 4.114 40s
+hybrid g3 uniform step 200 k 96332 loss 3.491 78s
+hybrid g3 uniform step 300 k 88144 loss 2.796 117s
+hybrid g3 uniform step 400 k 58838 loss 2.576 155s
+hybrid g3 uniform step 500 k 119391 loss 2.588 193s
+hybrid g3 uniform step 600 k 109055 loss 2.934 232s
+hybrid g3 uniform step 700 k 47738 loss 2.282 271s
+hybrid g3 uniform step 800 k 61507 loss 2.107 309s
+hybrid g3 uniform step 900 k 73282 loss 2.586 348s
+hybrid g3 uniform step 1000 k 16171 loss 2.187 386s
+hybrid g3 uniform step 1100 k 10986 loss 1.918 425s
+hybrid g3 uniform step 1200 k 57333 loss 2.139 464s
+hybrid g3 uniform step 1300 k 54002 loss 2.145 503s
+hybrid g3 uniform step 1400 k 36473 loss 2.039 541s
+hybrid g3 uniform step 1500 k 69641 loss 2.265 580s
+hybrid g3 uniform step 1600 k 91635 loss 2.767 618s
+hybrid g3 uniform step 1700 k 22748 loss 1.969 657s
+hybrid g3 uniform step 1800 k 66358 loss 2.070 696s
+hybrid g3 uniform step 1900 k 51426 loss 2.040 734s
+hybrid g3 restore top 0.0000 (0 units): held-out answer loss g0 1.42, g3 1.07, g5 0.88
+hybrid g3 restore top 0.0005 (65 units): held-out answer loss g0 2.75, g3 2.55, g5 2.36
+hybrid g3 restore top 0.0010 (131 units): held-out answer loss g0 2.92, g3 2.80, g5 2.57
+hybrid g3 restore top 0.0020 (262 units): held-out answer loss g0 2.64, g3 2.56, g5 2.26
+hybrid g3 restore top 0.0050 (656 units): held-out answer loss g0 3.12, g3 3.08, g5 2.81
+hybrid g3 restore top 0.0100 (1313 units): held-out answer loss g0 3.33, g3 3.25, g5 2.92
+hybrid g3 restore top 0.0200 (2626 units): held-out answer loss g0 4.13, g3 4.11, g5 3.90
+hybrid g3 restore top 0.0500 (6566 units): held-out answer loss g0 5.39, g3 5.41, g5 5.29
+hybrid g3 restore top 0.1000 (13132 units): held-out answer loss g0 6.06, g3 6.13, g5 5.97
+MATTR_DONE hybrid g3 uniform 821s
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 4105.99it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:  20%|██        | 36/179 [00:00<00:00, 358.62it/s]Loading weights:  57%|█████▋    | 102/179 [00:00<00:00, 524.71it/s]Loading weights:  87%|████████▋ | 156/179 [00:00<00:00, 517.88it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 491.38it/s]
+hybrid g5 uniform step 0 k 15199 loss 8.415 1s
+hybrid g5 uniform step 100 k 71284 loss 3.165 40s
+hybrid g5 uniform step 200 k 92073 loss 3.425 79s
+hybrid g5 uniform step 300 k 29151 loss 2.756 118s
+hybrid g5 uniform step 400 k 63997 loss 2.564 156s
+hybrid g5 uniform step 500 k 74090 loss 2.587 194s
+hybrid g5 uniform step 600 k 22240 loss 2.514 233s
+hybrid g5 uniform step 700 k 4442 loss 2.856 271s
+hybrid g5 uniform step 800 k 34903 loss 2.126 309s
+hybrid g5 uniform step 900 k 109875 loss 3.002 347s
+hybrid g5 uniform step 1000 k 59317 loss 2.621 386s
+hybrid g5 uniform step 1100 k 13686 loss 2.242 425s
+hybrid g5 uniform step 1200 k 38509 loss 2.404 463s
+hybrid g5 uniform step 1300 k 75870 loss 2.395 502s
+hybrid g5 uniform step 1400 k 16364 loss 2.062 540s
+hybrid g5 uniform step 1500 k 33479 loss 1.989 579s
+hybrid g5 uniform step 1600 k 34479 loss 1.716 617s
+hybrid g5 uniform step 1700 k 62071 loss 2.304 656s
+hybrid g5 uniform step 1800 k 121742 loss 3.147 694s
+hybrid g5 uniform step 1900 k 42821 loss 2.261 732s
+hybrid g5 restore top 0.0000 (0 units): held-out answer loss g0 1.42, g3 1.07, g5 0.88
+hybrid g5 restore top 0.0005 (65 units): held-out answer loss g0 2.92, g3 2.66, g5 2.67
+hybrid g5 restore top 0.0010 (131 units): held-out answer loss g0 3.10, g3 2.86, g5 2.87
+hybrid g5 restore top 0.0020 (262 units): held-out answer loss g0 3.29, g3 3.04, g5 3.10
+hybrid g5 restore top 0.0050 (656 units): held-out answer loss g0 3.25, g3 2.94, g5 3.02
+hybrid g5 restore top 0.0100 (1313 units): held-out answer loss g0 3.52, g3 3.31, g5 3.44
+hybrid g5 restore top 0.0200 (2626 units): held-out answer loss g0 4.57, g3 4.34, g5 4.57
+hybrid g5 restore top 0.0500 (6566 units): held-out answer loss g0 5.18, g3 4.92, g5 5.17
+hybrid g5 restore top 0.1000 (13132 units): held-out answer loss g0 5.80, g3 5.64, g5 5.83
+MATTR_DONE hybrid g5 uniform 819s

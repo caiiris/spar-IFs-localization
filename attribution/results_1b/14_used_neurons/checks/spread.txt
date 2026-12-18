@@ -1,0 +1,114 @@
+== Neuron: 2700 rows
+  g0 other reset@0.05 n 150 mean -0.00013 se 0.00006 median -0.000010 positive 0.46 top-8 share of positive sum 0.43
+  g0 other reset@0.25 n 150 mean -0.00028 se 0.00022 median -0.000041 positive 0.47 top-8 share of positive sum 0.57
+  g0 other mean       n 150 mean +0.01691 se 0.01653 median -0.000002 positive 0.50 top-8 share of positive sum 0.96
+  g0 own   reset@0.05 n 150 mean +0.00075 se 0.00019 median +0.000276 positive 0.83 top-8 share of positive sum 0.50
+  g0 own   reset@0.25 n 150 mean +0.00364 se 0.00088 median +0.001262 positive 0.85 top-8 share of positive sum 0.51
+  g0 own   mean       n 150 mean +0.00735 se 0.00243 median +0.001239 positive 0.75 top-8 share of positive sum 0.67
+  g0 web   reset@0.05 n 150 mean -0.00000 se 0.00000 median +0.000001 positive 0.53 top-8 share of positive sum 0.34
+  g0 web   reset@0.25 n 150 mean -0.00001 se 0.00001 median -0.000006 positive 0.47 top-8 share of positive sum 0.35
+  g0 web   mean       n 150 mean +0.00004 se 0.00005 median -0.000033 positive 0.45 top-8 share of positive sum 0.38
+  g1 other reset@0.05 n 150 mean +0.00012 se 0.00024 median -0.000031 positive 0.45 top-8 share of positive sum 0.89
+  g1 other reset@0.25 n 150 mean +0.00078 se 0.00116 median -0.000082 positive 0.44 top-8 share of positive sum 0.89
+  g1 other mean       n 150 mean +0.00184 se 0.00208 median +0.000053 positive 0.52 top-8 share of positive sum 0.81
+  g1 own   reset@0.05 n 150 mean +0.00068 se 0.00015 median +0.000191 positive 0.85 top-8 share of positive sum 0.52
+  g1 own   reset@0.25 n 150 mean +0.00344 se 0.00075 median +0.000869 positive 0.85 top-8 share of positive sum 0.53
+  g1 own   mean       n 150 mean +0.00682 se 0.00301 median +0.000975 positive 0.70 top-8 share of positive sum 0.67
+  g1 web   reset@0.05 n 150 mean -0.00000 se 0.00001 median +0.000001 positive 0.51 top-8 share of positive sum 0.39
+  g1 web   reset@0.25 n 150 mean -0.00002 se 0.00003 median +0.000003 positive 0.53 top-8 share of positive sum 0.40
+  g1 web   mean       n 150 mean -0.00008 se 0.00016 median -0.000015 positive 0.47 top-8 share of positive sum 0.41
+  g2 other reset@0.05 n 150 mean -0.00003 se 0.00003 median -0.000008 positive 0.45 top-8 share of positive sum 0.64
+  g2 other reset@0.25 n 150 mean +0.00051 se 0.00041 median -0.000010 positive 0.49 top-8 share of positive sum 0.85
+  g2 other mean       n 150 mean +0.00231 se 0.00103 median +0.000184 positive 0.59 top-8 share of positive sum 0.80
+  g2 own   reset@0.05 n 150 mean +0.00033 se 0.00007 median +0.000093 positive 0.79 top-8 share of positive sum 0.53
+  g2 own   reset@0.25 n 150 mean +0.00184 se 0.00042 median +0.000442 positive 0.82 top-8 share of positive sum 0.56
+  g2 own   mean       n 150 mean +0.00554 se 0.00233 median +0.000536 positive 0.67 top-8 share of positive sum 0.78
+  g2 web   reset@0.05 n 150 mean +0.00000 se 0.00000 median +0.000001 positive 0.55 top-8 share of positive sum 0.36
+  g2 web   reset@0.25 n 150 mean -0.00000 se 0.00001 median +0.000000 positive 0.50 top-8 share of positive sum 0.37
+  g2 web   mean       n 150 mean -0.00006 se 0.00004 median -0.000035 positive 0.47 top-8 share of positive sum 0.37
+  g3 other reset@0.05 n 150 mean -0.00004 se 0.00009 median -0.000021 positive 0.43 top-8 share of positive sum 0.74
+  g3 other reset@0.25 n 150 mean +0.00008 se 0.00032 median -0.000074 positive 0.43 top-8 share of positive sum 0.74
+  g3 other mean       n 150 mean +0.00110 se 0.00076 median +0.000247 positive 0.59 top-8 share of positive sum 0.66
+  g3 own   reset@0.05 n 150 mean +0.00066 se 0.00015 median +0.000187 positive 0.84 top-8 share of positive sum 0.50
+  g3 own   reset@0.25 n 150 mean +0.00342 se 0.00073 median +0.000820 positive 0.85 top-8 share of positive sum 0.54
+  g3 own   mean       n 150 mean +0.00732 se 0.00196 median +0.000835 positive 0.67 top-8 share of positive sum 0.63
+  g3 web   reset@0.05 n 150 mean -0.00000 se 0.00000 median -0.000003 positive 0.44 top-8 share of positive sum 0.43
+  g3 web   reset@0.25 n 150 mean -0.00001 se 0.00001 median -0.000017 positive 0.43 top-8 share of positive sum 0.42
+  g3 web   mean       n 150 mean +0.00001 se 0.00009 median -0.000029 positive 0.46 top-8 share of positive sum 0.56
+  g4 other reset@0.05 n 150 mean +0.00002 se 0.00008 median -0.000018 positive 0.43 top-8 share of positive sum 0.78
+  g4 other reset@0.25 n 150 mean +0.00086 se 0.00061 median -0.000061 positive 0.45 top-8 share of positive sum 0.86
+  g4 other mean       n 150 mean +0.00900 se 0.00498 median +0.000105 positive 0.55 top-8 share of positive sum 0.94
+  g4 own   reset@0.05 n 150 mean +0.00065 se 0.00014 median +0.000220 positive 0.87 top-8 share of positive sum 0.52
+  g4 own   reset@0.25 n 150 mean +0.00326 se 0.00067 median +0.001028 positive 0.89 top-8 share of positive sum 0.53
+  g4 own   mean       n 150 mean +0.01111 se 0.00444 median +0.001063 positive 0.73 top-8 share of positive sum 0.74
+  g4 web   reset@0.05 n 150 mean -0.00000 se 0.00000 median +0.000002 positive 0.58 top-8 share of positive sum 0.27
+  g4 web   reset@0.25 n 150 mean -0.00002 se 0.00001 median -0.000010 positive 0.44 top-8 share of positive sum 0.34
+  g4 web   mean       n 150 mean +0.00003 se 0.00004 median +0.000035 positive 0.53 top-8 share of positive sum 0.38
+  g5 other reset@0.05 n 150 mean -0.00013 se 0.00015 median -0.000011 positive 0.44 top-8 share of positive sum 0.76
+  g5 other reset@0.25 n 150 mean +0.00019 se 0.00051 median -0.000035 positive 0.45 top-8 share of positive sum 0.83
+  g5 other mean       n 150 mean +0.00137 se 0.00088 median +0.000099 positive 0.55 top-8 share of positive sum 0.76
+  g5 own   reset@0.05 n 150 mean +0.00029 se 0.00007 median +0.000137 positive 0.75 top-8 share of positive sum 0.39
+  g5 own   reset@0.25 n 150 mean +0.00163 se 0.00040 median +0.000644 positive 0.79 top-8 share of positive sum 0.43
+  g5 own   mean       n 150 mean +0.00297 se 0.00079 median +0.000528 positive 0.66 top-8 share of positive sum 0.54
+  g5 web   reset@0.05 n 150 mean -0.00001 se 0.00000 median -0.000004 positive 0.39 top-8 share of positive sum 0.49
+  g5 web   reset@0.25 n 150 mean -0.00002 se 0.00001 median -0.000016 positive 0.41 top-8 share of positive sum 0.48
+  g5 web   mean       n 150 mean +0.00005 se 0.00006 median -0.000009 positive 0.49 top-8 share of positive sum 0.46
+  mask neurons, reset@0.25, mean by layer: {0: 0.00549, 1: 0.00458, 2: 0.00297, 3: 0.0051, 4: 0.00272, 5: 0.00157, 6: 0.00409, 7: 0.00312, 8: 0.0037, 9: 0.0023, 10: 0.00083, 11: 0.00096, 12: 0.00044, 13: 0.00164}
+  largest, reset@0.25: [(1, 'other', 'L4.1778', 0.17, 'reset@0.25', 0.1698), (0, 'own', 'L1.6925', 0.11, 'reset@0.25', 0.1103), (4, 'own', 'L0.5553', 0.066, 'reset@0.25', 0.0664), (5, 'other', 'L2.247', 0.066, 'reset@0.25', 0.0658), (1, 'own', 'L0.4396', 0.065, 'reset@0.25', 0.0652), (4, 'other', 'L0.7907', 0.059, 'reset@0.25', 0.0593)]
+  mask neurons, mean, mean by layer: {0: 0.02588, 1: 0.00528, 2: 0.00407, 3: 0.0123, 4: 0.00394, 5: 0.0023, 6: 0.00909, 7: 0.00477, 8: 0.0087, 9: 0.00428, 10: 0.00184, 11: 0.00398, 12: 0.00197, 13: 0.00628}
+  largest, mean: [(0, 'other', 'L0.4790', 2.479, 'reset@0.25', 0.0163), (4, 'other', 'L0.4968', 0.611, 'reset@0.25', 0.0447), (4, 'own', 'L0.5553', 0.568, 'reset@0.25', 0.0664), (1, 'own', 'L0.4396', 0.427, 'reset@0.25', 0.0652), (4, 'other', 'L0.7718', 0.409, 'reset@0.25', 0.0475), (1, 'other', 'L4.1778', 0.306, 'reset@0.25', 0.1698)]
+== Hybrid: 1350 rows
+  g0 other reset@0.05 n 150 mean +0.00009 se 0.00007 median -0.000001 positive 0.50 top-8 share of positive sum 0.75
+  g0 other reset@0.25 n 150 mean +0.00045 se 0.00030 median -0.000012 positive 0.49 top-8 share of positive sum 0.76
+  g0 other mean       n 150 mean +0.00125 se 0.00063 median +0.000122 positive 0.53 top-8 share of positive sum 0.70
+  g0 own   reset@0.05 n 150 mean +0.00016 se 0.00003 median +0.000096 positive 0.67 top-8 share of positive sum 0.33
+  g0 own   reset@0.25 n 150 mean +0.00077 se 0.00014 median +0.000499 positive 0.68 top-8 share of positive sum 0.34
+  g0 own   mean       n 150 mean +0.00135 se 0.00035 median +0.000852 positive 0.65 top-8 share of positive sum 0.36
+  g0 web   reset@0.05 n 150 mean -0.00010 se 0.00003 median -0.000036 positive 0.29 top-8 share of positive sum 0.71
+  g0 web   reset@0.25 n 150 mean -0.00029 se 0.00010 median -0.000165 positive 0.32 top-8 share of positive sum 0.70
+  g0 web   mean       n 150 mean +0.07856 se 0.06052 median +0.000036 positive 0.51 top-8 share of positive sum 1.00
+  g3 other reset@0.05 n 150 mean -0.00002 se 0.00004 median -0.000043 positive 0.39 top-8 share of positive sum 0.76
+  g3 other reset@0.25 n 150 mean +0.00001 se 0.00019 median -0.000156 positive 0.42 top-8 share of positive sum 0.73
+  g3 other mean       n 150 mean +0.00070 se 0.00040 median +0.000215 positive 0.57 top-8 share of positive sum 0.52
+  g3 own   reset@0.05 n 150 mean +0.00002 se 0.00002 median +0.000004 positive 0.51 top-8 share of positive sum 0.34
+  g3 own   reset@0.25 n 150 mean +0.00015 se 0.00007 median +0.000052 positive 0.55 top-8 share of positive sum 0.33
+  g3 own   mean       n 150 mean +0.00065 se 0.00027 median +0.000045 positive 0.53 top-8 share of positive sum 0.48
+  g3 web   reset@0.05 n 150 mean +0.00000 se 0.00001 median -0.000005 positive 0.45 top-8 share of positive sum 0.50
+  g3 web   reset@0.25 n 150 mean +0.00003 se 0.00004 median -0.000019 positive 0.47 top-8 share of positive sum 0.50
+  g3 web   mean       n 150 mean -0.00012 se 0.00009 median -0.000141 positive 0.43 top-8 share of positive sum 0.36
+  g5 other reset@0.05 n 150 mean +0.00001 se 0.00003 median -0.000008 positive 0.47 top-8 share of positive sum 0.58
+  g5 other reset@0.25 n 150 mean +0.00009 se 0.00012 median -0.000033 positive 0.49 top-8 share of positive sum 0.55
+  g5 other mean       n 150 mean +0.00142 se 0.00060 median +0.000199 positive 0.57 top-8 share of positive sum 0.64
+  g5 own   reset@0.05 n 150 mean +0.00003 se 0.00002 median -0.000001 positive 0.49 top-8 share of positive sum 0.50
+  g5 own   reset@0.25 n 150 mean +0.00024 se 0.00012 median +0.000038 positive 0.55 top-8 share of positive sum 0.56
+  g5 own   mean       n 150 mean +0.00095 se 0.00034 median +0.000342 positive 0.63 top-8 share of positive sum 0.58
+  g5 web   reset@0.05 n 150 mean +0.00001 se 0.00001 median -0.000005 positive 0.44 top-8 share of positive sum 0.68
+  g5 web   reset@0.25 n 150 mean +0.00006 se 0.00005 median -0.000015 positive 0.45 top-8 share of positive sum 0.69
+  g5 web   mean       n 150 mean +0.00009 se 0.00014 median -0.000076 positive 0.43 top-8 share of positive sum 0.57
+  mask neurons, reset@0.25, mean by layer: {5: 0.00071, 6: 2e-05, 7: 0.00013, 8: 0.00125, 9: 0.00027, 10: 0.00035, 11: 0.00036, 12: 0.00016, 13: 0.00024}
+  largest, reset@0.25: [(0, 'other', 'L7.8096', 0.034, 'reset@0.25', 0.034), (0, 'other', 'L6.972', 0.025, 'reset@0.25', 0.0246), (3, 'other', 'L7.7830', 0.018, 'reset@0.25', 0.0183), (0, 'own', 'L8.2864', 0.016, 'reset@0.25', 0.0156), (5, 'own', 'L10.4571', 0.014, 'reset@0.25', 0.0142), (5, 'other', 'L9.1752', 0.013, 'reset@0.25', 0.0131)]
+  mask neurons, mean, mean by layer: {5: 0.00111, 6: 0.00061, 7: 0.00091, 8: 0.00242, 9: 0.00095, 10: 0.00135, 11: 0.00053, 12: 0.00038, 13: 0.00059}
+  largest, mean: [(0, 'web', 'L5.6835', 8.475, 'reset@0.25', 0.0001), (0, 'web', 'L5.6927', 3.311, 'reset@0.25', -0.0021), (5, 'other', 'L6.6612', 0.064, 'reset@0.25', 0.0006), (0, 'other', 'L10.3026', 0.056, 'reset@0.25', 0.0005), (0, 'other', 'L6.972', 0.049, 'reset@0.25', 0.0246), (0, 'other', 'L7.8096', 0.046, 'reset@0.25', 0.034)]
+== Layer-3: 900 rows
+  g0 other reset@0.05 n 150 mean +0.00000 se 0.00000 median -0.000001 positive 0.48 top-8 share of positive sum 0.42
+  g0 other reset@0.25 n 150 mean +0.00003 se 0.00002 median +0.000005 positive 0.52 top-8 share of positive sum 0.39
+  g0 other mean       n 150 mean +0.00004 se 0.00008 median +0.000024 positive 0.51 top-8 share of positive sum 0.32
+  g0 own   reset@0.05 n 150 mean -0.00000 se 0.00001 median +0.000001 positive 0.51 top-8 share of positive sum 0.44
+  g0 own   reset@0.25 n 150 mean +0.00004 se 0.00003 median +0.000025 positive 0.54 top-8 share of positive sum 0.45
+  g0 own   mean       n 150 mean -0.00003 se 0.00011 median -0.000010 positive 0.50 top-8 share of positive sum 0.40
+  g3 other reset@0.05 n 150 mean +0.00001 se 0.00001 median +0.000005 positive 0.56 top-8 share of positive sum 0.36
+  g3 other reset@0.25 n 150 mean +0.00004 se 0.00003 median +0.000032 positive 0.56 top-8 share of positive sum 0.37
+  g3 other mean       n 150 mean +0.00022 se 0.00011 median +0.000072 positive 0.57 top-8 share of positive sum 0.30
+  g3 own   reset@0.05 n 150 mean +0.00001 se 0.00001 median +0.000006 positive 0.60 top-8 share of positive sum 0.43
+  g3 own   reset@0.25 n 150 mean +0.00005 se 0.00002 median +0.000030 positive 0.61 top-8 share of positive sum 0.41
+  g3 own   mean       n 150 mean +0.00012 se 0.00008 median +0.000105 positive 0.57 top-8 share of positive sum 0.36
+  g5 other reset@0.05 n 150 mean +0.00000 se 0.00000 median +0.000005 positive 0.55 top-8 share of positive sum 0.35
+  g5 other reset@0.25 n 150 mean +0.00002 se 0.00002 median +0.000022 positive 0.54 top-8 share of positive sum 0.37
+  g5 other mean       n 150 mean +0.00022 se 0.00014 median +0.000087 positive 0.53 top-8 share of positive sum 0.51
+  g5 own   reset@0.05 n 150 mean +0.00000 se 0.00000 median -0.000001 positive 0.47 top-8 share of positive sum 0.34
+  g5 own   reset@0.25 n 150 mean +0.00003 se 0.00002 median -0.000007 positive 0.48 top-8 share of positive sum 0.34
+  g5 own   mean       n 150 mean +0.00015 se 0.00008 median +0.000074 positive 0.53 top-8 share of positive sum 0.32
+  mask neurons, reset@0.25, mean by layer: {5: 4e-05, 6: -1e-05, 7: -1e-05, 8: -3e-05, 9: 0.00012, 10: 5e-05, 11: 9e-05, 12: 4e-05, 13: 4e-05}
+  largest, reset@0.25: [(3, 'own', 'L9.3924', 0.002, 'reset@0.25', 0.0022), (3, 'other', 'L5.7388', 0.002, 'reset@0.25', 0.0015), (0, 'own', 'L11.5365', 0.001, 'reset@0.25', 0.0015), (3, 'own', 'L9.6012', 0.001, 'reset@0.25', 0.0014), (3, 'other', 'L13.2140', 0.001, 'reset@0.25', 0.0013), (0, 'own', 'L11.2514', 0.001, 'reset@0.25', 0.0013)]
+  mask neurons, mean, mean by layer: {5: -5e-05, 6: -1e-05, 7: 8e-05, 8: 0.0001, 9: 0.00025, 10: 0.00031, 11: -0.00012, 12: 0.00011, 13: 7e-05}
+  largest, mean: [(5, 'other', 'L11.7986', 0.01, 'reset@0.25', 0.001), (0, 'own', 'L8.8134', 0.009, 'reset@0.25', 0.001), (5, 'other', 'L11.3922', 0.008, 'reset@0.25', 0.0005), (5, 'other', 'L12.1046', 0.007, 'reset@0.25', 0.0001), (5, 'other', 'L12.7646', 0.006, 'reset@0.25', 0.0011), (5, 'other', 'L11.7570', 0.006, 'reset@0.25', -0.0006)]

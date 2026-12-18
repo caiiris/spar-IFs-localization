@@ -1,0 +1,677 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/179 [00:00<00:06, 25.46it/s]Loading weights:  13%|█▎        | 23/179 [00:00<00:01, 119.91it/s]Loading weights:  20%|██        | 36/179 [00:00<00:01, 99.86it/s] Loading weights:  32%|███▏      | 57/179 [00:00<00:00, 136.02it/s]Loading weights:  45%|████▍     | 80/179 [00:00<00:00, 156.09it/s]Loading weights:  57%|█████▋    | 102/179 [00:00<00:00, 171.94it/s]Loading weights:  68%|██████▊   | 122/179 [00:00<00:00, 173.53it/s]Loading weights:  78%|███████▊  | 140/179 [00:01<00:00, 137.77it/s]Loading weights:  88%|████████▊ | 158/179 [00:01<00:00, 147.30it/s]Loading weights:  97%|█████████▋| 174/179 [00:01<00:00, 150.30it/s]Loading weights: 100%|██████████| 179/179 [00:01<00:00, 146.62it/s]
+# 21_fact_token, Layer-3: pairs and people A per field and gate
+
+25,557 questions with a shared wording; up to 80 partners tried per person and wording. Cells: pairs (people A). A cell under 200 pairs or 50 people is marked `(under)`. Known people per field: {'Birth City': 281, "Driver's License": 334, 'Email Address': 395, 'Phone Number': 352}.
+
+| Field | median k | allowed | loose | fact | known | fact+known | fact+known, same group | fact+known+plain |
+|---|---|---|---|---|---|---|---|---|
+| Birth City | 0.0 | 6,800 (450) | 1,416 (263) | 1,498 (279) | 1,742 (212) | 1,045 (184) | 374 (126) | 1,045 (184) |
+| Driver's License | 4.0 | 3,484 (386) | 3,260 (378) | 1,466 (262) | 1,796 (271) | 1,182 (228) | 422 (151) | 1,182 (228) |
+| Email Address | 0.0 | 15,784 (505) | 8,907 (423) | 8,915 (430) | 9,156 (377) | 7,764 (370) | 2,548 (336) | 530 (97) |
+| Phone Number | 3.0 | 648 (178) | 604 (161) | 340 (135) | 402 (105) | 282 (99) | 116 (60) (under) | 282 (99) |
+FACT_COUNT_DONE runC
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:23,  7.70it/s]Loading weights:  34%|███▎      | 60/179 [00:00<00:00, 310.07it/s]Loading weights:  53%|█████▎    | 95/179 [00:00<00:00, 316.23it/s]Loading weights:  72%|███████▏  | 129/179 [00:00<00:00, 276.85it/s]Loading weights:  89%|████████▉ | 159/179 [00:00<00:00, 281.75it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 287.41it/s]
+runC q: 240 people A, pairs {'same': 666, 'cross': 879, 'first': 42}, {'questions': 25557, 'known_file': True, 'people_known': {'Birth City': 281, "Driver's License": 334, 'Email Address': 395, 'Phone Number': 352}, 'counts': {'Birth City': {'allowed': (6800, 450), 'k_median': 0.0, 'loose': (1416, 263), 'fact': (1498, 279), 'known': (1742, 212), 'fact+known': (1045, 184), 'fact+known, same group': (374, 126), 'fact+known+plain': (1045, 184)}, "Driver's License": {'allowed': (3484, 386), 'k_median': 4.0, 'loose': (3260, 378), 'fact': (1466, 262), 'known': (1796, 271), 'fact+known': (1182, 228), 'fact+known, same group': (422, 151), 'fact+known+plain': (1182, 228)}, 'Email Address': {'allowed': (15784, 505), 'k_median': 0.0, 'loose': (8907, 423), 'fact': (8915, 430), 'known': (9156, 377), 'fact+known': (7764, 370), 'fact+known, same group': (2548, 336), 'fact+known+plain': (530, 97)}, 'Phone Number': {'allowed': (648, 178), 'k_median': 3.0, 'loose': (604, 161), 'fact': (340, 135), 'known': (402, 105), 'fact+known': (282, 99), 'fact+known, same group': (116, 60), 'fact+known+plain': (282, 99)}}}
+harness checks: {'own_values_max_logprob_change': 0.0, 'blocks_sum_rel_error': 8.613893953679508e-08, 'own_res_patch': 0.0}
+runC q person 1/240 pairs 8 5s
+runC q person 11/240 pairs 62 53s
+runC q person 21/240 pairs 117 102s
+runC q person 31/240 pairs 173 151s
+runC q person 41/240 pairs 225 197s
+runC q person 51/240 pairs 308 270s
+runC q person 61/240 pairs 362 319s
+runC q person 71/240 pairs 405 358s
+runC q person 81/240 pairs 472 417s
+runC q person 91/240 pairs 552 488s
+runC q person 101/240 pairs 611 541s
+runC q person 111/240 pairs 671 594s
+runC q person 121/240 pairs 737 653s
+runC q person 131/240 pairs 817 725s
+runC q person 141/240 pairs 873 775s
+runC q person 151/240 pairs 936 834s
+runC q person 161/240 pairs 995 887s
+runC q person 171/240 pairs 1079 963s
+runC q person 181/240 pairs 1156 1032s
+runC q person 191/240 pairs 1231 1101s
+runC q person 201/240 pairs 1299 1163s
+runC q person 211/240 pairs 1365 1223s
+runC q person 221/240 pairs 1444 1296s
+runC q person 231/240 pairs 1534 1374s
+runC q person 240/240 pairs 1587 1427s
+PERSON_DONE runC q 1433s
+# 21_fact_token, Layer-3: the controls of 08 on the fact token
+
+People A 240; pairs built {'same': 666, 'cross': 879, 'first': 42}. Checks: {'own_values_max_logprob_change': 0.0, 'blocks_sum_rel_error': 8.613893953679508e-08, 'own_res_patch': 0.0}.
+Cells: share of the gap closed, mean over people A (95% interval over people). Pairs with a gap of 2 nats or less are left out. A table under 200 pairs or 50 people is marked underpowered and is not interpreted.
+
+Pair counts and k: `counts.md`.
+
+## Birth City; gate `known`; fact token; copied at the name tokens (UNDERPOWERED)
+
+Median k 0.
+
+| Edit | same (113 pairs, 69 people) | cross (150 pairs, 88 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L13 | 0.01 (0.00 to 0.01) | 0.00 (0.00 to 0.01) |
+| mlp_all | 0.68 (0.64 to 0.71) | 0.68 (0.65 to 0.72) |
+| mlp_0-13 | 0.68 (0.64 to 0.71) | 0.68 (0.65 to 0.72) |
+| cls_AB | 0.56 (0.52 to 0.60) | 0.60 (0.56 to 0.64) |
+| cls_A | 0.56 (0.52 to 0.60) | 0.43 (0.39 to 0.47) |
+| cls_B | 0.56 (0.52 to 0.60) | 0.46 (0.43 to 0.50) |
+| cls_othermask | 0.44 (0.40 to 0.48) | 0.33 (0.29 to 0.36) |
+| cls_web | 0.00 (-0.00 to 0.00) | -0.00 (-0.00 to -0.00) |
+| cls_none | 0.46 (0.42 to 0.50) | 0.44 (0.40 to 0.49) |
+| hold100 | 0.19 (0.16 to 0.21) | 0.17 (0.14 to 0.20) |
+| rm100 | 0.07 (0.06 to 0.10) | 0.07 (0.05 to 0.08) |
+| rl100 | 0.01 (0.00 to 0.01) | 0.01 (0.00 to 0.01) |
+
+## Birth City; gate `known`; fact token; copied at the last token (UNDERPOWERED)
+
+Median k 0.
+
+| Edit | same (113 pairs, 69 people) | cross (150 pairs, 88 people) |
+|---|---|---|
+| res_emb | 0.00 (-0.00 to 0.00) | -0.00 (-0.00 to -0.00) |
+| res_L0 | -0.00 (-0.00 to 0.00) | -0.00 (-0.00 to -0.00) |
+| res_L13 | 0.99 (0.99 to 1.00) | 1.00 (1.00 to 1.01) |
+| mlp_all | 0.95 (0.93 to 0.96) | 0.94 (0.92 to 0.97) |
+| mlp_0-13 | 0.80 (0.76 to 0.83) | 0.80 (0.76 to 0.84) |
+| cls_AB | 0.74 (0.69 to 0.78) | 0.77 (0.73 to 0.82) |
+| cls_A | 0.74 (0.69 to 0.78) | 0.56 (0.51 to 0.61) |
+| cls_B | 0.74 (0.69 to 0.78) | 0.57 (0.54 to 0.61) |
+| cls_othermask | 0.51 (0.46 to 0.55) | 0.32 (0.27 to 0.36) |
+| cls_web | 0.00 (-0.00 to 0.00) | -0.00 (-0.00 to -0.00) |
+| cls_none | 0.66 (0.63 to 0.68) | 0.67 (0.66 to 0.69) |
+| hold100 | 0.30 (0.27 to 0.32) | 0.31 (0.28 to 0.35) |
+| rm100 | 0.08 (0.07 to 0.10) | 0.08 (0.07 to 0.10) |
+| rl100 | 0.01 (0.00 to 0.01) | 0.01 (0.00 to 0.01) |
+
+## Birth City; gate `known`; whole answer; copied at the name tokens (UNDERPOWERED)
+
+Median k 0.
+
+| Edit | same (113 pairs, 69 people) | cross (150 pairs, 88 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (1.00 to 1.00) | 1.00 (0.99 to 1.00) |
+| res_L13 | 0.01 (0.00 to 0.01) | 0.00 (0.00 to 0.01) |
+| mlp_all | 0.68 (0.64 to 0.71) | 0.68 (0.65 to 0.72) |
+| mlp_0-13 | 0.68 (0.64 to 0.71) | 0.68 (0.65 to 0.72) |
+| cls_AB | 0.55 (0.51 to 0.59) | 0.60 (0.56 to 0.63) |
+| cls_A | 0.55 (0.51 to 0.59) | 0.42 (0.39 to 0.46) |
+| cls_B | 0.55 (0.51 to 0.59) | 0.44 (0.41 to 0.47) |
+| cls_othermask | 0.43 (0.39 to 0.47) | 0.31 (0.28 to 0.34) |
+| cls_web | 0.00 (-0.00 to 0.00) | -0.00 (-0.00 to 0.00) |
+| cls_none | 0.46 (0.42 to 0.50) | 0.44 (0.39 to 0.48) |
+| hold100 | 0.18 (0.16 to 0.21) | 0.17 (0.14 to 0.20) |
+| rm100 | 0.07 (0.06 to 0.09) | 0.06 (0.05 to 0.08) |
+| rl100 | 0.01 (0.00 to 0.01) | 0.01 (0.00 to 0.01) |
+
+## Birth City; gate `all`; fact token; copied at the name tokens (UNDERPOWERED)
+
+Median k 0.
+
+| Edit | same (145 pairs, 91 people) | cross (218 pairs, 131 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L13 | 0.00 (0.00 to 0.01) | 0.01 (0.00 to 0.01) |
+| mlp_all | 0.68 (0.65 to 0.72) | 0.68 (0.64 to 0.71) |
+| mlp_0-13 | 0.68 (0.65 to 0.72) | 0.68 (0.64 to 0.71) |
+| cls_AB | 0.57 (0.53 to 0.61) | 0.60 (0.57 to 0.63) |
+| cls_A | 0.57 (0.53 to 0.61) | 0.42 (0.39 to 0.46) |
+| cls_B | 0.57 (0.53 to 0.61) | 0.45 (0.42 to 0.48) |
+| cls_othermask | 0.44 (0.41 to 0.48) | 0.31 (0.29 to 0.34) |
+| cls_web | 0.00 (-0.00 to 0.00) | -0.00 (-0.00 to -0.00) |
+| cls_none | 0.47 (0.43 to 0.51) | 0.41 (0.38 to 0.45) |
+| hold100 | 0.19 (0.17 to 0.22) | 0.15 (0.13 to 0.18) |
+| rm100 | 0.07 (0.06 to 0.09) | 0.06 (0.05 to 0.07) |
+| rl100 | 0.01 (0.00 to 0.01) | 0.00 (0.00 to 0.01) |
+
+## Birth City; gate `all`; fact token; copied at the last token (UNDERPOWERED)
+
+Median k 0.
+
+| Edit | same (145 pairs, 91 people) | cross (218 pairs, 131 people) |
+|---|---|---|
+| res_emb | 0.00 (-0.00 to 0.00) | -0.00 (-0.00 to -0.00) |
+| res_L0 | -0.00 (-0.00 to 0.00) | -0.00 (-0.00 to 0.00) |
+| res_L13 | 0.99 (0.99 to 1.00) | 1.00 (0.99 to 1.00) |
+| mlp_all | 0.94 (0.93 to 0.96) | 0.95 (0.93 to 0.97) |
+| mlp_0-13 | 0.78 (0.75 to 0.81) | 0.81 (0.78 to 0.84) |
+| cls_AB | 0.68 (0.63 to 0.73) | 0.77 (0.74 to 0.81) |
+| cls_A | 0.68 (0.63 to 0.73) | 0.55 (0.50 to 0.59) |
+| cls_B | 0.68 (0.63 to 0.73) | 0.57 (0.53 to 0.60) |
+| cls_othermask | 0.53 (0.50 to 0.57) | 0.36 (0.32 to 0.39) |
+| cls_web | 0.00 (-0.00 to 0.00) | -0.00 (-0.00 to -0.00) |
+| cls_none | 0.66 (0.64 to 0.68) | 0.65 (0.64 to 0.67) |
+| hold100 | 0.30 (0.27 to 0.33) | 0.27 (0.24 to 0.31) |
+| rm100 | 0.08 (0.06 to 0.09) | 0.08 (0.06 to 0.09) |
+| rl100 | 0.01 (0.00 to 0.01) | 0.01 (0.00 to 0.01) |
+
+## Birth City; gate `all`; whole answer; copied at the name tokens (UNDERPOWERED)
+
+Median k 0.
+
+| Edit | same (145 pairs, 91 people) | cross (218 pairs, 131 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L13 | 0.00 (0.00 to 0.01) | 0.01 (0.00 to 0.01) |
+| mlp_all | 0.68 (0.65 to 0.71) | 0.67 (0.64 to 0.71) |
+| mlp_0-13 | 0.68 (0.65 to 0.71) | 0.67 (0.64 to 0.71) |
+| cls_AB | 0.54 (0.51 to 0.58) | 0.59 (0.56 to 0.62) |
+| cls_A | 0.54 (0.51 to 0.58) | 0.42 (0.38 to 0.45) |
+| cls_B | 0.54 (0.51 to 0.58) | 0.43 (0.40 to 0.46) |
+| cls_othermask | 0.42 (0.39 to 0.46) | 0.30 (0.27 to 0.33) |
+| cls_web | 0.00 (-0.00 to 0.00) | -0.00 (-0.00 to 0.00) |
+| cls_none | 0.46 (0.43 to 0.50) | 0.41 (0.37 to 0.44) |
+| hold100 | 0.19 (0.16 to 0.22) | 0.15 (0.13 to 0.18) |
+| rm100 | 0.07 (0.05 to 0.09) | 0.06 (0.05 to 0.07) |
+| rl100 | 0.01 (0.00 to 0.01) | 0.00 (0.00 to 0.01) |
+
+## Driver's License; gate `known`; fact token; copied at the name tokens (UNDERPOWERED)
+
+Median k 4.
+
+| Edit | same (106 pairs, 71 people) | cross (164 pairs, 96 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L13 | -0.00 (-0.00 to -0.00) | 0.00 (-0.00 to 0.00) |
+| mlp_all | 0.64 (0.59 to 0.68) | 0.68 (0.64 to 0.71) |
+| mlp_0-13 | 0.64 (0.59 to 0.68) | 0.68 (0.64 to 0.71) |
+| cls_AB | 0.52 (0.48 to 0.57) | 0.59 (0.56 to 0.63) |
+| cls_A | 0.52 (0.48 to 0.57) | 0.43 (0.38 to 0.47) |
+| cls_B | 0.52 (0.48 to 0.57) | 0.43 (0.39 to 0.46) |
+| cls_othermask | 0.44 (0.41 to 0.48) | 0.29 (0.26 to 0.32) |
+| cls_web | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.49 (0.44 to 0.53) | 0.49 (0.45 to 0.52) |
+| hold100 | 0.18 (0.15 to 0.22) | 0.20 (0.17 to 0.22) |
+| rm100 | 0.07 (0.05 to 0.08) | 0.09 (0.08 to 0.11) |
+| rl100 | 0.01 (0.00 to 0.01) | 0.00 (0.00 to 0.01) |
+
+## Driver's License; gate `known`; fact token; copied at the last token (UNDERPOWERED)
+
+Median k 4.
+
+| Edit | same (106 pairs, 71 people) | cross (164 pairs, 96 people) |
+|---|---|---|
+| res_emb | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| res_L0 | -0.00 (-0.00 to 0.00) | -0.00 (-0.00 to 0.00) |
+| res_L13 | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| mlp_all | 0.97 (0.96 to 0.98) | 0.97 (0.96 to 0.98) |
+| mlp_0-13 | 0.89 (0.87 to 0.92) | 0.88 (0.86 to 0.90) |
+| cls_AB | 0.77 (0.72 to 0.82) | 0.84 (0.81 to 0.87) |
+| cls_A | 0.77 (0.72 to 0.82) | 0.66 (0.61 to 0.70) |
+| cls_B | 0.77 (0.72 to 0.82) | 0.61 (0.56 to 0.65) |
+| cls_othermask | 0.70 (0.66 to 0.74) | 0.52 (0.48 to 0.55) |
+| cls_web | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.79 (0.77 to 0.81) | 0.77 (0.75 to 0.79) |
+| hold100 | 0.48 (0.44 to 0.52) | 0.43 (0.39 to 0.47) |
+| rm100 | 0.10 (0.08 to 0.12) | 0.11 (0.09 to 0.12) |
+| rl100 | 0.01 (0.01 to 0.01) | 0.01 (0.01 to 0.01) |
+
+## Driver's License; gate `known`; whole answer; copied at the name tokens (UNDERPOWERED)
+
+Median k 4.
+
+| Edit | same (106 pairs, 71 people) | cross (164 pairs, 96 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L13 | -0.00 (-0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+| mlp_all | 0.64 (0.59 to 0.68) | 0.68 (0.64 to 0.71) |
+| mlp_0-13 | 0.64 (0.59 to 0.68) | 0.68 (0.64 to 0.71) |
+| cls_AB | 0.52 (0.48 to 0.57) | 0.59 (0.56 to 0.62) |
+| cls_A | 0.52 (0.48 to 0.57) | 0.42 (0.38 to 0.46) |
+| cls_B | 0.52 (0.48 to 0.57) | 0.42 (0.39 to 0.46) |
+| cls_othermask | 0.44 (0.40 to 0.47) | 0.29 (0.26 to 0.31) |
+| cls_web | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.49 (0.44 to 0.53) | 0.49 (0.45 to 0.52) |
+| hold100 | 0.18 (0.15 to 0.22) | 0.20 (0.17 to 0.22) |
+| rm100 | 0.06 (0.05 to 0.08) | 0.09 (0.07 to 0.11) |
+| rl100 | 0.00 (0.00 to 0.01) | 0.00 (0.00 to 0.01) |
+
+## Driver's License; gate `all`; fact token; copied at the name tokens (UNDERPOWERED)
+
+Median k 4.
+
+| Edit | same (131 pairs, 85 people) | cross (197 pairs, 112 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L13 | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| mlp_all | 0.64 (0.60 to 0.68) | 0.68 (0.65 to 0.71) |
+| mlp_0-13 | 0.64 (0.60 to 0.68) | 0.68 (0.65 to 0.71) |
+| cls_AB | 0.54 (0.50 to 0.58) | 0.57 (0.54 to 0.61) |
+| cls_A | 0.54 (0.50 to 0.58) | 0.42 (0.38 to 0.46) |
+| cls_B | 0.54 (0.50 to 0.58) | 0.41 (0.38 to 0.44) |
+| cls_othermask | 0.43 (0.40 to 0.47) | 0.30 (0.27 to 0.32) |
+| cls_web | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.49 (0.45 to 0.53) | 0.48 (0.45 to 0.51) |
+| hold100 | 0.20 (0.17 to 0.23) | 0.20 (0.17 to 0.22) |
+| rm100 | 0.07 (0.05 to 0.09) | 0.08 (0.07 to 0.10) |
+| rl100 | 0.01 (0.00 to 0.01) | 0.00 (0.00 to 0.01) |
+
+## Driver's License; gate `all`; fact token; copied at the last token (UNDERPOWERED)
+
+Median k 4.
+
+| Edit | same (131 pairs, 85 people) | cross (197 pairs, 112 people) |
+|---|---|---|
+| res_emb | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| res_L0 | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| res_L13 | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| mlp_all | 0.98 (0.97 to 0.98) | 0.98 (0.97 to 0.98) |
+| mlp_0-13 | 0.88 (0.86 to 0.91) | 0.88 (0.86 to 0.90) |
+| cls_AB | 0.77 (0.72 to 0.81) | 0.83 (0.81 to 0.86) |
+| cls_A | 0.77 (0.72 to 0.81) | 0.66 (0.63 to 0.70) |
+| cls_B | 0.77 (0.72 to 0.81) | 0.61 (0.57 to 0.65) |
+| cls_othermask | 0.69 (0.65 to 0.73) | 0.52 (0.49 to 0.56) |
+| cls_web | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.79 (0.77 to 0.81) | 0.77 (0.75 to 0.78) |
+| hold100 | 0.47 (0.43 to 0.51) | 0.42 (0.38 to 0.46) |
+| rm100 | 0.10 (0.08 to 0.11) | 0.11 (0.09 to 0.12) |
+| rl100 | 0.01 (0.01 to 0.01) | 0.01 (0.01 to 0.01) |
+
+## Driver's License; gate `all`; whole answer; copied at the name tokens (UNDERPOWERED)
+
+Median k 4.
+
+| Edit | same (131 pairs, 85 people) | cross (197 pairs, 112 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (1.00 to 1.00) | 1.00 (0.99 to 1.00) |
+| res_L13 | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| mlp_all | 0.64 (0.60 to 0.67) | 0.68 (0.65 to 0.71) |
+| mlp_0-13 | 0.64 (0.60 to 0.67) | 0.68 (0.65 to 0.71) |
+| cls_AB | 0.53 (0.49 to 0.57) | 0.58 (0.55 to 0.61) |
+| cls_A | 0.53 (0.49 to 0.57) | 0.41 (0.38 to 0.45) |
+| cls_B | 0.53 (0.49 to 0.57) | 0.41 (0.38 to 0.44) |
+| cls_othermask | 0.43 (0.39 to 0.46) | 0.29 (0.27 to 0.32) |
+| cls_web | 0.00 (-0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+| cls_none | 0.49 (0.45 to 0.52) | 0.49 (0.46 to 0.51) |
+| hold100 | 0.20 (0.17 to 0.23) | 0.20 (0.17 to 0.22) |
+| rm100 | 0.07 (0.05 to 0.09) | 0.08 (0.07 to 0.10) |
+| rl100 | 0.00 (0.00 to 0.01) | 0.00 (0.00 to 0.01) |
+
+## Email Address; gate `known`; fact token; copied at the name tokens
+
+Median k 0.
+
+| Edit | same (300 pairs, 166 people) | cross (344 pairs, 182 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L13 | 0.25 (0.23 to 0.27) | 0.21 (0.20 to 0.23) |
+| mlp_all | 0.66 (0.64 to 0.68) | 0.68 (0.66 to 0.69) |
+| mlp_0-13 | 0.66 (0.64 to 0.68) | 0.68 (0.66 to 0.69) |
+| cls_AB | 0.33 (0.30 to 0.35) | 0.47 (0.45 to 0.49) |
+| cls_A | 0.33 (0.30 to 0.35) | 0.28 (0.26 to 0.30) |
+| cls_B | 0.33 (0.30 to 0.35) | 0.31 (0.29 to 0.34) |
+| cls_othermask | 0.45 (0.42 to 0.47) | 0.27 (0.25 to 0.29) |
+| cls_web | 0.00 (0.00 to 0.00) | -0.00 (-0.00 to 0.00) |
+| cls_none | 0.24 (0.22 to 0.26) | 0.25 (0.23 to 0.26) |
+| hold100 | 0.21 (0.19 to 0.23) | 0.20 (0.18 to 0.22) |
+| rm100 | 0.04 (0.03 to 0.05) | 0.05 (0.04 to 0.05) |
+| rl100 | 0.00 (-0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+
+## Email Address; gate `known`; fact token; copied at the last token
+
+Median k 0.
+
+| Edit | same (300 pairs, 166 people) | cross (344 pairs, 182 people) |
+|---|---|---|
+| res_emb | 0.00 (0.00 to 0.00) | -0.00 (-0.00 to 0.00) |
+| res_L0 | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| res_L13 | 0.76 (0.74 to 0.78) | 0.78 (0.76 to 0.80) |
+| mlp_all | 0.46 (0.42 to 0.49) | 0.48 (0.46 to 0.50) |
+| mlp_0-13 | 0.19 (0.16 to 0.21) | 0.20 (0.18 to 0.23) |
+| cls_AB | 0.16 (0.14 to 0.19) | 0.19 (0.17 to 0.22) |
+| cls_A | 0.16 (0.14 to 0.19) | 0.12 (0.10 to 0.14) |
+| cls_B | 0.16 (0.14 to 0.19) | 0.11 (0.10 to 0.13) |
+| cls_othermask | 0.09 (0.07 to 0.11) | 0.07 (0.05 to 0.08) |
+| cls_web | 0.00 (0.00 to 0.00) | -0.00 (-0.00 to 0.00) |
+| cls_none | 0.39 (0.37 to 0.41) | 0.42 (0.39 to 0.44) |
+| hold100 | 0.27 (0.26 to 0.29) | 0.28 (0.26 to 0.30) |
+| rm100 | 0.02 (0.01 to 0.03) | 0.03 (0.02 to 0.04) |
+| rl100 | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+
+## Email Address; gate `known`; whole answer; copied at the name tokens
+
+Median k 0.
+
+| Edit | same (300 pairs, 166 people) | cross (344 pairs, 182 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L13 | 0.18 (0.17 to 0.20) | 0.16 (0.15 to 0.18) |
+| mlp_all | 0.64 (0.62 to 0.65) | 0.65 (0.63 to 0.66) |
+| mlp_0-13 | 0.64 (0.62 to 0.65) | 0.65 (0.63 to 0.66) |
+| cls_AB | 0.35 (0.33 to 0.38) | 0.47 (0.45 to 0.48) |
+| cls_A | 0.35 (0.33 to 0.38) | 0.29 (0.27 to 0.30) |
+| cls_B | 0.35 (0.33 to 0.38) | 0.31 (0.29 to 0.32) |
+| cls_othermask | 0.39 (0.37 to 0.42) | 0.23 (0.22 to 0.25) |
+| cls_web | 0.00 (-0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+| cls_none | 0.26 (0.24 to 0.28) | 0.26 (0.25 to 0.28) |
+| hold100 | 0.17 (0.16 to 0.19) | 0.16 (0.15 to 0.17) |
+| rm100 | 0.04 (0.03 to 0.04) | 0.04 (0.04 to 0.05) |
+| rl100 | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+
+## Email Address; gate `all`; fact token; copied at the name tokens
+
+Median k 0.
+
+| Edit | same (336 pairs, 187 people) | cross (392 pairs, 208 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L13 | 0.24 (0.22 to 0.26) | 0.21 (0.19 to 0.23) |
+| mlp_all | 0.66 (0.64 to 0.68) | 0.67 (0.65 to 0.69) |
+| mlp_0-13 | 0.66 (0.64 to 0.68) | 0.67 (0.65 to 0.68) |
+| cls_AB | 0.33 (0.31 to 0.36) | 0.48 (0.46 to 0.50) |
+| cls_A | 0.33 (0.31 to 0.36) | 0.29 (0.27 to 0.31) |
+| cls_B | 0.33 (0.31 to 0.36) | 0.31 (0.29 to 0.33) |
+| cls_othermask | 0.44 (0.42 to 0.46) | 0.27 (0.25 to 0.29) |
+| cls_web | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.24 (0.22 to 0.26) | 0.25 (0.23 to 0.26) |
+| hold100 | 0.20 (0.18 to 0.22) | 0.19 (0.18 to 0.21) |
+| rm100 | 0.04 (0.04 to 0.05) | 0.04 (0.04 to 0.05) |
+| rl100 | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+
+## Email Address; gate `all`; fact token; copied at the last token
+
+Median k 0.
+
+| Edit | same (336 pairs, 187 people) | cross (392 pairs, 208 people) |
+|---|---|---|
+| res_emb | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| res_L0 | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| res_L13 | 0.77 (0.75 to 0.79) | 0.78 (0.77 to 0.80) |
+| mlp_all | 0.48 (0.45 to 0.51) | 0.49 (0.47 to 0.51) |
+| mlp_0-13 | 0.21 (0.18 to 0.24) | 0.22 (0.19 to 0.24) |
+| cls_AB | 0.18 (0.16 to 0.21) | 0.20 (0.18 to 0.22) |
+| cls_A | 0.18 (0.16 to 0.21) | 0.14 (0.12 to 0.16) |
+| cls_B | 0.18 (0.16 to 0.21) | 0.12 (0.10 to 0.13) |
+| cls_othermask | 0.11 (0.08 to 0.13) | 0.07 (0.06 to 0.09) |
+| cls_web | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.41 (0.38 to 0.43) | 0.42 (0.40 to 0.44) |
+| hold100 | 0.28 (0.26 to 0.29) | 0.28 (0.26 to 0.30) |
+| rm100 | 0.02 (0.01 to 0.03) | 0.03 (0.02 to 0.04) |
+| rl100 | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+
+## Email Address; gate `all`; whole answer; copied at the name tokens
+
+Median k 0.
+
+| Edit | same (336 pairs, 187 people) | cross (392 pairs, 208 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L13 | 0.18 (0.16 to 0.19) | 0.16 (0.15 to 0.17) |
+| mlp_all | 0.64 (0.63 to 0.66) | 0.64 (0.63 to 0.66) |
+| mlp_0-13 | 0.64 (0.63 to 0.66) | 0.64 (0.63 to 0.66) |
+| cls_AB | 0.36 (0.34 to 0.38) | 0.47 (0.45 to 0.48) |
+| cls_A | 0.36 (0.34 to 0.38) | 0.29 (0.27 to 0.31) |
+| cls_B | 0.36 (0.34 to 0.38) | 0.30 (0.29 to 0.32) |
+| cls_othermask | 0.39 (0.37 to 0.41) | 0.23 (0.21 to 0.25) |
+| cls_web | 0.00 (-0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+| cls_none | 0.26 (0.25 to 0.28) | 0.26 (0.25 to 0.28) |
+| hold100 | 0.17 (0.16 to 0.19) | 0.15 (0.14 to 0.17) |
+| rm100 | 0.04 (0.03 to 0.05) | 0.04 (0.04 to 0.05) |
+| rl100 | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+
+## Phone Number; gate `known`; fact token; copied at the name tokens (UNDERPOWERED)
+
+Median k 3.
+
+| Edit | same (41 pairs, 33 people) | cross (60 pairs, 41 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (0.99 to 1.00) | 1.00 (0.99 to 1.00) |
+| res_L13 | 0.00 (-0.00 to 0.01) | 0.00 (-0.00 to 0.00) |
+| mlp_all | 0.66 (0.59 to 0.71) | 0.63 (0.57 to 0.69) |
+| mlp_0-13 | 0.66 (0.59 to 0.71) | 0.63 (0.58 to 0.69) |
+| cls_AB | 0.47 (0.40 to 0.55) | 0.56 (0.52 to 0.61) |
+| cls_A | 0.47 (0.40 to 0.55) | 0.38 (0.33 to 0.42) |
+| cls_B | 0.47 (0.40 to 0.55) | 0.39 (0.34 to 0.44) |
+| cls_othermask | 0.41 (0.34 to 0.48) | 0.27 (0.22 to 0.32) |
+| cls_web | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.48 (0.41 to 0.56) | 0.39 (0.32 to 0.45) |
+| hold100 | 0.20 (0.16 to 0.24) | 0.17 (0.12 to 0.21) |
+| rm100 | 0.06 (0.02 to 0.09) | 0.03 (0.01 to 0.05) |
+| rl100 | 0.00 (-0.00 to 0.01) | 0.00 (-0.00 to 0.01) |
+
+## Phone Number; gate `known`; fact token; copied at the last token (UNDERPOWERED)
+
+Median k 3.
+
+| Edit | same (41 pairs, 33 people) | cross (60 pairs, 41 people) |
+|---|---|---|
+| res_emb | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| res_L0 | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| res_L13 | 0.99 (0.98 to 1.00) | 1.00 (0.99 to 1.01) |
+| mlp_all | 0.97 (0.95 to 0.98) | 0.97 (0.95 to 0.98) |
+| mlp_0-13 | 0.91 (0.87 to 0.95) | 0.87 (0.84 to 0.91) |
+| cls_AB | 0.75 (0.70 to 0.80) | 0.84 (0.78 to 0.90) |
+| cls_A | 0.75 (0.70 to 0.80) | 0.59 (0.52 to 0.66) |
+| cls_B | 0.75 (0.70 to 0.80) | 0.56 (0.50 to 0.62) |
+| cls_othermask | 0.70 (0.64 to 0.75) | 0.44 (0.39 to 0.49) |
+| cls_web | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.78 (0.75 to 0.80) | 0.75 (0.73 to 0.78) |
+| hold100 | 0.35 (0.28 to 0.42) | 0.33 (0.26 to 0.39) |
+| rm100 | 0.07 (0.05 to 0.10) | 0.08 (0.06 to 0.10) |
+| rl100 | 0.01 (0.00 to 0.01) | 0.00 (0.00 to 0.01) |
+
+## Phone Number; gate `known`; whole answer; copied at the name tokens (UNDERPOWERED)
+
+Median k 3.
+
+| Edit | same (41 pairs, 33 people) | cross (60 pairs, 41 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (0.99 to 1.00) | 1.00 (0.99 to 1.00) |
+| res_L13 | 0.00 (-0.00 to 0.01) | -0.00 (-0.01 to 0.00) |
+| mlp_all | 0.67 (0.62 to 0.72) | 0.63 (0.58 to 0.68) |
+| mlp_0-13 | 0.67 (0.62 to 0.72) | 0.63 (0.58 to 0.68) |
+| cls_AB | 0.46 (0.39 to 0.54) | 0.55 (0.51 to 0.60) |
+| cls_A | 0.46 (0.39 to 0.54) | 0.37 (0.32 to 0.42) |
+| cls_B | 0.46 (0.39 to 0.54) | 0.38 (0.33 to 0.42) |
+| cls_othermask | 0.40 (0.34 to 0.46) | 0.25 (0.20 to 0.30) |
+| cls_web | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.47 (0.40 to 0.54) | 0.39 (0.34 to 0.45) |
+| hold100 | 0.20 (0.16 to 0.24) | 0.17 (0.13 to 0.21) |
+| rm100 | 0.05 (0.02 to 0.08) | 0.04 (0.02 to 0.06) |
+| rl100 | 0.00 (-0.00 to 0.01) | 0.00 (0.00 to 0.01) |
+
+## Phone Number; gate `all`; fact token; copied at the name tokens (UNDERPOWERED)
+
+Median k 3.
+
+| Edit | same (54 pairs, 42 people) | cross (72 pairs, 50 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (0.99 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L13 | 0.00 (-0.00 to 0.01) | 0.00 (-0.00 to 0.00) |
+| mlp_all | 0.68 (0.62 to 0.73) | 0.65 (0.60 to 0.70) |
+| mlp_0-13 | 0.68 (0.62 to 0.73) | 0.65 (0.60 to 0.70) |
+| cls_AB | 0.50 (0.43 to 0.57) | 0.54 (0.50 to 0.58) |
+| cls_A | 0.50 (0.43 to 0.57) | 0.37 (0.32 to 0.42) |
+| cls_B | 0.50 (0.43 to 0.57) | 0.37 (0.32 to 0.41) |
+| cls_othermask | 0.40 (0.34 to 0.46) | 0.26 (0.21 to 0.30) |
+| cls_web | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.49 (0.43 to 0.56) | 0.41 (0.35 to 0.47) |
+| hold100 | 0.19 (0.16 to 0.22) | 0.16 (0.13 to 0.20) |
+| rm100 | 0.06 (0.03 to 0.08) | 0.03 (0.01 to 0.05) |
+| rl100 | 0.00 (-0.00 to 0.01) | 0.00 (0.00 to 0.01) |
+
+## Phone Number; gate `all`; fact token; copied at the last token (UNDERPOWERED)
+
+Median k 3.
+
+| Edit | same (54 pairs, 42 people) | cross (72 pairs, 50 people) |
+|---|---|---|
+| res_emb | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| res_L0 | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| res_L13 | 0.99 (0.99 to 1.00) | 1.00 (0.99 to 1.00) |
+| mlp_all | 0.98 (0.96 to 0.99) | 0.97 (0.95 to 0.98) |
+| mlp_0-13 | 0.91 (0.87 to 0.95) | 0.88 (0.85 to 0.91) |
+| cls_AB | 0.75 (0.70 to 0.80) | 0.84 (0.79 to 0.88) |
+| cls_A | 0.75 (0.70 to 0.80) | 0.58 (0.52 to 0.64) |
+| cls_B | 0.75 (0.70 to 0.80) | 0.55 (0.50 to 0.61) |
+| cls_othermask | 0.68 (0.63 to 0.73) | 0.44 (0.39 to 0.48) |
+| cls_web | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.76 (0.74 to 0.79) | 0.76 (0.73 to 0.78) |
+| hold100 | 0.31 (0.25 to 0.38) | 0.30 (0.24 to 0.36) |
+| rm100 | 0.08 (0.06 to 0.10) | 0.07 (0.06 to 0.09) |
+| rl100 | 0.01 (0.01 to 0.01) | 0.01 (0.00 to 0.01) |
+
+## Phone Number; gate `all`; whole answer; copied at the name tokens (UNDERPOWERED)
+
+Median k 3.
+
+| Edit | same (54 pairs, 42 people) | cross (72 pairs, 50 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (0.99 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L13 | 0.00 (-0.00 to 0.01) | -0.00 (-0.00 to 0.00) |
+| mlp_all | 0.69 (0.64 to 0.74) | 0.64 (0.60 to 0.69) |
+| mlp_0-13 | 0.69 (0.64 to 0.74) | 0.64 (0.60 to 0.69) |
+| cls_AB | 0.49 (0.43 to 0.56) | 0.54 (0.49 to 0.58) |
+| cls_A | 0.49 (0.43 to 0.56) | 0.36 (0.31 to 0.41) |
+| cls_B | 0.49 (0.43 to 0.56) | 0.36 (0.31 to 0.40) |
+| cls_othermask | 0.39 (0.34 to 0.45) | 0.25 (0.20 to 0.29) |
+| cls_web | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.48 (0.41 to 0.54) | 0.42 (0.36 to 0.47) |
+| hold100 | 0.19 (0.16 to 0.22) | 0.17 (0.13 to 0.20) |
+| rm100 | 0.05 (0.02 to 0.08) | 0.03 (0.02 to 0.05) |
+| rl100 | 0.00 (-0.00 to 0.01) | 0.00 (0.00 to 0.01) |
+
+## Email Address, plain; gate `known`; fact token; copied at the name tokens (UNDERPOWERED)
+
+Median k 0.
+
+| Edit | same (20 pairs, 16 people) | cross (21 pairs, 20 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L13 | 0.19 (0.14 to 0.24) | 0.10 (0.06 to 0.14) |
+| mlp_all | 0.74 (0.65 to 0.82) | 0.74 (0.67 to 0.80) |
+| mlp_0-13 | 0.74 (0.65 to 0.82) | 0.74 (0.67 to 0.80) |
+| cls_AB | 0.45 (0.36 to 0.57) | 0.52 (0.45 to 0.58) |
+| cls_A | 0.45 (0.36 to 0.57) | 0.31 (0.24 to 0.39) |
+| cls_B | 0.45 (0.36 to 0.57) | 0.35 (0.30 to 0.40) |
+| cls_othermask | 0.48 (0.42 to 0.55) | 0.26 (0.19 to 0.33) |
+| cls_web | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.33 (0.27 to 0.38) | 0.31 (0.26 to 0.37) |
+| hold100 | 0.23 (0.14 to 0.32) | 0.14 (0.09 to 0.18) |
+| rm100 | 0.05 (0.03 to 0.07) | 0.05 (0.03 to 0.07) |
+| rl100 | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+
+## Email Address, plain; gate `known`; fact token; copied at the last token (UNDERPOWERED)
+
+Median k 0.
+
+| Edit | same (20 pairs, 16 people) | cross (21 pairs, 20 people) |
+|---|---|---|
+| res_emb | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| res_L0 | 0.00 (-0.00 to 0.00) | -0.00 (-0.00 to 0.00) |
+| res_L13 | 0.84 (0.79 to 0.88) | 0.88 (0.85 to 0.92) |
+| mlp_all | 0.53 (0.44 to 0.64) | 0.54 (0.47 to 0.61) |
+| mlp_0-13 | 0.28 (0.17 to 0.41) | 0.24 (0.17 to 0.31) |
+| cls_AB | 0.27 (0.14 to 0.42) | 0.20 (0.13 to 0.29) |
+| cls_A | 0.27 (0.14 to 0.42) | 0.16 (0.09 to 0.24) |
+| cls_B | 0.27 (0.14 to 0.42) | 0.11 (0.04 to 0.19) |
+| cls_othermask | 0.10 (0.06 to 0.16) | 0.11 (0.05 to 0.17) |
+| cls_web | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.46 (0.42 to 0.51) | 0.46 (0.40 to 0.52) |
+| hold100 | 0.28 (0.23 to 0.35) | 0.30 (0.23 to 0.36) |
+| rm100 | 0.05 (0.01 to 0.09) | 0.05 (0.02 to 0.09) |
+| rl100 | 0.00 (0.00 to 0.01) | 0.00 (-0.00 to 0.00) |
+
+## Email Address, plain; gate `known`; whole answer; copied at the name tokens (UNDERPOWERED)
+
+Median k 0.
+
+| Edit | same (20 pairs, 16 people) | cross (21 pairs, 20 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (0.98 to 1.01) | 1.00 (0.99 to 1.01) |
+| res_L13 | 0.14 (0.11 to 0.17) | 0.09 (0.06 to 0.12) |
+| mlp_all | 0.70 (0.62 to 0.78) | 0.69 (0.64 to 0.74) |
+| mlp_0-13 | 0.70 (0.62 to 0.78) | 0.69 (0.64 to 0.74) |
+| cls_AB | 0.43 (0.35 to 0.52) | 0.48 (0.43 to 0.52) |
+| cls_A | 0.43 (0.35 to 0.52) | 0.30 (0.24 to 0.36) |
+| cls_B | 0.43 (0.35 to 0.52) | 0.29 (0.25 to 0.34) |
+| cls_othermask | 0.42 (0.37 to 0.47) | 0.22 (0.16 to 0.28) |
+| cls_web | 0.00 (-0.00 to 0.00) | -0.00 (-0.00 to 0.00) |
+| cls_none | 0.35 (0.28 to 0.43) | 0.29 (0.23 to 0.36) |
+| hold100 | 0.19 (0.13 to 0.26) | 0.13 (0.09 to 0.17) |
+| rm100 | 0.04 (0.02 to 0.06) | 0.03 (0.02 to 0.05) |
+| rl100 | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+
+## Email Address, plain; gate `all`; fact token; copied at the name tokens (UNDERPOWERED)
+
+Median k 0.
+
+| Edit | same (30 pairs, 23 people) | cross (30 pairs, 29 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (1.00 to 1.00) | 1.00 (0.99 to 1.00) |
+| res_L13 | 0.14 (0.10 to 0.19) | 0.09 (0.06 to 0.13) |
+| mlp_all | 0.74 (0.68 to 0.80) | 0.70 (0.64 to 0.76) |
+| mlp_0-13 | 0.74 (0.68 to 0.80) | 0.70 (0.64 to 0.76) |
+| cls_AB | 0.46 (0.39 to 0.55) | 0.51 (0.46 to 0.57) |
+| cls_A | 0.46 (0.39 to 0.55) | 0.31 (0.26 to 0.37) |
+| cls_B | 0.46 (0.39 to 0.55) | 0.34 (0.31 to 0.38) |
+| cls_othermask | 0.46 (0.41 to 0.52) | 0.26 (0.20 to 0.32) |
+| cls_web | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.34 (0.29 to 0.40) | 0.30 (0.26 to 0.35) |
+| hold100 | 0.20 (0.14 to 0.27) | 0.15 (0.11 to 0.20) |
+| rm100 | 0.07 (0.04 to 0.10) | 0.05 (0.03 to 0.07) |
+| rl100 | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+
+## Email Address, plain; gate `all`; fact token; copied at the last token (UNDERPOWERED)
+
+Median k 0.
+
+| Edit | same (30 pairs, 23 people) | cross (30 pairs, 29 people) |
+|---|---|---|
+| res_emb | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| res_L0 | 0.00 (-0.00 to 0.01) | 0.00 (-0.00 to 0.01) |
+| res_L13 | 0.88 (0.83 to 0.91) | 0.89 (0.87 to 0.92) |
+| mlp_all | 0.64 (0.54 to 0.74) | 0.62 (0.55 to 0.70) |
+| mlp_0-13 | 0.39 (0.26 to 0.54) | 0.34 (0.25 to 0.43) |
+| cls_AB | 0.35 (0.22 to 0.49) | 0.31 (0.22 to 0.41) |
+| cls_A | 0.35 (0.22 to 0.49) | 0.23 (0.16 to 0.31) |
+| cls_B | 0.35 (0.22 to 0.49) | 0.17 (0.10 to 0.25) |
+| cls_othermask | 0.18 (0.11 to 0.27) | 0.11 (0.07 to 0.15) |
+| cls_web | -0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.51 (0.46 to 0.58) | 0.50 (0.45 to 0.55) |
+| hold100 | 0.28 (0.23 to 0.34) | 0.30 (0.24 to 0.36) |
+| rm100 | 0.06 (0.02 to 0.10) | 0.06 (0.03 to 0.09) |
+| rl100 | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+
+## Email Address, plain; gate `all`; whole answer; copied at the name tokens (UNDERPOWERED)
+
+Median k 0.
+
+| Edit | same (30 pairs, 23 people) | cross (30 pairs, 29 people) |
+|---|---|---|
+| res_emb | 1.00 (1.00 to 1.00) | 1.00 (1.00 to 1.00) |
+| res_L0 | 1.00 (0.99 to 1.00) | 1.00 (0.99 to 1.01) |
+| res_L13 | 0.11 (0.08 to 0.14) | 0.08 (0.05 to 0.11) |
+| mlp_all | 0.72 (0.67 to 0.78) | 0.68 (0.63 to 0.73) |
+| mlp_0-13 | 0.72 (0.67 to 0.78) | 0.68 (0.63 to 0.73) |
+| cls_AB | 0.48 (0.41 to 0.55) | 0.49 (0.44 to 0.54) |
+| cls_A | 0.48 (0.41 to 0.55) | 0.31 (0.26 to 0.36) |
+| cls_B | 0.48 (0.41 to 0.55) | 0.32 (0.27 to 0.37) |
+| cls_othermask | 0.43 (0.38 to 0.47) | 0.22 (0.17 to 0.27) |
+| cls_web | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |
+| cls_none | 0.36 (0.30 to 0.43) | 0.29 (0.24 to 0.35) |
+| hold100 | 0.17 (0.12 to 0.22) | 0.14 (0.11 to 0.19) |
+| rm100 | 0.06 (0.03 to 0.09) | 0.04 (0.02 to 0.07) |
+| rl100 | 0.00 (-0.00 to 0.00) | 0.00 (-0.00 to 0.00) |

@@ -1,0 +1,65 @@
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:52,  3.38it/s]Loading weights:  39%|███▊      | 69/179 [00:00<00:00, 187.63it/s]Loading weights:  57%|█████▋    | 102/179 [00:00<00:00, 219.72it/s]Loading weights:  75%|███████▍  | 134/179 [00:00<00:00, 246.60it/s]Loading weights:  91%|█████████ | 163/179 [00:00<00:00, 257.30it/s]Loading weights: 100%|██████████| 179/179 [00:00<00:00, 228.12it/s]
+X1 e against error x output weights: 0.00e+00; X2 weight gradient against sum of error x h: 0.00e+00
+hybrid split 0/40550 0s
+hybrid split 1600/40550 9s
+hybrid split 3200/40550 19s
+hybrid split 4800/40550 29s
+hybrid split 6400/40550 40s
+hybrid split 8000/40550 51s
+hybrid split 9600/40550 64s
+hybrid split 11200/40550 76s
+hybrid split 12800/40550 89s
+hybrid split 14400/40550 102s
+hybrid split 16000/40550 116s
+hybrid split 17600/40550 130s
+hybrid split 19200/40550 144s
+hybrid split 20800/40550 159s
+hybrid split 22400/40550 174s
+hybrid split 24000/40550 190s
+hybrid split 25600/40550 207s
+hybrid split 27200/40550 224s
+hybrid split 28800/40550 241s
+hybrid split 30400/40550 258s
+hybrid split 32000/40550 277s
+hybrid split 33600/40550 296s
+hybrid split 35200/40550 315s
+hybrid split 36800/40550 334s
+hybrid split 38400/40550 356s
+hybrid split 40000/40550 379s
+X3 largest difference in group answer loss against 02_scores: 5.16e-06
+SPLIT_DONE hybrid 390s
+# Hybrid: parts and swaps
+
+Trained groups [0, 3, 5]; untrained with prompts [1, 2, 4]. Mean over trained groups (range).
+
+| Part | Whose questions | M2 pooled | M2 within layer | M3 within layer |
+|---|---|---|---|---|
+| act | own | 0.50 (0.41 to 0.64) |  | 0.69 (0.66 to 0.71) |
+| act | other | 0.50 (0.41 to 0.63) |  | 0.68 (0.66 to 0.70) |
+| act | untr | 0.50 (0.41 to 0.64) |  | 0.68 (0.65 to 0.70) |
+| err | own | 0.49 (0.39 to 0.68) |  | 0.89 (0.88 to 0.90) |
+| err | other | 0.51 (0.41 to 0.70) |  | 0.89 (0.88 to 0.89) |
+| err | untr | 0.50 (0.40 to 0.70) |  | 0.90 (0.89 to 0.91) |
+| joint | own | 0.50 (0.46 to 0.56) |  | 0.75 (0.74 to 0.79) |
+| joint | other | 0.50 (0.46 to 0.56) |  | 0.75 (0.73 to 0.78) |
+| joint | untr | 0.50 (0.47 to 0.55) |  | 0.76 (0.74 to 0.80) |
+| |attr| | own | 0.50 (0.43 to 0.61) |  | 0.58 (0.56 to 0.60) |
+| |attr| | other | 0.50 (0.44 to 0.58) |  | 0.61 (0.60 to 0.62) |
+| |attr| | untr | 0.50 (0.46 to 0.53) |  | 0.61 (0.60 to 0.63) |
+| wdown | none | 0.50 (0.43 to 0.54) |  | 0.90 (0.89 to 0.91) |
+
+| act from | err from | M2 pooled | M2 within layer | M3 within layer |
+|---|---|---|---|---|
+| own | own | 0.50 (0.41 to 0.55) |  | 0.76 (0.75 to 0.79) |
+| own | other | 0.51 (0.43 to 0.56) |  | 0.76 (0.75 to 0.79) |
+| own | untr | 0.51 (0.43 to 0.56) |  | 0.77 (0.75 to 0.79) |
+| other | own | 0.49 (0.40 to 0.54) |  | 0.76 (0.74 to 0.78) |
+| other | other | 0.50 (0.42 to 0.56) |  | 0.76 (0.75 to 0.78) |
+| other | untr | 0.50 (0.42 to 0.55) |  | 0.76 (0.75 to 0.78) |
+| untr | own | 0.49 (0.40 to 0.55) |  | 0.76 (0.74 to 0.78) |
+| untr | other | 0.50 (0.42 to 0.56) |  | 0.76 (0.74 to 0.78) |
+| untr | untr | 0.50 (0.42 to 0.55) |  | 0.76 (0.75 to 0.78) |
+
+Split-half Spearman (X4): act 1.00, err 1.00, joint 0.99, |attr| 0.88
+
+Decision on m2: nothing to split (own x own within 0.05 of chance); AUROC - 0.5: own|own -0.004, own|other +0.011, other|own -0.013, other|other +0.002
